@@ -48,7 +48,7 @@ def secret(name):
 
 
 def select_items(items):
-    """items: [(datetime, title, url)] -> selected subset, sorted by date."""
+    """items: [(datetime, title, ...)] -> selected subset, sorted by date."""
     items = sorted(items)
     chosen = set()
     for y in YEARS:
@@ -61,17 +61,21 @@ def select_items(items):
     return sorted(chosen)
 
 
+ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
+
+
 def select():
     DATA.mkdir(exist_ok=True)
     urllib.request.urlretrieve(FEED_URL, DATA / "feed.xml")
     def when(i):  # "-0000" pubDates parse as naive
         d = email.utils.parsedate_to_datetime(i.findtext("pubDate"))
         return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
-    items = [(when(i), i.findtext("title"), i.find("enclosure").get("url"))
+    items = [(when(i), i.findtext("title"), i.find("enclosure").get("url"), i.findtext(ITUNES + "episode"))
              for i in ET.parse(DATA / "feed.xml").getroot().iter("item")]
-    eps = [{"id": d.strftime("%Y-%m-%d"), "date": d.isoformat(), "title": t, "url": u} for d, t, u in select_items(items)]
+    eps = [{"id": d.strftime("%Y-%m-%d"), "date": d.isoformat(), "title": t, "url": u, "number": n and int(n)}
+           for d, t, u, n in select_items(items)]
     assert len({e["id"] for e in eps}) == len(eps), "two episodes on one day: id scheme needs a suffix"
-    EPISODES.write_text(json.dumps(eps, ensure_ascii=False, indent=1))
+    write_atomic(EPISODES, json.dumps(eps, ensure_ascii=False, indent=1))  # a running pipeline reads it
     log(f"{len(eps)} episodes selected")
 
 

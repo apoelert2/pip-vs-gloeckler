@@ -29,7 +29,7 @@ def build():
                 continue  # jokes and unattributed claims are not scored
             v = verdicts.get(i, {})
             rows.append({
-                "episode": ep["id"], "title": ep["title"], "speaker": p["speaker"], "year": p.get("about_year"),
+                "episode": ep["id"], "number": ep.get("number"), "title": ep["title"], "time": p.get("time", ""), "speaker": p["speaker"], "year": p.get("about_year"),
                 "claim": p.get("claim", ""), "quote": p.get("quote", ""), "topic": p.get("topic", "Sonstiges"),
                 "hedging": p.get("hedging", ""), "deadline": p.get("deadline"),
                 "audio": f"{ep['url']}#t={seconds(p.get('time'))}",  # media fragment: jumps to the moment
