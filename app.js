@@ -173,11 +173,13 @@ async function renderEffort() {
   const usd = (v) => (typeof v !== "number" ? "Preis noch nicht geprüft"
     : v < 0.01 ? "unter 1 Cent" : `ca. ${v.toLocaleString("de-DE", { maximumFractionDigits: v < 10 ? 2 : 0 })} $`);
   const h = Math.floor(e.active_minutes / 60), m = e.active_minutes % 60;
-  document.getElementById("effort").textContent =
-    `Aufwand bisher: ${h} h ${m} min aktive Arbeit seit ${new Date(e.start).toLocaleDateString("de-DE")}. ` +
-    `Claude (Code, Analyse): ${mio(e.claude.tokens_in + e.claude.tokens_out)} Tokens, meist wiederverwendeter Kontext aus dem Zwischenspeicher, ${usd(e.claude.cost_usd)} zum API-Listenpreis. ` +
-    `DeepSeek (Extraktion): ${mio(e.deepseek.tokens_in + e.deepseek.tokens_out)} Tokens, ${usd(e.deepseek.cost_usd)} (Spitzentarif). ` +
-    `Transkription lokal auf einer Laptop-GPU. Stand ${new Date(e.updated).toLocaleDateString("de-DE")}.`;
+  const stats = [
+    ["Aktive Arbeit", `${h} h ${m} min`],
+    ["Claude", `${mio(e.claude.tokens_in + e.claude.tokens_out)} Tokens, ${usd(e.claude.cost_usd)}`],
+    ["DeepSeek", `${mio(e.deepseek.tokens_in + e.deepseek.tokens_out)} Tokens, ${usd(e.deepseek.cost_usd)}`],
+    ["Stand", new Date(e.updated).toLocaleDateString("de-DE")],
+  ];
+  document.getElementById("effort").replaceChildren(...stats.map(([k, v]) => el("div", {}, el("dt", {}, k), el("dd", {}, v))));
 }
 
 async function main() {

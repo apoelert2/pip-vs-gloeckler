@@ -79,7 +79,7 @@ h2 { font: 600 1.25rem/1.3 var(--text); margin: 0 0 1rem; }
 .pred blockquote { margin: 0.25rem 0 0; color: var(--ink-2); }
 .pred .meta { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--ink-2); }
 
-.foot { border-top: 1px solid var(--line); padding-block: 1.5rem 3rem; color: var(--ink-2); font-size: 0.9rem; }
+.foot { border-top: 1px solid var(--line); padding-block: 1.5rem 3rem; color: var(--ink-2); }
 
 @media (max-width: 40rem) {
   .lane { grid-template-columns: 4.5rem 1fr; }
@@ -124,3 +124,9 @@ h2 { font: 600 1.25rem/1.3 var(--text); margin: 0 0 1rem; }
 .list summary h2 span { color: var(--ink-2); font-weight: 400; }
 .list[open] summary { margin-bottom: 1rem; }
 @media (prefers-reduced-motion: reduce) { .list summary::before { transition: none; } }
+
+/* footer facts */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 1rem 2rem; margin: 0 0 1.25rem; }
+.stats dt { font-size: 0.8rem; color: var(--ink-2); }
+.stats dd { margin: 0.15rem 0 0; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.fine { font-size: 0.8rem; margin: 0 0 0.5rem; }
