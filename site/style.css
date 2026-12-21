@@ -8,10 +8,10 @@
   --ink: #15171a;
   --ink-2: #464b52;
   --line: rgb(21 23 26 / 12%);
-  --pip: #0e6574;
-  --gl: #d4581f;
-  --pip-rgb: 14 101 116;   /* same colors as channels, for heatmap alpha */
-  --gl-rgb: 212 88 31;
+  --pip: #0072b2;   /* Okabe-Ito blue, ADR 0005 */
+  --gl: #d55e00;    /* Okabe-Ito vermillion */
+  --pip-rgb: 0 114 178;    /* same colors as channels, for heatmap alpha */
+  --gl-rgb: 213 94 0;
   color-scheme: light;
   --radius: 4px;
   --gap: 1.5rem;
