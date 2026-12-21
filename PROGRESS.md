@@ -15,6 +15,7 @@ Check the run: `./run.sh status`, `tail data/run.log`. Restart: `./run.sh` (skip
 | Time | elapsed | Cost |
 |---|---|---|
 | Pipeline start | 0h 41m (since 20:18) | ~$3.55 |
+| Hand-off night run (2026-12-21 21:56) | Start 2026-12-21 20:18, active 1h 37m | Claude total ~$13.09 (API list price) |
 
 ## Open items
 - Phase 4: compare `predictions/` vs. `predictions_thinking/` on a sample, keep the better extraction (ADR 0002)
