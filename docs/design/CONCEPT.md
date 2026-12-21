@@ -37,6 +37,29 @@ Petrol against orange stays distinguishable with red-green color blindness. Stat
 - Toggle **Dummy / Experte** (novice/expert) at the top right. Expert adds calibration, Brier score, topics, head-to-head; same data, same components.
 - Usable from 375 px width, tap targets at least 44 px.
 
+
+### Dark mode
+Follows the system setting (`prefers-color-scheme`); no separate switch. Same structure, own values, not an
+automatic inversion. Contrast ratios computed (WCAG 2.x) against the dark surface `#131518`:
+
+| Role | Light | Dark | Dark contrast |
+|---|---|---|---|
+| Paper (surface) | `#ffffff` | `#131518` (near black, not pure black) | |
+| Ink | `#15171a` | `#e9ebee` | 15.3:1 |
+| Ink secondary | `#464b52` | `#a8afb8` | 8.3:1 |
+| Hairline | ink at 12 % | ink at 14 % | |
+| **Pip** | `#0e6574` | `#4bb0bf` (lighter petrol) | 7.2:1 |
+| **Glöckler** | `#d4581f` | `#f08a55` (lighter orange) | 7.4:1 |
+
+Rules:
+- The person colors get lighter in dark mode because the light-mode petrol only reaches 2.7:1 on the dark surface.
+- Heatmap: same one-hue ramp, painted over the dark surface (low = close to surface, high = bright person color).
+  On strong cells (rate above 55 %) the cell text switches to the surface color (7.2:1); ink would only reach 2.1:1.
+  In light mode, strong petrol cells use white text and orange cells keep ink.
+- Calibration plot: grid and diagonal use the hairline and secondary ink; point rings use the surface color.
+- Form controls follow via `color-scheme: light dark`.
+- No glow, no neon, no colored shadows. Sprint variant: the tartan track and lawn stay the same, the sky becomes the dark surface.
+
 ---
 
 ## Variant A: Sprint (creative)
