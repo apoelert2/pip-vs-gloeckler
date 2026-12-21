@@ -23,13 +23,14 @@ TRANSCRIPTS = Path.home() / ".claude/projects" / str(ROOT).replace("/", "-")
 
 
 def claude_usage():
-    seen, tot, stamps = set(), {}, []
+    seen, tot, stamps, nudges = set(), {}, [], 0
     for f in TRANSCRIPTS.rglob("*.jsonl"):
         for line in f.open():
             r = json.loads(line)
             if r.get("timestamp"):
                 stamps.append(datetime.fromisoformat(r["timestamp"].replace("Z", "+00:00")))
             m = r.get("message")
+            nudges += is_intervention(r)
             if r.get("type") != "assistant" or not isinstance(m, dict) or "usage" not in m or m.get("id") in seen:
                 continue
             seen.add(m["id"])  # one API response is logged as several rows
@@ -41,7 +42,16 @@ def claude_usage():
                 t[i] += v
     stamps.sort()
     active = sum(min((b - a).total_seconds(), IDLE) for a, b in zip(stamps, stamps[1:]) if (b - a).total_seconds() < IDLE)
-    return tot, stamps[0], active
+    return tot, stamps[0], active, nudges
+
+
+def is_intervention(r):
+    """A prompt the user typed (turnOrigin human) or a stop ([Request interrupted]); not tool results or notifications."""
+    if r.get("type") != "user" or r.get("isMeta") or r.get("toolUseResult"):
+        return False
+    c = r["message"]["content"]
+    text = c if isinstance(c, str) else next((b.get("text", "") for b in c if b.get("type") == "text"), "")
+    return r.get("turnOrigin") == "human" or text.startswith("[Request interrupted by user")
 
 
 def deepseek_usage():
@@ -59,7 +69,10 @@ def deepseek_usage():
 
 
 def main():
-    tot, start, active = claude_usage()
+    tot, start, active, nudges = claude_usage()
+    if "--interventions" in sys.argv:  # hidden on purpose: not printed or published until the user decides
+        print(f"User interventions: {nudges}")
+        return
     c_cost = sum(sum(n * p for n, p in zip(t, PRICES.get(m, (0,) * 5))) / 1e6 for m, t in tot.items())
     c_in = sum(t[0] + t[2] + t[3] + t[4] for t in tot.values())
     c_out = sum(t[1] for t in tot.values())
@@ -77,6 +90,10 @@ def main():
 
 
 if __name__ == "__main__":
+    assert is_intervention({"type": "user", "turnOrigin": "human", "message": {"content": "ja"}})
+    assert is_intervention({"type": "user", "message": {"content": [{"type": "text", "text": "[Request interrupted by user]"}]}})
+    assert not is_intervention({"type": "user", "turnOrigin": "task_notification", "message": {"content": "<task-notification>"}})
+    assert not is_intervention({"type": "user", "toolUseResult": {}, "message": {"content": [{"type": "tool_result"}]}})
     assert peak(datetime(2026, 12, 22, 2, tzinfo=timezone.utc)) and not peak(datetime(2026, 12, 22, 5, tzinfo=timezone.utc))
     assert not peak(datetime(2026, 12, 26, 2, tzinfo=timezone.utc))  # Saturday
     main()

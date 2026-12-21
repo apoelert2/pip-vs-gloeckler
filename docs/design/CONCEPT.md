@@ -93,6 +93,14 @@ Rules:
 ### Mobile
 - Track stays horizontal, figures and signs scaled; the scoreboard sits above the track instead of beside it.
 
+### Footer: KPI line as a retro visitor counter
+- The effort numbers (time, tokens, cost) look like a 90s website hit counter: digits in separate dark tiles,
+  monospaced, light digits, each tile with a thin split line across the middle (odometer look).
+- Short German label under each counter, e.g. „Minuten“, „Tokens“, „Dollar“. Values stay real text, not images,
+  so screen readers and copy-paste work.
+- No GIF, no blinking, no counting animation beyond one roll-up on load; "reduced motion" shows the final value.
+- Variant B keeps its plain stats grid.
+
 ---
 
 ## Variant B: Scoreboard (modern-neutral)
