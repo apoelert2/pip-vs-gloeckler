@@ -72,7 +72,8 @@ def select():
         return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
     items = [(when(i), i.findtext("title"), i.find("enclosure").get("url"), i.findtext(ITUNES + "episode"))
              for i in ET.parse(DATA / "feed.xml").getroot().iter("item")]
-    eps = [{"id": d.strftime("%Y-%m-%d"), "date": d.isoformat(), "title": t, "url": u, "number": n and int(n)}
+    # feed numbers 2001+ are a separate series for specials (live show, bonus), not part of the #1..#n count
+    eps = [{"id": d.strftime("%Y-%m-%d"), "date": d.isoformat(), "title": t, "url": u, "number": int(n) if n and int(n) < 2000 else None}
            for d, t, u, n in select_items(items)]
     assert len({e["id"] for e in eps}) == len(eps), "two episodes on one day: id scheme needs a suffix"
     write_atomic(EPISODES, json.dumps(eps, ensure_ascii=False, indent=1))  # a running pipeline reads it
