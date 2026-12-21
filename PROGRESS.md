@@ -19,5 +19,5 @@ Lauf prüfen: `./run.sh status`, `tail data/run.log`. Erneut starten: `./run.sh`
 ## Offene Punkte
 - Hedging → Wahrscheinlichkeit für Brier-Score festlegen (mit Nutzer)
 - Community-Rating: nur Link auf Discord/GitHub Discussions, kein eigenes Voting
-- Visualisierung (später): Dummy-/Expertenmodus; kreativ = Sprint zweier Comic-Figuren (SVG+CSS), Jahre als Bahnabschnitte, Sieger aufs Treppchen. Erst ohne Fotos; Gesichter nur mit Einwilligung der beiden (Discord fragen)
+- Visualisierung (später): Dummy-/Expertenmodus; kreativ = Sprint zweier Comic-Figuren (SVG+CSS), Jahre als Bahnabschnitte, Sieger aufs Treppchen. Figuren ohne Fotos, erkennbar an Merkmalen: (A) graue Haare, kurzer Stoppelbart, Laptop in der Hand; (B) schwarze Cappy, Brille mit schwarzem Gestell, Golfschläger. Zuordnung A/B zu Pip/Glöckler: noch offen. Echte Gesichter nur mit Einwilligung (Discord)
 - Hosting: statisch via GitHub Pages (0 €), Domain optional später; Impressum/Datenschutz und Markenname beachten
