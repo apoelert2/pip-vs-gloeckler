@@ -27,10 +27,10 @@
   --ink: #e9ebee;
   --ink-2: #a8afb8;
   --line: rgb(233 235 238 / 14%);
-  --pip: #4bb0bf;
-  --gl: #f08a55;
-  --pip-rgb: 75 176 191;
-  --gl-rgb: 240 138 85;
+  --pip: #56b4e9;   /* Okabe-Ito sky blue, ADR 0005 */
+  --gl: #d55e00;    /* Okabe-Ito vermillion, same as light */
+  --pip-rgb: 86 180 233;
+  --gl-rgb: 213 94 0;
 }
 
 * { box-sizing: border-box; }
@@ -126,7 +126,7 @@ h2 { font: 600 1.25rem/1.3 var(--text); margin: 0 0 1rem; }
 .heat-cell.gl { background: rgb(var(--gl-rgb) / var(--a)); }
 /* light: only strong petrol takes white text; dark: both switch to surface text from 64 % */
 :root[data-theme="light"] .heat-cell.pip.max { color: #ffffff; }
-:root[data-theme="dark"] .heat-cell.strong { color: var(--paper); }
+:root[data-theme="dark"] .heat-cell.pip.strong, :root[data-theme="dark"] .heat-cell.gl.max { color: var(--paper); }
 .heat-cell.empty { background: repeating-linear-gradient(45deg, var(--paper) 0 4px, var(--line) 4px 5px); }
 .calib { width: 100%; max-width: 22rem; font: 400 11px var(--text); fill: var(--ink-2); }
 .calib .grid { stroke: var(--line); stroke-width: 1; }
