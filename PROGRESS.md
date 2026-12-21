@@ -20,5 +20,5 @@ Lauf prüfen: `./run.sh status`, `tail data/run.log`. Erneut starten: `./run.sh`
 - Hedging → Wahrscheinlichkeit für Brier-Score festlegen (mit Nutzer)
 - Community-Rating: nur Link auf Discord/GitHub Discussions, kein eigenes Voting
 - Visualisierung (später): Dummy-/Expertenmodus; kreativ = Sprint zweier Comic-Figuren (SVG+CSS), Jahre als Bahnabschnitte, Sieger aufs Treppchen. Figuren ohne Fotos, erkennbar an Merkmalen: Pip (Klöckner) = graue Haare, kurzer Stoppelbart, Laptop in der Hand; Glöckler = schwarze Cappy, Brille mit schwarzem Gestell, Golfschläger. Echte Gesichter nur mit Einwilligung (Discord)
-- Design-Backup: moderne, neutrale Variante, kein KI-Look. Kandidaten-Regeln: Leonxlnx/taste-skill (nur SKILL.md lesen, keine Skripte/Hooks), claudiusararu/unslop-ui-skill (Markdown-Checkliste); Übernahme noch vom Nutzer zu bestätigen
+- Design: zwei Varianten in docs/design/KONZEPT.md (A Sprint, B Ergebnistafel), Nutzer entscheidet nach Entwurf. Regeln gegen KI-Look als Text (ADR 0004)
 - Hosting: statisch via GitHub Pages (0 €), Domain optional später; Impressum/Datenschutz und Markenname beachten
