@@ -39,13 +39,13 @@ def main(since=None):
                 t[i] += v
     start = datetime.fromisoformat(first.replace("Z", "+00:00"))
     mins = (datetime.now(timezone.utc) - start).total_seconds() / 60
-    print(f"Start {start.astimezone():%H:%M}, vergangen {int(mins // 60)}h {int(mins % 60):02d}m")
+    print(f"Start {start.astimezone():%H:%M}, elapsed {int(mins // 60)}h {int(mins % 60):02d}m")
     cost = 0.0
     for model, t in sorted(tot.items()):
         c = sum(n * p for n, p in zip(t, PRICES.get(model, (0,) * 5))) / 1e6
         cost += c
         print(f"{model:18} in {t[0]:>8,} out {t[1]:>8,} cache-write {t[2] + t[3]:>9,} cache-read {t[4]:>11,}  ~${c:.2f}")
-    print(f"Summe ~${cost:.2f} (API-Listenpreis)")
+    print(f"Total ~${cost:.2f} (API list price)")
 
 
 if __name__ == "__main__":

@@ -1,24 +1,24 @@
-# Fortschritt
+# Progress
 
-| Phase | Stand |
+| Phase | Status |
 |---|---|
-| 0 Setup | ✅ Repo, .gitignore, gitleaks-Hook, ADRs 0001–0003 |
-| 1 GPU | ✅ GTX 1650 Ti: Whisper 13,2× Echtzeit, pyannote ~15× |
-| 2 Folgen | ✅ 30 Folgen (`results/episodes.json`) |
-| 3 Pipeline | ✅ Review 1 erledigt (Download-Timeout, max_tokens); Volllauf gestartet 2026-12-21 20:58 |
-| 4 Bewertung | ⏳ Claude-Agenten mit Websuche, danach Review 2, dann Repo öffentlich |
-| 5 Leaderboard | ⏳ rudimentär (Markdown/CSV) |
+| 0 Setup | ✅ Repo, .gitignore, gitleaks hook, ADRs 0001–0003 |
+| 1 GPU | ✅ GTX 1650 Ti: Whisper 13.2× real time, pyannote ~15× |
+| 2 Episodes | ✅ 30 episodes (`results/episodes.json`) |
+| 3 Pipeline | ✅ Review 1 done (download timeout, max_tokens); full run started 2026-12-21 20:58 |
+| 4 Evaluation | ⏳ Claude agents with web search, then review 2, then make repo public |
+| 5 Leaderboard | ⏳ rudimentary (Markdown/CSV) |
 
-Lauf prüfen: `./run.sh status`, `tail data/run.log`. Erneut starten: `./run.sh` (überspringt Fertiges).
+Check the run: `./run.sh status`, `tail data/run.log`. Restart: `./run.sh` (skips finished work).
 
-## Aufwand (Claude, API-Listenpreis; `python3 tools/claude_cost.py`)
-| Zeitpunkt | vergangen | Kosten |
+## Effort (Claude, API list price; `python3 tools/claude_cost.py`)
+| Time | elapsed | Cost |
 |---|---|---|
-| Pipeline-Start | 0h 41m (seit 20:18) | ~$3.55 |
+| Pipeline start | 0h 41m (since 20:18) | ~$3.55 |
 
-## Offene Punkte
-- Hedging → Wahrscheinlichkeit für Brier-Score festlegen (mit Nutzer)
-- Community-Rating: nur Link auf Discord/GitHub Discussions, kein eigenes Voting
-- Visualisierung (später): Dummy-/Expertenmodus; kreativ = Sprint zweier Comic-Figuren (SVG+CSS), Jahre als Bahnabschnitte, Sieger aufs Treppchen. Figuren ohne Fotos, erkennbar an Merkmalen: Pip (Klöckner) = graue Haare, kurzer Stoppelbart, Laptop in der Hand; Glöckler = schwarze Cappy, Brille mit schwarzem Gestell, Golfschläger. Echte Gesichter nur mit Einwilligung (Discord)
-- Design: zwei Varianten in docs/design/KONZEPT.md (A Sprint, B Ergebnistafel), Nutzer entscheidet nach Entwurf. Regeln gegen KI-Look als Text (ADR 0004)
-- Hosting: statisch via GitHub Pages (0 €), Domain optional später; Impressum/Datenschutz und Markenname beachten
+## Open items
+- Hedging: define the probability used for the Brier score (with the user)
+- Community rating: only a link to Discord/GitHub Discussions, no own voting
+- Visualization (later): novice/expert mode; creative = sprint of two comic figures (SVG+CSS), years as track sections, winner on the podium. Figures without photos, recognizable by features: Pip (Klöckner) = grey hair, short stubble beard, laptop in hand; Glöckler = black cap, black-framed glasses, golf club. Real faces only with consent (Discord)
+- Design: two variants in docs/design/CONCEPT.md (A Sprint, B Scoreboard), the user decides after a draft. Rules against AI look as text (ADR 0004)
+- Hosting: static via GitHub Pages (0 €), domain optional later; consider legal notice/privacy policy and brand name

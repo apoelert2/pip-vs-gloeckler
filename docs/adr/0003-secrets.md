@@ -1,15 +1,15 @@
-# ADR 0003: Umgang mit Secrets
+# ADR 0003: Handling secrets
 
-Status: angenommen, 2026-12-21
+Status: accepted, 2026-12-21
 
-## Entscheidung
-- Secrets (`DEEPSEEK_API_KEY`, `HF_TOKEN`) liegen nur in `~/.config/pip-vs-gloeckler/env` (Ordner 700, Datei 600), außerhalb des Repos.
-  Eingetragen per `read -s` durch den Nutzer selbst: nicht in Shell-History, nicht im Claude-Verlauf.
-- `pipeline.py` liest die Datei selbst; Werte erscheinen nie in argv, Umgebungsvariablen anderer Prozesse oder Logs.
-  Fehlermeldungen werden auf Typ + 200 Zeichen gekürzt geloggt (urllib-Fehler enthalten keine Header).
-- gitleaks läuft als pre-commit-Hook (`.githooks/`, `core.hooksPath`) und vor dem Öffentlichstellen über die ganze Historie.
-- `data/` (Audio, volle Transkripte, Logs) ist gitignored: Größe und Urheberrecht. Committet werden nur extrahierte Predictions mit kurzen Zitaten.
-- Commits mit GitHub-noreply-Adresse; Repo bleibt privat bis nach Phase 4.
+## Decision
+- Secrets (`DEEPSEEK_API_KEY`, `HF_TOKEN`) live only in `~/.config/pip-vs-gloeckler/env` (folder 700, file 600), outside the repo.
+  Entered by the user via `read -s`: not in shell history, not in the Claude transcript.
+- `pipeline.py` reads the file itself; values never appear in argv, in the environment of other processes, or in logs.
+  Error messages are logged truncated to type + 200 characters (urllib errors contain no headers).
+- gitleaks runs as a pre-commit hook (`.githooks/`, `core.hooksPath`) and over the whole history before going public.
+- `data/` (audio, full transcripts, logs) is gitignored: size and copyright. Only extracted predictions with short quotes are committed.
+- Commits use the GitHub noreply address; the repo stays private until after phase 4.
 
-## Konsequenzen
-Ein geleakter Key wäre trotzdem sofort beim Anbieter zu rotieren; DeepSeek-Guthaben klein halten begrenzt den Schaden.
+## Consequences
+A leaked key must still be rotated with the provider immediately; keeping the DeepSeek balance small limits the damage.

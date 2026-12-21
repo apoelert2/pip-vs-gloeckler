@@ -1,22 +1,22 @@
 # pip-vs-gloeckler
 
-Wer liegt mit seinen Predictions im Doppelgänger Tech Talk besser: Pip oder Glöckler?
-Analysiert werden die Folgen um die Jahreswechsel 2021/22 bis 2025/26 (Stichwort-Treffer + je 3 Folgen vor/nach Silvester).
+Who makes better predictions in the Doppelgänger Tech Talk: Pip or Glöckler?
+The analysis covers the episodes around the turn of the year 2021/22 to 2025/26 (keyword matches plus 3 episodes before and after New Year's Eve each).
 
 ## Pipeline
-`select → download → transcribe (faster-whisper) → diarize (pyannote) → extract (DeepSeek)`, danach Bewertung mit Claude.
-Jede Stufe überspringt Folgen, deren Ergebnisdatei existiert; Abbruch und Neustart sind jederzeit möglich.
+`select → download → transcribe (faster-whisper) → diarize (pyannote) → extract (DeepSeek)`, followed by evaluation with Claude.
+Each stage skips episodes whose result file exists, so you can abort and restart at any time.
 
 ```bash
 uv sync                      # Python 3.12 venv
-./run.sh                     # bis zu 3 Durchläufe, Log in data/run.log, hält den Laptop wach (max. 12 h);
-                             # bleiben Fehler offen: Diagnose (Claude, ohne Tools) in data/DIAGNOSE.md
-./run.sh status              # Fortschritt je Folge
+./run.sh                     # up to 3 passes, log in data/run.log, keeps the laptop awake (max. 12 h);
+                             # if errors remain: diagnosis (Claude, no tools) in data/DIAGNOSE.md
+./run.sh status              # progress per episode
 .venv/bin/python test_pipeline.py
 ```
 
-Secrets: `~/.config/pip-vs-gloeckler/env` mit `DEEPSEEK_API_KEY=` und `HF_TOKEN=` (chmod 600). Details: [docs/adr](docs/adr).
+Secrets: `~/.config/pip-vs-gloeckler/env` with `DEEPSEEK_API_KEY=` and `HF_TOKEN=` (chmod 600). Details: [docs/adr](docs/adr).
 
-## Ergebnisse
-- `results/episodes.json`: Abarbeitungsliste
-- `results/predictions/<datum>.json`: extrahierte Predictions je Folge
+## Results
+- `results/episodes.json`: work list
+- `results/predictions/<date>.json`: extracted predictions per episode
