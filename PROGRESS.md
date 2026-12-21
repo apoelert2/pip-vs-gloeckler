@@ -18,6 +18,7 @@ Check the run: `./run.sh status`, `tail data/run.log`. Restart: `./run.sh` (skip
 | Hand-off night run (2026-12-21 21:56) | Start 2026-12-21 20:18, active 1h 37m | Claude total ~$13.09 (API list price) |
 
 ## Open items
+- Outreach after phase 4 and going public: first a short direct message to both hosts (heads-up, offer corrections, ask about characters/faces), then a manual Discord post by the user. Claude drafts both texts. No automated posting (self-bots violate Discord ToS).
 - Phase 4: compare `predictions/` vs. `predictions_thinking/` on a sample, keep the better extraction (ADR 0002)
 - Hedging: define the probability used for the Brier score (with the user)
 - Community rating: only a link to Discord/GitHub Discussions, no own voting
