@@ -152,7 +152,7 @@ function renderList(data) {
     const cls = r.speaker === "Pip" ? "pip" : "gl";
     const audio = safeUrl(r.audio), source = safeUrl(r.source);
     const meta = el("p", { class: "meta" }, `${r.topic}, für ${r.year}, klang ${r.hedging}. `,
-      audio ? el("a", { href: audio }, "Anhören") : null,
+      audio ? el("a", { href: audio }, `Folge ${r.number ? "#" + r.number : r.episode}${r.time ? " ab " + r.time : ""} anhören`) : null,
       source ? " · " : null, source ? el("a", { href: source, rel: "nofollow noopener" }, "Quelle") : null);
     return el("li", { class: "pred" },
       el("div", {}, el("div", { class: "status" }, `${SYMBOL[r.status] || "○"} ${r.status}`),
