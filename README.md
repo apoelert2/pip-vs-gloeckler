@@ -24,9 +24,12 @@ Secrets: `~/.config/pip-vs-gloeckler/env` with `DEEPSEEK_API_KEY=` and `HF_TOKEN
 ## Dashboard
 Static site in `site/` (German UI, variant B "Ergebnistafel", see `docs/design/CONCEPT.md`).
 ```bash
-python3 tools/build_site.py                          # results/ -> site/data.json
+python3 tools/build_site.py                          # results/ -> site/data.json (needs data/transcript/ for time checks)
 python3 tools/effort.py --site                       # time, tokens, cost -> site/effort.json (footer)
 python3 -m http.server 8765 --directory site         # open http://127.0.0.1:8765
 ```
+Time markers: the LLM's `time` is the start of the speaker's turn, often too early. The build looks each quote up in
+the whisper transcript and uses that moment; quotes it cannot find keep the LLM time and show „ab ca.“ on the site.
+The build prints how many markers were found, moved by more than 30 s, or not found.
 All strings in `data.json` derive from LLM output and are rendered as text only (no innerHTML), links only if `https://`.
 Publishing via GitHub Pages once the repo is public (after phase 4).
