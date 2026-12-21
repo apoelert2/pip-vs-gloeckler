@@ -1,1 +1,1 @@
-{"start": "2026-12-21T19:18:42.968000+00:00", "updated": "2026-12-21T20:49:39.811302+00:00", "active_minutes": 91, "claude": {"tokens_in": 29168768, "tokens_out": 166532, "cost_usd": 11.61}, "deepseek": {"tokens_in": 19796, "tokens_out": 4487, "cost_usd": 0.011}}
+{"start": "2026-12-21T19:18:42.968000+00:00", "updated": "2026-12-21T20:52:48.157740+00:00", "active_minutes": 94, "claude": {"tokens_in": 30762107, "tokens_out": 172182, "cost_usd": 12.1}, "deepseek": {"tokens_in": 19796, "tokens_out": 4487, "cost_usd": 0.006}}
