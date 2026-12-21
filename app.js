@@ -79,7 +79,8 @@ function heatmap(data, name, cls, years, topics) {
       const r = rate(rows), n = judged(rows).length;
       const label = r === null ? `${name}, ${t}, ${y}: keine bewertete Prognose` : `${name}, ${t}, ${y}: ${Math.round(r * 100)} % von ${n}`;
       grid.append(el("span", {
-        class: `heat-cell ${cls}${r === null ? " empty" : ""}${r !== null && r > 0.55 ? " dark" : ""}`,
+        // text color switch points computed for best contrast (docs/design/CONCEPT.md, dark mode)
+        class: `heat-cell ${cls}${r === null ? " empty" : ""}${r >= 0.64 ? " strong" : ""}${r >= 0.77 ? " max" : ""}`,
         style: r === null ? "" : `--a:${(0.12 + 0.88 * r).toFixed(2)}`, title: label, "aria-label": label,
       }, r === null ? "" : `${Math.round(r * 100)} %`, r === null ? null : el("small", {}, `n=${n}`)));
     }
@@ -129,7 +130,7 @@ function renderExpert(data) {
     el("div", { class: "charts" },
       el("div", { class: "heats" }, el("h3", {}, "Trefferquote nach Thema und Jahr"),
         ...PEOPLE.map(([n, c]) => heatmap(data, n, c, years, topics)),
-        el("p", { class: "note" }, "Heller = seltener richtig, dunkler = öfter. n = Zahl der bewerteten Prognosen; bei kleinem n ist die Quote wackelig. Leere Felder: nichts bewertet.")),
+        el("p", { class: "note" }, "Kräftigere Farbe = öfter richtig. n = Zahl der bewerteten Prognosen; bei kleinem n ist die Quote wackelig. Leere Felder: nichts bewertet.")),
       calibration(data)),
     el("h3", {}, "Die Zahlen als Tabelle"),
     table("Trefferquote nach Thema (bewertete Prognosen)", ["Thema", "Pip", "Glöckler"],
