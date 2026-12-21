@@ -12,25 +12,25 @@
   --gl: #d4581f;
   --pip-rgb: 14 101 116;   /* same colors as channels, for heatmap alpha */
   --gl-rgb: 212 88 31;
-  color-scheme: light dark;
+  color-scheme: light;
   --radius: 4px;
   --gap: 1.5rem;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --text: "IBM Plex Sans", system-ui, sans-serif;
 }
 
-/* dark mode: own values from docs/design/CONCEPT.md (contrast computed), not an inversion */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #131518;
-    --ink: #e9ebee;
-    --ink-2: #a8afb8;
-    --line: rgb(233 235 238 / 14%);
-    --pip: #4bb0bf;
-    --gl: #f08a55;
-    --pip-rgb: 75 176 191;
-    --gl-rgb: 240 138 85;
-  }
+/* dark mode: own values from docs/design/CONCEPT.md (contrast computed), not an inversion.
+   data-theme is set in <head> from the saved choice or the system setting. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #131518;
+  --ink: #e9ebee;
+  --ink-2: #a8afb8;
+  --line: rgb(233 235 238 / 14%);
+  --pip: #4bb0bf;
+  --gl: #f08a55;
+  --pip-rgb: 75 176 191;
+  --gl-rgb: 240 138 85;
 }
 
 * { box-sizing: border-box; }
@@ -43,7 +43,14 @@ h2 { font: 600 1.25rem/1.3 var(--text); margin: 0 0 1rem; }
 
 /* header + mode switch */
 .top { display: flex; justify-content: space-between; align-items: center; padding-block: 1rem; border-bottom: 1px solid var(--line); }
-.site { margin: 0; font-weight: 600; }
+/* theme switch */
+.theme { font: inherit; font-size: 0.9rem; color: var(--ink); background: none; border: 0; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0; }
+.theme .track { width: 2.25rem; height: 1.25rem; border: 1px solid var(--ink); border-radius: 999px; position: relative; }
+.theme .knob { position: absolute; top: 2px; left: 2px; width: calc(1.25rem - 6px); height: calc(1.25rem - 6px);
+  border-radius: 50%; background: var(--ink); transition: transform 0.15s; }
+:root[data-theme="dark"] .theme .knob { transform: translateX(1rem); } /* from data-theme, set before paint: no slide on load */
+@media (prefers-reduced-motion: reduce) { .theme .knob { transition: none; } }
 .mode { display: inline-flex; border: 1px solid var(--ink); border-radius: var(--radius); overflow: hidden; }
 .mode button { font: inherit; min-height: 44px; padding: 0 1rem; border: 0; background: var(--paper); color: var(--ink); cursor: pointer; }
 .mode button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
@@ -118,8 +125,8 @@ h2 { font: 600 1.25rem/1.3 var(--text); margin: 0 0 1rem; }
 .heat-cell.pip { background: rgb(var(--pip-rgb) / var(--a)); }
 .heat-cell.gl { background: rgb(var(--gl-rgb) / var(--a)); }
 /* light: only strong petrol takes white text; dark: both switch to surface text from 64 % */
-@media (prefers-color-scheme: light) { .heat-cell.pip.max { color: #ffffff; } }
-@media (prefers-color-scheme: dark) { .heat-cell.strong { color: var(--paper); } }
+:root[data-theme="light"] .heat-cell.pip.max { color: #ffffff; }
+:root[data-theme="dark"] .heat-cell.strong { color: var(--paper); }
 .heat-cell.empty { background: repeating-linear-gradient(45deg, var(--paper) 0 4px, var(--line) 4px 5px); }
 .calib { width: 100%; max-width: 22rem; font: 400 11px var(--text); fill: var(--ink-2); }
 .calib .grid { stroke: var(--line); stroke-width: 1; }

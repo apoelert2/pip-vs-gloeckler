@@ -6,12 +6,15 @@
 <meta name="color-scheme" content="light dark">
 <title>Pip vs. Glöckler: Wer sagt die Zukunft besser voraus?</title>
 <meta name="description" content="Alle Prognosen aus den Jahreswechsel-Folgen des Doppelgänger Tech Talk, ausgewertet.">
+<script>/* set theme before first paint: saved choice, else system setting */
+try { document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+catch { document.documentElement.dataset.theme = "light"; }</script>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
 <body>
 <header class="top">
-  <p class="site">Pip vs. Glöckler</p>
+  <button type="button" id="theme" class="theme" role="switch" aria-checked="false"><span class="track" aria-hidden="true"><span class="knob"></span></span>Dunkel</button>
   <div class="mode" role="group" aria-label="Ansicht">
     <button type="button" data-mode="simple" aria-pressed="true">Einfach</button>
     <button type="button" data-mode="expert" aria-pressed="false">Experte</button>
