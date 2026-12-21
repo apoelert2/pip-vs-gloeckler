@@ -19,3 +19,5 @@ Lauf prüfen: `./run.sh status`, `tail data/run.log`. Erneut starten: `./run.sh`
 ## Offene Punkte
 - Hedging → Wahrscheinlichkeit für Brier-Score festlegen (mit Nutzer)
 - Community-Rating: nur Link auf Discord/GitHub Discussions, kein eigenes Voting
+- Visualisierung (später): Dummy-/Expertenmodus; kreativ = Sprint zweier Comic-Figuren (SVG+CSS), Jahre als Bahnabschnitte, Sieger aufs Treppchen. Erst ohne Fotos; Gesichter nur mit Einwilligung der beiden (Discord fragen)
+- Hosting: statisch via GitHub Pages (0 €), Domain optional später; Impressum/Datenschutz und Markenname beachten
