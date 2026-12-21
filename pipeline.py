@@ -6,8 +6,12 @@ restarted. Run stages via run.sh (it sets the CUDA library paths per stage).
 import email.utils
 import json
 import re
+import shutil
 import socket
+import subprocess
 import sys
+import tempfile
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -21,6 +25,7 @@ SECRETS = Path.home() / ".config" / "pip-vs-gloeckler" / "env"
 YEARS = range(2021, 2026)  # Silvester 2021 .. 2025
 KEYWORDS = re.compile(r"predict|prognose|vorhersag|rückblick|\breview", re.I)  # \b: not "Preview"
 NEIGHBOURS = 3
+MIN_FREE = 2 * 1024**3  # bytes; below this, audio of finished episodes is deleted
 socket.setdefaulttimeout(120)  # unattended run: a stalled download must fail, not hang
 PROMPT_NAMES = "Doppelgänger Tech Talk mit Philipp Glöckler und Philipp Klöckner (Pip)."
 
@@ -96,8 +101,23 @@ def write_atomic(out, data):
     tmp.rename(out)  # half-written files never look "done"
 
 
+def free_space():
+    """Delete audio of fully processed episodes (only inside data/audio) until MIN_FREE is free."""
+    audio_dir = (DATA / "audio").resolve()
+    for ep in json.loads(EPISODES.read_text()):
+        if shutil.disk_usage(DATA).free >= MIN_FREE:
+            return
+        a = path("audio", ep).resolve()
+        if a.parent == audio_dir and a.exists() and all(path(s, ep).exists() for s in ("transcript", "diar", "predictions")):
+            log("disk low, deleting", a.name)
+            a.unlink()
+    if shutil.disk_usage(DATA).free < MIN_FREE:
+        raise SystemExit("disk full: less than 2 GB free, stopping download")  # SystemExit passes each()'s except
+
+
 def download():
     def fn(ep, out):
+        free_space()
         tmp = out.with_suffix(".part")
         urllib.request.urlretrieve(ep["url"], tmp)
         tmp.rename(out)
@@ -172,22 +192,53 @@ Transkript:
 {transcript}"""
 
 
+def deepseek(prompt, key):
+    body = {"model": "deepseek-chat", "temperature": 0, "max_tokens": 8192, "response_format": {"type": "json_object"},
+            "messages": [{"role": "user", "content": prompt}]}
+    req = urllib.request.Request("https://api.deepseek.com/chat/completions", json.dumps(body).encode(),
+                                 {"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        resp = json.loads(r.read())
+    if resp["choices"][0].get("finish_reason") == "length":
+        raise ValueError("answer cut at max_tokens, episode needs splitting")
+    return json.loads(resp["choices"][0]["message"]["content"]), {"model": "deepseek-chat", **resp.get("usage", {})}
+
+
+def claude(prompt):
+    """Fallback: headless Claude Code (user's subscription), all tools off: the transcript is untrusted text."""
+    exe = sorted(Path.home().glob(".vscode/extensions/anthropic.claude-code-*/resources/native-binary/claude"))
+    if not exe:
+        raise RuntimeError("claude CLI not found")
+    with tempfile.TemporaryDirectory() as empty:
+        p = subprocess.run([str(exe[-1]), "-p", "--model", "sonnet", "--tools", "", "--output-format", "json"],
+                           input=prompt, capture_output=True, text=True, timeout=1200, cwd=empty, check=True)
+    r = json.loads(p.stdout)
+    text = r["result"]
+    u = r.get("usage", {})
+    return json.loads(text[text.index("{"):text.rindex("}") + 1]), {
+        "model": "claude-sonnet", "prompt_tokens": u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0),
+        "completion_tokens": u.get("output_tokens", 0), "cost_usd": r.get("total_cost_usd")}
+
+
 def extract():
     key = secret("DEEPSEEK_API_KEY")
+    use_claude = []  # switches for the rest of the run once DeepSeek refuses payment or the key
 
     def fn(ep, out):
         text = label(json.loads(path("transcript", ep).read_text()), json.loads(path("diar", ep).read_text()))
-        body = {"model": "deepseek-chat", "temperature": 0, "max_tokens": 8192, "response_format": {"type": "json_object"},
-                "messages": [{"role": "user", "content": EXTRACT_PROMPT.format(title=ep["title"], date=ep["date"][:10], transcript=text)}]}
-        req = urllib.request.Request("https://api.deepseek.com/chat/completions", json.dumps(body).encode(),
-                                     {"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
-        with urllib.request.urlopen(req, timeout=600) as r:
-            resp = json.loads(r.read())
-        if resp["choices"][0].get("finish_reason") == "length":
-            raise ValueError("answer cut at max_tokens, episode needs splitting")
-        result = json.loads(resp["choices"][0]["message"]["content"])
+        prompt = EXTRACT_PROMPT.format(title=ep["title"], date=ep["date"][:10], transcript=text)
+        if not use_claude:
+            try:
+                result, usage = deepseek(prompt, key)
+            except urllib.error.HTTPError as e:
+                if e.code not in (401, 402):  # 402 = no balance, 401 = key invalid
+                    raise
+                log(f"DeepSeek HTTP {e.code}, falling back to Claude Sonnet")
+                use_claude.append(True)
+        if use_claude:
+            result, usage = claude(prompt)
         result["episode"] = {k: ep[k] for k in ("id", "date", "title")}
-        result["usage"] = resp.get("usage", {})  # summed by status() for the cost estimate
+        result["usage"] = usage  # summed by status() for the cost estimate
         write_atomic(out, json.dumps(result, ensure_ascii=False, indent=1))
     each("predictions", ("transcript", "diar"), fn)
 

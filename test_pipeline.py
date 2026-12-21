@@ -21,3 +21,44 @@ segs = [{"start": 0, "end": 4, "text": "Hallo"}, {"start": 4, "end": 6, "text": 
 turns = [{"start": 0, "end": 6.5, "speaker": "A"}, {"start": 6.5, "end": 10, "speaker": "B"}]
 assert label(segs, turns) == "[00:00] A: Hallo Pip.\n[00:06] B: Moin.\n[01:10] ?: Stille?", label(segs, turns)
 print("ok")
+
+# --- fallbacks: disk cleanup only touches finished episodes, DeepSeek 402 switches to Claude
+import json  # noqa: E402
+import tempfile  # noqa: E402
+import urllib.error  # noqa: E402
+from pathlib import Path  # noqa: E402
+from types import SimpleNamespace  # noqa: E402
+
+with tempfile.TemporaryDirectory() as tmp:
+    pipeline.ROOT = pipeline.DATA = Path(tmp)
+    pipeline.EPISODES = Path(tmp) / "episodes.json"
+    eps = [{"id": "done", "date": "2025-01-01", "title": "t"}, {"id": "open", "date": "2025-01-02", "title": "t"}]
+    pipeline.EPISODES.write_text(json.dumps(eps))
+    for stage in ("audio", "transcript", "diar", "predictions"):
+        for ep in eps:
+            if stage == "audio" or ep["id"] == "done":
+                pipeline.path(stage, ep).parent.mkdir(parents=True, exist_ok=True)
+                pipeline.path(stage, ep).write_text("{}")
+    free = iter([0] + [10**12] * 9)  # low until one file is gone
+    pipeline.shutil = SimpleNamespace(disk_usage=lambda _: SimpleNamespace(free=next(free)))
+    pipeline.free_space()
+    assert not pipeline.path("audio", eps[0]).exists() and pipeline.path("audio", eps[1]).exists()
+
+    pipeline.shutil = SimpleNamespace(disk_usage=lambda _: SimpleNamespace(free=0))
+    try:
+        pipeline.free_space()
+        raise AssertionError("must stop when disk stays full")
+    except SystemExit:
+        pass
+
+    pipeline.secret = lambda _: "k"
+    pipeline.label = lambda *_: "text"
+    pipeline.path("predictions", eps[0]).unlink()
+
+    def no_money(*_):
+        raise urllib.error.HTTPError("u", 402, "Payment Required", {}, None)
+    pipeline.deepseek = no_money
+    pipeline.claude = lambda _: ({"predictions": []}, {"model": "claude-sonnet"})
+    pipeline.extract()
+    assert json.loads(pipeline.path("predictions", eps[0]).read_text())["usage"]["model"] == "claude-sonnet"
+print("fallbacks ok")
