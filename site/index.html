@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip vs. Glöckler: Wer sagt die Zukunft besser voraus?</title>
+<meta name="description" content="Alle Prognosen aus den Jahreswechsel-Folgen des Doppelgänger Tech Talk, ausgewertet.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <p class="site">Pip vs. Glöckler</p>
+  <div class="mode" role="group" aria-label="Ansicht">
+    <button type="button" data-mode="simple" aria-pressed="true">Einfach</button>
+    <button type="button" data-mode="expert" aria-pressed="false">Experte</button>
+  </div>
+</header>
+
+<main>
+  <section class="score" aria-labelledby="score-h">
+    <h1 id="score-h" class="board">
+      <span class="pip">Pip <b id="s-pip">0</b></span><span class="colon">:</span><span class="gl"><b id="s-gl">0</b> Glöckler</span>
+    </h1>
+    <p id="score-context" class="context"></p>
+  </section>
+
+  <section class="lanes" aria-label="Punkte pro Jahr">
+    <div id="lanes"></div>
+  </section>
+
+  <section id="expert" class="expert" hidden aria-labelledby="expert-h">
+    <h2 id="expert-h">Für Statistik-Fans</h2>
+    <div id="expert-body"></div>
+  </section>
+
+  <section class="list" aria-labelledby="list-h">
+    <h2 id="list-h">Alle Prognosen</h2>
+    <form id="filters" class="filters">
+      <label>Jahr <select name="year"><option value="">alle</option></select></label>
+      <label>Person <select name="speaker"><option value="">beide</option><option>Pip</option><option>Glöckler</option></select></label>
+      <label>Thema <select name="topic"><option value="">alle</option></select></label>
+      <label>Status <select name="status"><option value="">alle</option><option>eingetroffen</option><option>teilweise</option><option>falsch</option><option>offen</option></select></label>
+    </form>
+    <p id="count" class="context" aria-live="polite"></p>
+    <ol id="predictions" class="predictions"></ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Inoffizielles Fan-Projekt, nicht verbunden mit dem Podcast. Prognosen automatisch aus Transkripten gezogen und mit Quellen bewertet; Fehler sind möglich.</p>
+  <p><a href="https://github.com/apoelert2/pip-vs-gloeckler">Methode und Daten auf GitHub</a>. Schriften: Barlow Condensed, IBM Plex Sans (SIL OFL 1.1).</p>
+</footer>
+</body>
+</html>

@@ -7,7 +7,7 @@
 | 2 Episodes | ✅ 30 episodes (`results/episodes.json`) |
 | 3 Pipeline | ✅ Review 1 done (download timeout, max_tokens); full run started 2026-12-21 20:58 |
 | 4 Evaluation | ⏳ Claude agents with web search, then review 2, then make repo public |
-| 5 Leaderboard | ⏳ rudimentary (Markdown/CSV) |
+| 5 Leaderboard | ⏳ Variant B built in `site/` (first draft, 1 episode, unscored); Pages + Discord test after phase 4 |
 
 Check the run: `./run.sh status`, `tail data/run.log`. Restart: `./run.sh` (skips finished work).
 
