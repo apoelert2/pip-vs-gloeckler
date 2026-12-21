@@ -25,6 +25,7 @@ Secrets: `~/.config/pip-vs-gloeckler/env` with `DEEPSEEK_API_KEY=` and `HF_TOKEN
 Static site in `site/` (German UI, variant B "Ergebnistafel", see `docs/design/CONCEPT.md`).
 ```bash
 python3 tools/build_site.py                          # results/ -> site/data.json
+python3 tools/effort.py --site                       # time, tokens, cost -> site/effort.json (footer)
 python3 -m http.server 8765 --directory site         # open http://127.0.0.1:8765
 ```
 All strings in `data.json` derive from LLM output and are rendered as text only (no innerHTML), links only if `https://`.

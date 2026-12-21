@@ -11,7 +11,7 @@
 
 Check the run: `./run.sh status`, `tail data/run.log`. Restart: `./run.sh` (skips finished work).
 
-## Effort (Claude, API list price; `python3 tools/claude_cost.py`)
+## Effort (Claude, API list price; `python3 tools/effort.py`)
 | Time | elapsed | Cost |
 |---|---|---|
 | Pipeline start | 0h 41m (since 20:18) | ~$3.55 |
