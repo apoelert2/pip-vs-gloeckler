@@ -194,7 +194,9 @@ Transkript:
 
 
 def deepseek(prompt, key):
-    body = {"model": "deepseek-chat", "temperature": 0, "max_tokens": 8192, "response_format": {"type": "json_object"},
+    # thinking off: deepseek-flash thinks by default; episode 2025-01-03 was extracted without it (consistency, cost)
+    body = {"model": "deepseek-flash", "thinking": {"type": "disabled"}, "temperature": 0, "max_tokens": 8192,
+            "response_format": {"type": "json_object"},
             "messages": [{"role": "user", "content": prompt}]}
     req = urllib.request.Request("https://api.deepseek.com/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
@@ -202,8 +204,9 @@ def deepseek(prompt, key):
         resp = json.loads(r.read())
     if resp["choices"][0].get("finish_reason") == "length":
         raise ValueError("answer cut at max_tokens, episode needs splitting")
-    # served_model: "deepseek-chat" is an alias; record which model actually answered (pricing differs)
-    return json.loads(resp["choices"][0]["message"]["content"]), {"model": "deepseek-chat", "served_model": resp.get("model"), **resp.get("usage", {})}
+    # "at" decides peak vs. off-peak price; served_model records which model actually answered
+    return json.loads(resp["choices"][0]["message"]["content"]), {
+        "model": "deepseek-flash", "served_model": resp.get("model"), "at": datetime.now(timezone.utc).isoformat(), **resp.get("usage", {})}
 
 
 def claude_cli(prompt):

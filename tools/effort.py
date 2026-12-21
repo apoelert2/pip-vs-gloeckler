@@ -15,10 +15,15 @@ PRICES = {
     "claude-sonnet-5-5": (2, 10, 2.5, 4, 0.10),
     "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.20, 0.01),
 }
-# $/1M tokens: input cache hit, input cache miss, output. deepseek-flash PEAK price (user screenshot of the
-# DeepSeek pricing page, 2026-12-21); peak is the conservative choice since off-peak hours are unknown.
-# shortcut: assumes the alias deepseek-chat is served by deepseek-flash; check usage.served_model after the run
+# $/1M tokens: input cache hit, input cache miss, output. deepseek-flash peak price (DeepSeek pricing page, 2026-12-21).
+# Off-peak is half. Peak: Mon-Fri 01:00-04:00 and 06:00-10:00 UTC. The old alias deepseek-chat is billed as flash.
 DEEPSEEK_PRICE = (0.006, 0.3, 1.2)
+DEEPSEEK_MODELS = ("deepseek-flash", "deepseek-chat")
+
+
+def peak(t):
+    # shortcut: ignores Chinese public holidays (off-peak there), so it can only overestimate
+    return t.weekday() < 5 and (1 <= t.hour < 4 or 6 <= t.hour < 10)
 IDLE = 600  # seconds; longer gaps between actions are breaks, not work
 TRANSCRIPTS = Path.home() / ".claude/projects" / str(ROOT).replace("/", "-")
 
@@ -46,15 +51,19 @@ def claude_usage():
 
 
 def deepseek_usage():
-    hit = miss = outs = 0
+    tokens_in = outs = 0
+    cost = 0.0
     for f in (ROOT / "results" / "predictions").glob("*.json"):
         u = json.loads(f.read_text()).get("usage", {})
-        if u.get("model", "deepseek-chat") == "deepseek-chat":
-            hit += u.get("prompt_cache_hit_tokens", 0)
-            miss += u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
-            outs += u.get("completion_tokens", 0)
-    cost = (hit * DEEPSEEK_PRICE[0] + miss * DEEPSEEK_PRICE[1] + outs * DEEPSEEK_PRICE[2]) / 1e6
-    return hit + miss, outs, cost
+        if u.get("model", "deepseek-chat") not in DEEPSEEK_MODELS:
+            continue  # Claude fallback is counted with the Claude sessions
+        at = datetime.fromisoformat(u["at"]) if "at" in u else datetime.fromtimestamp(f.stat().st_mtime, timezone.utc)
+        hit, miss = u.get("prompt_cache_hit_tokens", 0), u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
+        out = u.get("completion_tokens", 0)
+        factor = 1 if peak(at) else 0.5
+        cost += factor * (hit * DEEPSEEK_PRICE[0] + miss * DEEPSEEK_PRICE[1] + out * DEEPSEEK_PRICE[2]) / 1e6
+        tokens_in, outs = tokens_in + hit + miss, outs + out
+    return tokens_in, outs, cost
 
 
 def main():
@@ -66,7 +75,7 @@ def main():
     print(f"Start {start.astimezone():%Y-%m-%d %H:%M}, active {int(active // 3600)}h {int(active % 3600 // 60):02d}m")
     for model, t in sorted(tot.items()):
         print(f"{model:18} in {t[0]:>8,} out {t[1]:>8,} cache-write {t[2] + t[3]:>9,} cache-read {t[4]:>11,}")
-    print(f"Claude total ~${c_cost:.2f} (API list price); DeepSeek in {d_in:,} out {d_out:,}, ~${d_cost:.3f} (peak price)")
+    print(f"Claude total ~${c_cost:.2f} (API list price); DeepSeek in {d_in:,} out {d_out:,}, ~${d_cost:.3f}")
     if "--site" in sys.argv:
         (ROOT / "site" / "effort.json").write_text(json.dumps({
             "start": start.isoformat(), "updated": datetime.now(timezone.utc).isoformat(), "active_minutes": round(active / 60),
@@ -76,4 +85,6 @@ def main():
 
 
 if __name__ == "__main__":
+    assert peak(datetime(2026, 12, 22, 2, tzinfo=timezone.utc)) and not peak(datetime(2026, 12, 22, 5, tzinfo=timezone.utc))
+    assert not peak(datetime(2026, 12, 26, 2, tzinfo=timezone.utc))  # Saturday
     main()

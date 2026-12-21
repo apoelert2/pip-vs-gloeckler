@@ -31,3 +31,11 @@ Date: 2026-12-21. The repository language is English. Exceptions:
 - The extraction prompt in `pipeline.py` stays German. The transcripts are German and its output values feed the German dashboard.
   One episode was already extracted with it, so switching would make the data inconsistent.
 - The dashboard itself is German.
+
+## Addendum: model name and thinking (2026-12-21)
+DeepSeek renamed its models: `deepseek-flash` (served by DeepSeek-V4.1-Flash-1214) and `deepseek-v4-pro`.
+The pipeline now calls `deepseek-flash` with `"thinking": {"type": "disabled"}`. Verified with two test calls:
+the default is thinking (extra reasoning tokens, slower, more expensive); disabled answers directly.
+The first episode (2025-01-03) was extracted via the old alias `deepseek-chat` without thinking, so all episodes
+are extracted the same way. Each call stores `served_model` and a UTC timestamp `at`; `tools/effort.py` prices it
+at the peak rate (Mon-Fri 01:00-04:00 and 06:00-10:00 UTC) or half of it off-peak.
