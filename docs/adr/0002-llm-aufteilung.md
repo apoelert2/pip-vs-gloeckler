@@ -19,3 +19,9 @@ Antwortet DeepSeek mit 402 (kein Guthaben) oder 401 (Key ungültig), extrahiert 
 Claude Sonnet über die headless Claude-Code-CLI (Abo des Nutzers). Die CLI läuft mit `--tools ""` in einem
 leeren Temp-Ordner: Transkripte sind fremder Text, eine eingeschleuste Anweisung kann so nichts ausführen.
 Das Modell steht je Folge in `usage.model`.
+
+## Nachtrag: Wiederholung und Diagnose
+`run.sh` macht bis zu 3 Durchläufe und hört auf, sobald einer nichts mehr ändert. Bleiben Schritte offen,
+schreibt Claude Sonnet (headless, ohne Tools) eine Diagnose nach `data/DIAGNOSE.md`. Es bekommt nur Status,
+Log-Auszug und Code übergeben, nie Secrets. Selbst repariert wird nichts: ein unbeaufsichtigter Agent, der fremden
+Text liest und Code ändert, wäre ein Einfallstor.

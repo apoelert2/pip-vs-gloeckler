@@ -19,8 +19,15 @@ distrobox-host-exec systemd-inhibit --what=sleep:idle --why="pip-vs-gloeckler" s
 trap 'kill $INH 2>/dev/null' EXIT
 
 [ -f results/episodes.json ] || py select
-py download
-LD_LIBRARY_PATH=$HOSTLIB:$NV/cublas/lib:$NV/cudnn/lib py transcribe  # ctranslate2 is built for CUDA 12
-LD_LIBRARY_PATH=$HOSTLIB py diarize                                  # torch brings its own CUDA 13
-py extract
+for pass in 1 2 3; do  # retries transient failures; stops early when a pass changes nothing
+  before=$(py pending)
+  echo "=== pass $pass, open steps: $before"
+  py download
+  LD_LIBRARY_PATH=$HOSTLIB:$NV/cublas/lib:$NV/cudnn/lib py transcribe  # ctranslate2 is built for CUDA 12
+  LD_LIBRARY_PATH=$HOSTLIB py diarize                                  # torch brings its own CUDA 13
+  py extract
+  after=$(py pending)
+  [ "$after" -eq 0 ] || [ "$after" -ge "$before" ] && break
+done
 py status
+[ "$(py pending)" -gt 0 ] && py diagnose
