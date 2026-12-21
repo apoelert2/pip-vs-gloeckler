@@ -1,0 +1,9 @@
+# audio + full transcripts stay local (copyright, size)
+data/
+# secrets never in repo; they live in ~/.config/pip-vs-gloeckler/env
+.env
+*.env
+*.key
+.venv/
+__pycache__/
+*.log

@@ -1,0 +1,3 @@
+#!/bin/sh
+# block commits containing secrets
+exec gitleaks git --pre-commit --staged --redact --no-banner

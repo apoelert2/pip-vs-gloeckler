@@ -1,0 +1,11 @@
+[project]
+name = "pip-vs-gloeckler"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "faster-whisper",
+    "pyannote.audio",
+    "nvidia-cublas-cu12",  # ctranslate2 is built against CUDA 12, torch ships CUDA 13
+    "nvidia-cudnn-cu12",
+    "av<16",  # faster-whisper 1.2.1 passes metadata_errors, removed in av 16
+]

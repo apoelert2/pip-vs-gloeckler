@@ -1,0 +1,209 @@
+"""pip-vs-gloeckler pipeline: select -> download -> transcribe -> diarize -> extract.
+
+Each stage skips episodes whose output file already exists, so any run can be
+restarted. Run stages via run.sh (it sets the CUDA library paths per stage).
+"""
+import email.utils
+import json
+import re
+import socket
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+DATA = ROOT / "data"
+FEED_URL = "https://feeds.megaphone.fm/LINDALA4208458418"
+EPISODES = ROOT / "results" / "episodes.json"
+SECRETS = Path.home() / ".config" / "pip-vs-gloeckler" / "env"
+YEARS = range(2021, 2026)  # Silvester 2021 .. 2025
+KEYWORDS = re.compile(r"predict|prognose|vorhersag|rückblick|\breview", re.I)  # \b: not "Preview"
+NEIGHBOURS = 3
+socket.setdefaulttimeout(120)  # unattended run: a stalled download must fail, not hang
+PROMPT_NAMES = "Doppelgänger Tech Talk mit Philipp Glöckler und Philipp Klöckner (Pip)."
+
+
+def log(*a):
+    print(datetime.now().strftime("%H:%M:%S"), *a, flush=True)
+
+
+def secret(name):
+    # parse the env file ourselves: values never touch argv, the shell or logs
+    for line in SECRETS.read_text().splitlines():
+        k, _, v = line.partition("=")
+        if k.strip() == name:
+            return v.strip()
+    raise SystemExit(f"{name} missing in {SECRETS}")
+
+
+def select_items(items):
+    """items: [(datetime, title, url)] -> selected subset, sorted by date."""
+    items = sorted(items)
+    chosen = set()
+    for y in YEARS:
+        cut = datetime(y, 12, 31, 23, 59, 59, tzinfo=timezone.utc)
+        before = [i for i in items if i[0] <= cut]
+        after = [i for i in items if i[0] > cut]
+        chosen.update(before[-NEIGHBOURS:] + after[:NEIGHBOURS])
+        lo, hi = datetime(y, 12, 1, tzinfo=timezone.utc), datetime(y + 1, 1, 31, tzinfo=timezone.utc)
+        chosen.update(i for i in items if lo <= i[0] <= hi and KEYWORDS.search(i[1]))
+    return sorted(chosen)
+
+
+def select():
+    DATA.mkdir(exist_ok=True)
+    urllib.request.urlretrieve(FEED_URL, DATA / "feed.xml")
+    def when(i):  # "-0000" pubDates parse as naive
+        d = email.utils.parsedate_to_datetime(i.findtext("pubDate"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    items = [(when(i), i.findtext("title"), i.find("enclosure").get("url"))
+             for i in ET.parse(DATA / "feed.xml").getroot().iter("item")]
+    eps = [{"id": d.strftime("%Y-%m-%d"), "date": d.isoformat(), "title": t, "url": u} for d, t, u in select_items(items)]
+    assert len({e["id"] for e in eps}) == len(eps), "two episodes on one day: id scheme needs a suffix"
+    EPISODES.write_text(json.dumps(eps, ensure_ascii=False, indent=1))
+    log(f"{len(eps)} episodes selected")
+
+
+def path(stage, ep):
+    base = ROOT / "results" if stage == "predictions" else DATA  # only extracted predictions get committed
+    return base / stage / f"{ep['id']}.{'mp3' if stage == 'audio' else 'json'}"
+
+
+def todo(stage, needs=()):
+    for ep in json.loads(EPISODES.read_text()):
+        out = path(stage, ep)
+        if out.exists() or not all(path(n, ep).exists() for n in needs):
+            continue
+        out.parent.mkdir(parents=True, exist_ok=True)
+        yield ep, out
+
+
+def each(stage, needs, fn):
+    """Run fn per pending episode; one failure is logged and retried on the next run."""
+    for ep, out in todo(stage, needs):
+        log(stage, ep["id"])
+        try:
+            fn(ep, out)
+        except Exception as e:  # noqa: BLE001
+            log("FAIL", stage, ep["id"], type(e).__name__, str(e)[:200])
+
+
+def write_atomic(out, data):
+    tmp = out.with_suffix(".part")
+    tmp.write_text(data)
+    tmp.rename(out)  # half-written files never look "done"
+
+
+def download():
+    def fn(ep, out):
+        tmp = out.with_suffix(".part")
+        urllib.request.urlretrieve(ep["url"], tmp)
+        tmp.rename(out)
+    each("audio", (), fn)
+
+
+def transcribe():
+    from faster_whisper import BatchedInferencePipeline, WhisperModel
+    model = []  # loaded lazily, only if there is work
+
+    def fn(ep, out):
+        model or model.append(BatchedInferencePipeline(WhisperModel("large-v3-turbo", device="cuda", compute_type="int8_float16")))
+        segs, _ = model[0].transcribe(str(path("audio", ep)), language="de", batch_size=16, initial_prompt=PROMPT_NAMES)
+        write_atomic(out, json.dumps([{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()} for s in segs], ensure_ascii=False))
+    each("transcript", ("audio",), fn)
+
+
+def diarize():
+    import torch
+    from faster_whisper.audio import decode_audio
+    from pyannote.audio import Pipeline
+    pipe = []
+
+    def fn(ep, out):
+        pipe or pipe.append(Pipeline.from_pretrained("pyannote/speaker-diarization-community-1", token=secret("HF_TOKEN")).to(torch.device("cuda")))
+        wav = torch.from_numpy(decode_audio(str(path("audio", ep)))).unsqueeze(0)  # PyAV decode, no ffmpeg needed
+        res = pipe[0]({"waveform": wav, "sample_rate": 16000}, min_speakers=2, max_speakers=4)
+        turns = [{"start": round(t.start, 2), "end": round(t.end, 2), "speaker": s}
+                 for t, _, s in res.speaker_diarization.itertracks(yield_label=True)]
+        write_atomic(out, json.dumps(turns))
+    each("diar", ("audio",), fn)
+
+
+def label(segments, turns):
+    """Give each whisper segment the diarization speaker with the most overlap."""
+    out = []
+    for s in segments:
+        best = max(turns, key=lambda t: min(s["end"], t["end"]) - max(s["start"], t["start"]), default=None)
+        ov = best and min(s["end"], best["end"]) - max(s["start"], best["start"])
+        spk = best["speaker"] if ov and ov > 0 else "?"
+        m, sec = divmod(int(s["start"]), 60)
+        if out and out[-1][1] == spk:
+            out[-1][2] += " " + s["text"]
+        else:
+            out.append([f"{m:02d}:{sec:02d}", spk, s["text"]])
+    return "\n".join(f"[{t}] {spk}: {txt}" for t, spk, txt in out)
+
+
+EXTRACT_PROMPT = """Du analysierst ein Transkript des Podcasts "Doppelgänger Tech Talk" mit zwei Hosts:
+- "Glöckler" = Philipp Glöckler (Moderator)
+- "Pip" = Philipp Klöckner (Tech-Analyst)
+Achtung: Die Spracherkennung verwechselt die Nachnamen oft. Ordne über den Kontext zu (Anrede "Pip", Selbstvorstellung, Rollen).
+Sprecherlabels (SPEAKER_xx) stammen aus automatischer Sprechertrennung und können Fehler enthalten.
+
+Folge: {title} ({date})
+
+Gib NUR JSON zurück:
+{{"speaker_map": {{"SPEAKER_00": "Glöckler|Pip|Gast|unklar", ...}},
+ "predictions": [{{"speaker": "Glöckler|Pip|unklar", "about_year": 2025, "claim": "präzise, überprüfbare Aussage auf Deutsch",
+   "quote": "max. 25 Wörter wörtlich", "time": "mm:ss", "confidence_speaker": "hoch|mittel|niedrig",
+   "topic": "KI|Big Tech|Krypto|Börse/Makro|Startups/VC|Politik/Regulierung|E-Commerce|Sonstiges",
+   "hedging": "sicher|wahrscheinlich|vielleicht|Scherz", "deadline": "YYYY-MM-DD oder null"}}],
+ "self_reviews": [{{"speaker": "Glöckler|Pip|unklar", "about_year": 2024, "claim": "...", "their_verdict": "richtig|falsch|teilweise|offen", "time": "mm:ss"}}]}}
+
+"predictions": nur echte Zukunftsprognosen (Wetten, Vorhersagen, "ich glaube X passiert bis ..."), keine Meinungen über die Gegenwart.
+"hedging": wie sicher der Sprecher klingt ("sicher" = "100%", "ich wette"; "vielleicht" = "könnte sein"); "Scherz" für offensichtlich nicht ernst gemeinte.
+"deadline": bis wann die Prognose eintreten soll; ohne Angabe Ende von about_year.
+"self_reviews": wenn die Hosts frühere Predictions selbst bewerten.
+Leere Listen, wenn nichts vorkommt.
+
+Transkript:
+{transcript}"""
+
+
+def extract():
+    key = secret("DEEPSEEK_API_KEY")
+
+    def fn(ep, out):
+        text = label(json.loads(path("transcript", ep).read_text()), json.loads(path("diar", ep).read_text()))
+        body = {"model": "deepseek-chat", "temperature": 0, "max_tokens": 8192, "response_format": {"type": "json_object"},
+                "messages": [{"role": "user", "content": EXTRACT_PROMPT.format(title=ep["title"], date=ep["date"][:10], transcript=text)}]}
+        req = urllib.request.Request("https://api.deepseek.com/chat/completions", json.dumps(body).encode(),
+                                     {"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
+        with urllib.request.urlopen(req, timeout=600) as r:
+            resp = json.loads(r.read())
+        if resp["choices"][0].get("finish_reason") == "length":
+            raise ValueError("answer cut at max_tokens, episode needs splitting")
+        result = json.loads(resp["choices"][0]["message"]["content"])
+        result["episode"] = {k: ep[k] for k in ("id", "date", "title")}
+        result["usage"] = resp.get("usage", {})  # summed by status() for the cost estimate
+        write_atomic(out, json.dumps(result, ensure_ascii=False, indent=1))
+    each("predictions", ("transcript", "diar"), fn)
+
+
+def status():
+    eps = json.loads(EPISODES.read_text())
+    stages = ("audio", "transcript", "diar", "predictions")
+    print("id         " + " ".join(f"{s[:5]:>5}" for s in stages) + "  title")
+    for ep in eps:
+        print(ep["id"], " ".join(f"{'x' if path(s, ep).exists() else '.':>5}" for s in stages), "", ep["title"][:60])
+    u = [json.loads(path("predictions", ep).read_text()).get("usage", {}) for ep in eps if path("predictions", ep).exists()]
+    print("DeepSeek tokens: in", sum(x.get("prompt_tokens", 0) for x in u), "out", sum(x.get("completion_tokens", 0) for x in u))
+
+
+if __name__ == "__main__":
+    stage = sys.argv[1] if len(sys.argv) > 1 else "status"
+    if stage not in ("select", "download", "transcribe", "diarize", "extract", "status"):
+        raise SystemExit(__doc__)
+    globals()[stage]()
