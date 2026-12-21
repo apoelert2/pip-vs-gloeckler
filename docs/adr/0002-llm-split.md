@@ -39,3 +39,10 @@ the default is thinking (extra reasoning tokens, slower, more expensive); disabl
 The first episode (2025-01-03) was extracted via the old alias `deepseek-chat` without thinking, so all episodes
 are extracted the same way. Each call stores `served_model` and a UTC timestamp `at`; `tools/effort.py` prices it
 at the peak rate (Mon-Fri 01:00-04:00 and 06:00-10:00 UTC) or half of it off-peak.
+
+## Addendum: thinking comparison run (2026-12-21)
+Whether thinking improves extraction (speaker attribution, prediction vs. opinion) is unknown, so it is measured,
+not assumed. After the main extraction, `extract_thinking` re-extracts every episode with thinking enabled into
+`results/predictions_thinking/`. It stops once its estimated cost reaches USD 5 (`THINKING_BUDGET_USD`, priced
+per call by peak/off-peak time). No Claude fallback for this optional stage. Phase 4 compares both on a sample
+and keeps the better one.

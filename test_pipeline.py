@@ -62,3 +62,24 @@ with tempfile.TemporaryDirectory() as tmp:
     pipeline.extract()
     assert json.loads(pipeline.path("predictions", eps[0]).read_text())["usage"]["model"] == "claude-sonnet"
 print("fallbacks ok")
+
+# --- thinking re-extraction stops at the budget
+with tempfile.TemporaryDirectory() as tmp:
+    pipeline.ROOT = pipeline.DATA = Path(tmp)
+    pipeline.EPISODES = Path(tmp) / "episodes.json"
+    pipeline.EPISODES.write_text(json.dumps([{"id": "a", "date": "2025-01-01", "title": "t"}, {"id": "b", "date": "2025-01-02", "title": "t"}]))
+    for s in ("transcript", "diar"):
+        for i in "ab":
+            pipeline.path(s, {"id": i}).parent.mkdir(parents=True, exist_ok=True)
+            pipeline.path(s, {"id": i}).write_text("[]")
+    pricey = {"prompt_cache_miss_tokens": 10**8, "completion_tokens": 0, "at": "2026-12-22T02:00:00+00:00"}  # $30 at peak
+    calls = []
+    pipeline.deepseek = lambda *a, **k: (calls.append(1) or ({"predictions": []}, pricey))
+    try:
+        pipeline.extract_thinking()
+        raise AssertionError("must stop once the budget is spent")
+    except SystemExit:
+        pass
+    assert len(calls) == 1 and pipeline.path("predictions_thinking", {"id": "a"}).exists()
+    assert pipeline.deepseek_cost(pricey, pipeline.datetime(2026, 12, 26, 2, tzinfo=pipeline.timezone.utc)) == 15  # Saturday: half
+print("thinking budget ok")

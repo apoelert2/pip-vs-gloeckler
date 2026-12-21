@@ -25,6 +25,10 @@ SECRETS = Path.home() / ".config" / "pip-vs-gloeckler" / "env"
 YEARS = range(2021, 2026)  # New Year 2021/22 .. 2025/26
 KEYWORDS = re.compile(r"predict|prognose|vorhersag|rückblick|\breview", re.I)  # \b: not "Preview"
 NEIGHBOURS = 3
+THINKING_BUDGET_USD = 5.0  # hard stop for the optional thinking re-extraction
+# DeepSeek $/1M tokens (input cache hit, input cache miss, output), deepseek-flash peak price (pricing page, 2026-12-21).
+# Off-peak is half. Peak: Mon-Fri 01:00-04:00 and 06:00-10:00 UTC. tools/effort.py uses the same numbers.
+DEEPSEEK_PRICE = (0.006, 0.3, 1.2)
 MIN_FREE = 2 * 1024**3  # bytes; below this, audio of finished episodes is deleted
 socket.setdefaulttimeout(120)  # unattended run: a stalled download must fail, not hang
 PROMPT_NAMES = "Doppelgänger Tech Talk mit Philipp Glöckler und Philipp Klöckner (Pip)."
@@ -71,8 +75,19 @@ def select():
     log(f"{len(eps)} episodes selected")
 
 
+def peak(t):
+    # shortcut: ignores Chinese public holidays (off-peak there), so estimates can only be too high
+    return t.weekday() < 5 and (1 <= t.hour < 4 or 6 <= t.hour < 10)
+
+
+def deepseek_cost(u, at):
+    hit, miss = u.get("prompt_cache_hit_tokens", 0), u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
+    full = (hit * DEEPSEEK_PRICE[0] + miss * DEEPSEEK_PRICE[1] + u.get("completion_tokens", 0) * DEEPSEEK_PRICE[2]) / 1e6
+    return full if peak(at) else full / 2
+
+
 def path(stage, ep):
-    base = ROOT / "results" if stage == "predictions" else DATA  # only extracted predictions get committed
+    base = ROOT / "results" if stage.startswith("predictions") else DATA  # only extracted predictions get committed
     return base / stage / f"{ep['id']}.{'mp3' if stage == 'audio' else 'json'}"
 
 
@@ -193,10 +208,11 @@ Transkript:
 {transcript}"""
 
 
-def deepseek(prompt, key):
-    # thinking off: deepseek-flash thinks by default; episode 2025-01-03 was extracted without it (consistency, cost)
-    body = {"model": "deepseek-flash", "thinking": {"type": "disabled"}, "temperature": 0, "max_tokens": 8192,
-            "response_format": {"type": "json_object"},
+def deepseek(prompt, key, thinking=False):
+    # deepseek-flash thinks by default; the main extraction runs without (consistency with 2025-01-03, cost),
+    # extract_thinking re-runs with it so phase 4 can compare quality. Reasoning tokens count toward max_tokens.
+    body = {"model": "deepseek-flash", "thinking": {"type": "enabled" if thinking else "disabled"}, "temperature": 0,
+            "max_tokens": 32768 if thinking else 8192, "response_format": {"type": "json_object"},
             "messages": [{"role": "user", "content": prompt}]}
     req = urllib.request.Request("https://api.deepseek.com/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
@@ -253,7 +269,28 @@ def extract():
     each("predictions", ("transcript", "diar"), fn)
 
 
-STAGES = ("audio", "transcript", "diar", "predictions")
+def extract_thinking():
+    """Optional second extraction with thinking, into results/predictions_thinking/, capped at THINKING_BUDGET_USD."""
+    key = secret("DEEPSEEK_API_KEY")
+    out_dir = ROOT / "results" / "predictions_thinking"
+
+    def spent():
+        files = out_dir.glob("*.json") if out_dir.exists() else []
+        return sum(deepseek_cost(u, datetime.fromisoformat(u["at"])) for u in (json.loads(f.read_text())["usage"] for f in files))
+
+    def fn(ep, out):
+        if spent() >= THINKING_BUDGET_USD:
+            raise SystemExit(f"thinking budget of ${THINKING_BUDGET_USD} reached, stopping extract_thinking")
+        text = label(json.loads(path("transcript", ep).read_text()), json.loads(path("diar", ep).read_text()))
+        result, usage = deepseek(EXTRACT_PROMPT.format(title=ep["title"], date=ep["date"][:10], transcript=text), key, thinking=True)
+        result["episode"] = {k: ep[k] for k in ("id", "date", "title")}
+        result["usage"] = usage
+        write_atomic(out, json.dumps(result, ensure_ascii=False, indent=1))
+    each("predictions_thinking", ("transcript", "diar"), fn)
+    log(f"thinking extraction spent ~${spent():.2f} of ${THINKING_BUDGET_USD}")
+
+
+STAGES = ("audio", "transcript", "diar", "predictions", "predictions_thinking")
 
 
 def pending():
@@ -296,7 +333,7 @@ def diagnose():
 
 def status():
     eps = json.loads(EPISODES.read_text())
-    print("id         " + " ".join(f"{s[:5]:>5}" for s in STAGES) + "  title")
+    print("id         " + " ".join(f"{s.split('_')[-1][:5]:>5}" for s in STAGES) + "  title")  # ..., predi, think
     for ep in eps:
         print(ep["id"], " ".join(f"{'x' if path(s, ep).exists() else '.':>5}" for s in STAGES), "", ep["title"][:60])
     u = [json.loads(path("predictions", ep).read_text()).get("usage", {}) for ep in eps if path("predictions", ep).exists()]
@@ -305,6 +342,6 @@ def status():
 
 if __name__ == "__main__":
     stage = sys.argv[1] if len(sys.argv) > 1 else "status"
-    if stage not in ("select", "download", "transcribe", "diarize", "extract", "status", "pending", "diagnose"):
+    if stage not in ("select", "download", "transcribe", "diarize", "extract", "status", "pending", "diagnose", "extract_thinking"):
         raise SystemExit(__doc__)
     globals()[stage]()

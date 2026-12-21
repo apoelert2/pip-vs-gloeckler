@@ -17,6 +17,7 @@ Check the run: `./run.sh status`, `tail data/run.log`. Restart: `./run.sh` (skip
 | Pipeline start | 0h 41m (since 20:18) | ~$3.55 |
 
 ## Open items
+- Phase 4: compare `predictions/` vs. `predictions_thinking/` on a sample, keep the better extraction (ADR 0002)
 - Hedging: define the probability used for the Brier score (with the user)
 - Community rating: only a link to Discord/GitHub Discussions, no own voting
 - Visualization (later): novice/expert mode; creative = sprint of two comic figures (SVG+CSS), years as track sections, winner on the podium. Figures without photos, recognizable by features: Pip (Klöckner) = grey hair, short stubble beard, laptop in hand; Glöckler = black cap, black-framed glasses, golf club. Real faces only with consent (Discord)

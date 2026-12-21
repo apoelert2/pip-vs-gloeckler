@@ -4,7 +4,7 @@ Who makes better predictions in the Doppelgänger Tech Talk: Pip or Glöckler?
 The analysis covers the episodes around the turn of the year 2021/22 to 2025/26 (keyword matches plus 3 episodes before and after New Year's Eve each).
 
 ## Pipeline
-`select → download → transcribe (faster-whisper) → diarize (pyannote) → extract (DeepSeek)`, followed by evaluation with Claude.
+`select → download → transcribe (faster-whisper) → diarize (pyannote) → extract (DeepSeek) → extract_thinking (DeepSeek with thinking, max USD 5)`, followed by evaluation with Claude.
 Each stage skips episodes whose result file exists, so you can abort and restart at any time.
 
 ```bash
