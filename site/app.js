@@ -80,7 +80,7 @@ function heatmap(data, name, cls, years, topics) {
       const label = r === null ? `${name}, ${t}, ${y}: keine bewertete Prognose` : `${name}, ${t}, ${y}: ${Math.round(r * 100)} % von ${n}`;
       grid.append(el("span", {
         // text color switch points computed for best contrast (docs/design/CONCEPT.md, dark mode)
-        class: `heat-cell ${cls}${r === null ? " empty" : ""}${r >= 0.64 ? " strong" : ""}${r >= 0.88 ? " max" : ""}`,
+        class: `heat-cell ${cls}${r === null ? " empty" : ""}${r >= 0.59 ? " strong" : ""}${r >= 0.88 ? " max" : ""}`,
         style: r === null ? "" : `--a:${(0.12 + 0.88 * r).toFixed(2)}`, title: label, "aria-label": label,
       }, r === null ? "" : `${Math.round(r * 100)} %`, r === null ? null : el("small", {}, `n=${n}`)));
     }

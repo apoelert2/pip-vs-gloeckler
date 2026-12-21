@@ -48,14 +48,14 @@ automatic inversion. Contrast ratios computed (WCAG 2.x) against the dark surfac
 | Ink | `#15171a` | `#e9ebee` | 15.3:1 |
 | Ink secondary | `#464b52` | `#a8afb8` | 8.3:1 |
 | Hairline | ink at 12 % | ink at 14 % | |
-| **Pip** | `#0072b2` | `#4bb0bf` (lighter petrol) | 7.2:1 |
-| **Glöckler** | `#d55e00` | `#f08a55` (lighter orange) | 7.4:1 |
+| **Pip** | `#0072b2` | `#56b4e9` (Okabe-Ito sky blue) | 7.9:1 |
+| **Glöckler** | `#d55e00` | `#d55e00` (same vermillion) | 4.7:1 |
 
 Rules:
-- The person colors get lighter in dark mode because the darker light-mode colors lose contrast on the dark surface.
+- The person colors get lighter in dark mode for Pip only: the light-mode blue reaches just 3.5:1 on the dark surface. Vermillion stays (4.7:1).
 - Heatmap: same one-hue ramp, painted over the dark surface (low = close to surface, high = bright person color).
-  Cell text switches where the other text color gives more contrast (computed): dark mode at 64 % for both people,
-  light mode Pip blue at 88 % (white), light vermillion never (ink). Worst case at the switch point is about 3.9:1 (dark) and 4.25:1 (light), so every
+  Cell text switches where the other text color gives more contrast (computed): dark mode Pip at 59 %, Glöckler at 88 % (dark text),
+  light mode Pip blue at 88 % (white), light vermillion never (ink). Worst case at the switch point is about 3.88:1 (dark) and 4.25:1 (light), so every
   cell also carries its full value as hover title and aria-label, and the table view repeats the numbers.
 - The heatmap legend says "stronger color = more often right", which holds in both modes.
 - Calibration plot: grid and diagonal use the hairline and secondary ink; point rings use the surface color.

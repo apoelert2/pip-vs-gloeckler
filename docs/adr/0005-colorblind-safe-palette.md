@@ -18,7 +18,11 @@ Checked with the dataviz palette validator (OKLab, simulated protan/deutan/trita
 - No red/green pairs anywhere on the site; status keeps its symbols and words (CONCEPT.md).
 - Heatmap cell text switches to white for Pip at ≥ 88 % hit rate (computed: where white beats ink);
   Glöckler cells keep ink text at every value. Worst text contrast in a cell: 4.25:1.
-- Dark mode: see CONCEPT.md, "Dark mode". The person colors there stay on the blue/orange axis.
+- **Dark mode:** Pip = Okabe-Ito sky blue `#56b4e9` (7.9:1 on `#131518`), Glöckler = the same vermillion
+  `#d55e00` (4.7:1). The earlier dark pair (`#4bb0bf`/`#f08a55`) was not an accessibility violation
+  (CVD ΔE 14.2, contrast > 7:1) but failed the chroma check; the new pair raises CVD separation to ΔE 25.1
+  and keeps both modes in one color family. Accepted trade-off: low vermillion tints look brownish on dark.
+  Cell text switches to the dark surface color at 59 % (Pip) and 88 % (Glöckler); worst case 3.88:1.
 
 ## Reasons
 - Okabe & Ito (2008) is the standard palette for color vision deficiency; blue/vermillion is its
