@@ -183,7 +183,21 @@ async function renderEffort() {
   document.getElementById("effort").replaceChildren(...stats.map(([k, v]) => el("div", {}, el("dt", {}, k), el("dd", {}, v))));
 }
 
+// Theme switch: the <head> script already applied saved choice or system setting; this keeps the switch in sync.
+function initTheme() {
+  const btn = document.getElementById("theme");
+  const sync = () => btn.setAttribute("aria-checked", String(document.documentElement.dataset.theme === "dark"));
+  sync();
+  btn.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("theme", next); } catch { /* private mode: choice lasts for this page view */ }
+    sync();
+  });
+}
+
 async function main() {
+  initTheme();
   renderEffort();
   let data = [];
   try {

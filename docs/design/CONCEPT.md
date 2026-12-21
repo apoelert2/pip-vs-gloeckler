@@ -39,7 +39,7 @@ Petrol against orange stays distinguishable with red-green color blindness. Stat
 
 
 ### Dark mode
-Follows the system setting (`prefers-color-scheme`); no separate switch. Same structure, own values, not an
+Small switch top left (replaces the redundant site label). First visit follows the system setting; the choice is saved in `localStorage`. A tiny script in `<head>` sets `data-theme` before first paint, so there is no light flash. Same structure, own values, not an
 automatic inversion. Contrast ratios computed (WCAG 2.x) against the dark surface `#131518`:
 
 | Role | Light | Dark | Dark contrast |
@@ -59,7 +59,7 @@ Rules:
   cell also carries its full value as hover title and aria-label, and the table view repeats the numbers.
 - The heatmap legend says "stronger color = more often right", which holds in both modes.
 - Calibration plot: grid and diagonal use the hairline and secondary ink; point rings use the surface color.
-- Form controls follow via `color-scheme: light dark`.
+- Form controls follow via `color-scheme` per theme.
 - No glow, no neon, no colored shadows. Sprint variant: the tartan track and lawn stay the same, the sky becomes the dark surface.
 
 ---
