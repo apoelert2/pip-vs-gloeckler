@@ -59,11 +59,79 @@ function brier(rows) {
   return (scored.reduce((s, r) => s + (PROB[r.hedging] - POINTS[r.status]) ** 2, 0) / scored.length).toFixed(3);
 }
 
+const SVG = "http://www.w3.org/2000/svg";
+function svg(tag, attrs = {}, ...children) {
+  const node = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+  for (const c of children) if (c != null) node.append(c);
+  return node;
+}
+const rate = (rows) => (judged(rows).length ? points(rows) / judged(rows).length : null);
+
+// Heatmap topic x year per person: one hue light->dark, same 0-100 % scale for both (small multiples).
+function heatmap(data, name, cls, years, topics) {
+  const grid = el("div", { class: "heat", style: `grid-template-columns: 8rem repeat(${years.length}, 1fr)` },
+    el("span"), ...years.map((y) => el("span", { class: "heat-head" }, String(y))));
+  for (const t of topics) {
+    grid.append(el("span", { class: "heat-row" }, t));
+    for (const y of years) {
+      const rows = data.filter((r) => r.speaker === name && r.topic === t && r.year === y);
+      const r = rate(rows), n = judged(rows).length;
+      const label = r === null ? `${name}, ${t}, ${y}: keine bewertete Prognose` : `${name}, ${t}, ${y}: ${Math.round(r * 100)} % von ${n}`;
+      grid.append(el("span", {
+        class: `heat-cell ${cls}${r === null ? " empty" : ""}${r !== null && r > 0.55 ? " dark" : ""}`,
+        style: r === null ? "" : `--a:${(0.12 + 0.88 * r).toFixed(2)}`, title: label, "aria-label": label,
+      }, r === null ? "" : `${Math.round(r * 100)} %`, r === null ? null : el("small", {}, `n=${n}`)));
+    }
+  }
+  return el("figure", { class: "heat-fig" }, el("figcaption", {}, el("span", { class: `dot ${cls}`, "aria-hidden": "true" }), ` ${name}`), grid);
+}
+
+// Reliability diagram: stated confidence (x) vs. actual hit rate (y); the diagonal is perfect calibration.
+function calibration(data) {
+  const W = 340, H = 320, M = 56, R = 28, x = (v) => M + v * (W - M - R), y = (v) => H - M - v * (H - M - 14);
+  const plot = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "calib", role: "img",
+    "aria-label": "Kalibrierung: angekündigte Sicherheit gegen tatsächliche Trefferquote" });
+  for (const v of [0, 0.5, 1]) {
+    plot.append(svg("line", { x1: x(0), x2: x(1), y1: y(v), y2: y(v), class: "grid" }),
+      svg("text", { x: M - 6, y: y(v) + 4, "text-anchor": "end" }, `${v * 100} %`),
+      svg("text", { x: x(v), y: H - M + 18, "text-anchor": "middle" }, `${v * 100} %`));
+  }
+  plot.append(svg("line", { x1: x(0), y1: y(0), x2: x(1), y2: y(1), class: "diag" }),
+    svg("text", { x: x(0.98), y: y(0.98) + 16, "text-anchor": "end", class: "diag-label" }, "perfekt kalibriert"),
+    svg("text", { x: x(0.5), y: H - 4, "text-anchor": "middle" }, "So sicher klang es"),
+    svg("text", { x: 12, y: y(0.5), "text-anchor": "middle", transform: `rotate(-90 12 ${y(0.5)})` }, "So oft stimmte es"));
+  // direct labels sit left of each series' first point, away from lines and the diagonal
+  for (const [name, cls] of PEOPLE) {
+    const pts = Object.entries(PROB).map(([h, p]) => {
+      const rows = data.filter((r) => r.speaker === name && r.hedging === h);
+      return { h, p, r: rate(rows), n: judged(rows).length };
+    }).filter((d) => d.r !== null).sort((a, b) => a.p - b.p);
+    if (!pts.length) continue;
+    plot.append(svg("polyline", { points: pts.map((d) => `${x(d.p)},${y(d.r)}`).join(" "), class: `series ${cls}` }));
+    for (const d of pts) {
+      plot.append(svg("circle", { cx: x(d.p), cy: y(d.r), r: Math.min(10, 4 + Math.sqrt(d.n)), class: `pt ${cls}` },
+        svg("title", {}, `${name}, „${d.h}“ (${d.p * 100} %): stimmte zu ${Math.round(d.r * 100)} %, n=${d.n}`)));
+    }
+    const first = pts[0];
+    plot.append(svg("text", { x: x(first.p) - 14, y: y(first.r) + (cls === "pip" ? -6 : 14), "text-anchor": "end", class: "series-label" }, name));
+  }
+  return el("figure", { class: "calib-fig" }, el("figcaption", {}, "Kalibrierung: Wer „sicher“ sagt, sollte öfter richtig liegen"), plot);
+}
+
 function renderExpert(data) {
   const by = (key) => [...new Set(data.map((r) => r[key]))].sort();
   const cell = (rows) => `${pct(rows)} (${judged(rows).length})`;
   const split = (filter) => PEOPLE.map(([n]) => cell(data.filter((r) => r.speaker === n && filter(r))));
+  const years = [...new Set(data.map((r) => r.year).filter(Number.isInteger))].sort();
+  const topics = by("topic");
   document.getElementById("expert-body").replaceChildren(
+    el("div", { class: "charts" },
+      el("div", { class: "heats" }, el("h3", {}, "Trefferquote nach Thema und Jahr"),
+        ...PEOPLE.map(([n, c]) => heatmap(data, n, c, years, topics)),
+        el("p", { class: "note" }, "Heller = seltener richtig, dunkler = öfter. n = Zahl der bewerteten Prognosen; bei kleinem n ist die Quote wackelig. Leere Felder: nichts bewertet.")),
+      calibration(data)),
+    el("h3", {}, "Die Zahlen als Tabelle"),
     table("Trefferquote nach Thema (bewertete Prognosen)", ["Thema", "Pip", "Glöckler"],
       by("topic").map((t) => [t, ...split((r) => r.topic === t)])),
     table("Kalibrierung: Wer „sicher“ sagt, sollte öfter richtig liegen", ["Wie sicher klang es?", "Pip", "Glöckler"],
