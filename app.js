@@ -165,7 +165,22 @@ function fillSelect(name, values) {
   document.querySelector(`select[name=${name}]`).append(...values.map((v) => el("option", {}, String(v))));
 }
 
+// Footer: how much time and compute this project took (tools/effort.py --site).
+async function renderEffort() {
+  let e;
+  try { e = await (await fetch("effort.json")).json(); } catch { return; }
+  const mio = (n) => (n >= 1e6 ? (n / 1e6).toLocaleString("de-DE", { maximumFractionDigits: 1 }) + " Mio." : n.toLocaleString("de-DE"));
+  const usd = (v) => (typeof v === "number" ? `ca. ${v.toLocaleString("de-DE", { maximumFractionDigits: 0 })} $` : "Preis noch nicht geprüft");
+  const h = Math.floor(e.active_minutes / 60), m = e.active_minutes % 60;
+  document.getElementById("effort").textContent =
+    `Aufwand bisher: ${h} h ${m} min aktive Arbeit seit ${new Date(e.start).toLocaleDateString("de-DE")}. ` +
+    `Claude (Code, Analyse): ${mio(e.claude.tokens_in + e.claude.tokens_out)} Tokens, meist wiederverwendeter Kontext aus dem Zwischenspeicher, ${usd(e.claude.cost_usd)} zum API-Listenpreis. ` +
+    `DeepSeek (Extraktion): ${mio(e.deepseek.tokens_in + e.deepseek.tokens_out)} Tokens, ${usd(e.deepseek.cost_usd)}. ` +
+    `Transkription lokal auf einer Laptop-GPU. Stand ${new Date(e.updated).toLocaleDateString("de-DE")}.`;
+}
+
 async function main() {
+  renderEffort();
   let data = [];
   try {
     data = (await (await fetch("data.json")).json()).filter((r) => r.speaker === "Pip" || r.speaker === "Glöckler");
@@ -180,11 +195,13 @@ async function main() {
   renderLanes(data, years);
   renderExpert(data);
   renderList(data);
+  document.getElementById("list-n").textContent = `(${data.length})`;
   document.getElementById("filters").addEventListener("change", () => renderList(data));
   for (const b of document.querySelectorAll(".mode button")) {
     b.addEventListener("click", () => {
       for (const o of document.querySelectorAll(".mode button")) o.setAttribute("aria-pressed", String(o === b));
       document.getElementById("expert").hidden = b.dataset.mode !== "expert";
+      document.getElementById("all").open = b.dataset.mode === "expert";  // simple mode: list collapsed by default
     });
   }
 }

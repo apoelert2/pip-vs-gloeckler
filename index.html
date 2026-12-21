@@ -34,8 +34,8 @@
     <div id="expert-body"></div>
   </section>
 
-  <section class="list" aria-labelledby="list-h">
-    <h2 id="list-h">Alle Prognosen</h2>
+  <details id="all" class="list">
+    <summary><h2 id="list-h">Alle Prognosen <span id="list-n"></span></h2></summary>
     <form id="filters" class="filters">
       <label>Jahr <select name="year"><option value="">alle</option></select></label>
       <label>Person <select name="speaker"><option value="">beide</option><option>Pip</option><option>Glöckler</option></select></label>
@@ -44,11 +44,12 @@
     </form>
     <p id="count" class="context" aria-live="polite"></p>
     <ol id="predictions" class="predictions"></ol>
-  </section>
+  </details>
 </main>
 
 <footer class="foot">
   <p>Inoffizielles Fan-Projekt, nicht verbunden mit dem Podcast. Prognosen automatisch aus Transkripten gezogen und mit Quellen bewertet; Fehler sind möglich.</p>
+  <p id="effort"></p>
   <p><a href="https://github.com/apoelert2/pip-vs-gloeckler">Methode und Daten auf GitHub</a>. Schriften: Barlow Condensed, IBM Plex Sans (SIL OFL 1.1).</p>
 </footer>
 </body>
