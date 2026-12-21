@@ -202,7 +202,8 @@ def deepseek(prompt, key):
         resp = json.loads(r.read())
     if resp["choices"][0].get("finish_reason") == "length":
         raise ValueError("answer cut at max_tokens, episode needs splitting")
-    return json.loads(resp["choices"][0]["message"]["content"]), {"model": "deepseek-chat", **resp.get("usage", {})}
+    # served_model: "deepseek-chat" is an alias; record which model actually answered (pricing differs)
+    return json.loads(resp["choices"][0]["message"]["content"]), {"model": "deepseek-chat", "served_model": resp.get("model"), **resp.get("usage", {})}
 
 
 def claude_cli(prompt):

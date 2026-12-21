@@ -15,7 +15,10 @@ PRICES = {
     "claude-sonnet-5-5": (2, 10, 2.5, 4, 0.10),
     "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.20, 0.01),
 }
-DEEPSEEK_PRICE = None  # (input, output) $/1M; shortcut: unknown until checked on the user's DeepSeek billing page
+# $/1M tokens: input cache hit, input cache miss, output. deepseek-flash PEAK price (user screenshot of the
+# DeepSeek pricing page, 2026-12-21); peak is the conservative choice since off-peak hours are unknown.
+# shortcut: assumes the alias deepseek-chat is served by deepseek-flash; check usage.served_model after the run
+DEEPSEEK_PRICE = (0.006, 0.3, 1.2)
 IDLE = 600  # seconds; longer gaps between actions are breaks, not work
 TRANSCRIPTS = Path.home() / ".claude/projects" / str(ROOT).replace("/", "-")
 
@@ -43,13 +46,15 @@ def claude_usage():
 
 
 def deepseek_usage():
-    ins = outs = 0
+    hit = miss = outs = 0
     for f in (ROOT / "results" / "predictions").glob("*.json"):
         u = json.loads(f.read_text()).get("usage", {})
         if u.get("model", "deepseek-chat") == "deepseek-chat":
-            ins, outs = ins + u.get("prompt_tokens", 0), outs + u.get("completion_tokens", 0)
-    cost = None if DEEPSEEK_PRICE is None else (ins * DEEPSEEK_PRICE[0] + outs * DEEPSEEK_PRICE[1]) / 1e6
-    return ins, outs, cost
+            hit += u.get("prompt_cache_hit_tokens", 0)
+            miss += u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
+            outs += u.get("completion_tokens", 0)
+    cost = (hit * DEEPSEEK_PRICE[0] + miss * DEEPSEEK_PRICE[1] + outs * DEEPSEEK_PRICE[2]) / 1e6
+    return hit + miss, outs, cost
 
 
 def main():
@@ -61,13 +66,12 @@ def main():
     print(f"Start {start.astimezone():%Y-%m-%d %H:%M}, active {int(active // 3600)}h {int(active % 3600 // 60):02d}m")
     for model, t in sorted(tot.items()):
         print(f"{model:18} in {t[0]:>8,} out {t[1]:>8,} cache-write {t[2] + t[3]:>9,} cache-read {t[4]:>11,}")
-    print(f"Claude total ~${c_cost:.2f} (API list price); DeepSeek in {d_in:,} out {d_out:,}, cost "
-          + ("unknown (price not set)" if d_cost is None else f"~${d_cost:.2f}"))
+    print(f"Claude total ~${c_cost:.2f} (API list price); DeepSeek in {d_in:,} out {d_out:,}, ~${d_cost:.3f} (peak price)")
     if "--site" in sys.argv:
         (ROOT / "site" / "effort.json").write_text(json.dumps({
             "start": start.isoformat(), "updated": datetime.now(timezone.utc).isoformat(), "active_minutes": round(active / 60),
             "claude": {"tokens_in": c_in, "tokens_out": c_out, "cost_usd": round(c_cost, 2)},
-            "deepseek": {"tokens_in": d_in, "tokens_out": d_out, "cost_usd": None if d_cost is None else round(d_cost, 2)},
+            "deepseek": {"tokens_in": d_in, "tokens_out": d_out, "cost_usd": round(d_cost, 3)},
         }))
 
 
