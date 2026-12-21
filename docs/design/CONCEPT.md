@@ -54,8 +54,10 @@ automatic inversion. Contrast ratios computed (WCAG 2.x) against the dark surfac
 Rules:
 - The person colors get lighter in dark mode because the light-mode petrol only reaches 2.7:1 on the dark surface.
 - Heatmap: same one-hue ramp, painted over the dark surface (low = close to surface, high = bright person color).
-  On strong cells (rate above 55 %) the cell text switches to the surface color (7.2:1); ink would only reach 2.1:1.
-  In light mode, strong petrol cells use white text and orange cells keep ink.
+  Cell text switches where the other text color gives more contrast (computed): dark mode at 64 % for both people,
+  light mode petrol at 77 % (white), light orange never (ink). Worst case at the switch point is about 3.9:1, so every
+  cell also carries its full value as hover title and aria-label, and the table view repeats the numbers.
+- The heatmap legend says "stronger color = more often right", which holds in both modes.
 - Calibration plot: grid and diagonal use the hairline and secondary ink; point rings use the surface color.
 - Form controls follow via `color-scheme: light dark`.
 - No glow, no neon, no colored shadows. Sprint variant: the tartan track and lawn stay the same, the sky becomes the dark surface.
