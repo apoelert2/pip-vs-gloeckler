@@ -82,14 +82,32 @@ function heatmap(data, name, cls, years, topics) {
       const rows = data.filter((r) => r.speaker === name && r.topic === t && r.year === y);
       const r = rate(rows), n = judged(rows).length;
       const label = r === null ? `${name}, ${t}, ${y}: keine bewertete Prognose` : `${name}, ${t}, ${y}: ${Math.round(r * 100)} % von ${n}`;
-      grid.append(el("span", {
+      const cell = el(r === null ? "span" : "button", {
         // text color switch points computed for best contrast (docs/design/CONCEPT.md, dark mode)
         class: `heat-cell ${cls}${r === null ? " empty" : ""}${r >= 0.59 ? " strong" : ""}${r >= 0.88 ? " max" : ""}`,
-        style: r === null ? "" : `--a:${(0.12 + 0.88 * r).toFixed(2)}`, title: label, "aria-label": label,
-      }, r === null ? "" : `${Math.round(r * 100)} %`, r === null ? null : el("small", {}, `n=${n}`)));
+        style: r === null ? "" : `--a:${(0.12 + 0.88 * r).toFixed(2)}`, title: label,
+        "aria-label": r === null ? label : `${label}. In der Liste zeigen`,
+      }, r === null ? "" : `${Math.round(r * 100)} %`, r === null ? null : el("small", {}, `n=${n}`));
+      if (r !== null) {
+        cell.type = "button";
+        cell.addEventListener("click", () => showInList({ speaker: name, year: String(y), topic: t, status: "" }));
+      }
+      grid.append(cell);
     }
   }
   return el("figure", { class: "heat-fig" }, el("figcaption", {}, el("span", { class: `dot ${cls}`, "aria-hidden": "true" }), ` ${name}`), grid);
+}
+
+// Heatmap click: set the list filters, let the form's change handler re-render, open and scroll to the list.
+function showInList(values) {
+  const form = document.getElementById("filters");
+  for (const [k, v] of Object.entries(values)) form.elements[k].value = v;
+  form.dispatchEvent(new Event("change"));
+  const list = document.getElementById("all");
+  list.open = true;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  list.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+  list.querySelector("summary").focus({ preventScroll: true });
 }
 
 // Reliability diagram: stated confidence (x) vs. actual hit rate (y); the diagonal is perfect calibration.

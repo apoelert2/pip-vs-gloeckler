@@ -127,6 +127,8 @@ h2 { font: 600 1.25rem/1.3 var(--text); margin: 0 0 1rem; }
 /* light: only strong petrol takes white text; dark: both switch to surface text from 64 % */
 :root[data-theme="light"] .heat-cell.pip.max { color: #ffffff; }
 :root[data-theme="dark"] .heat-cell.pip.strong, :root[data-theme="dark"] .heat-cell.gl.max { color: var(--paper); }
+button.heat-cell { font: inherit; border: 0; cursor: pointer; }
+button.heat-cell:hover { box-shadow: inset 0 0 0 2px var(--ink); }
 .heat-cell.empty { background: repeating-linear-gradient(45deg, var(--paper) 0 4px, var(--line) 4px 5px); }
 .calib { width: 100%; max-width: 22rem; font: 400 11px var(--text); fill: var(--ink-2); }
 .calib .grid { stroke: var(--line); stroke-width: 1; }
