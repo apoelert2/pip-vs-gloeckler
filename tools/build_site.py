@@ -84,7 +84,7 @@ def build():
                 "status": v.get("status", "offen"), "near_miss": v.get("near_miss", False),
                 **{k: v[k] for k in ("target", "actual", "unit") if k in v}, "reason": v.get("reason", ""), "source": v.get("source", ""),
             })
-    (ROOT / "site" / "data.json").write_text(json.dumps(rows, ensure_ascii=False))
+    (ROOT / "site" / "data.json").write_text(json.dumps(rows, ensure_ascii=False, allow_nan=False))  # NaN would break the page
     print(len(rows), "predictions ->", ROOT / "site" / "data.json")
     print(f"time markers: {stats['verified']} found in transcript ({stats['moved']} moved > 30 s), {stats['unverified']} not found; {stats['reassigned']} speakers changed by review")
 
@@ -95,5 +95,8 @@ if __name__ == "__main__":
     assert locate("Ich glaube, Microsoft wird kein gutes Jahr haben", segs) == (108, segs[1])
     assert locate("glaube Microsoft wird kein gutes", segs)[0] == 109  # quote starting mid-segment: interpolated
     assert locate("Amazon kauft Netflix im Sommer", segs) is None and mmss(3910) == "65:10"
+    turns = [{"start": 100.0, "end": 111.0, "speaker": "SPEAKER_00"}, {"start": 111.0, "end": 120.0, "speaker": "SPEAKER_01"}]
+    hit = locate("glaube Microsoft wird kein gutes", segs)
+    assert {"SPEAKER_01": "Pip"}.get(speaker_of(hit[1], turns)) == "Pip"  # reviewed episodes: voice at the quote decides
     assert seconds("1:02:03") == 3723 and seconds("65:10") == 3910 and seconds(None) == seconds("x") == 0
     build()

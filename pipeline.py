@@ -6,6 +6,7 @@ restarted. Run stages via run.sh (it sets the CUDA library paths per stage).
 import email.utils
 import http.client
 import json
+import math
 import re
 import shutil
 import socket
@@ -343,7 +344,7 @@ def deepseek_verify(prompt, key):
     seen |= {a["url_citation"]["url"].split("#")[0] for a in m.get("annotations") or [] if "url_citation" in a}
     src = str(v.get("source") or "")
     status = v.get("status") if v.get("status") in ("eingetroffen", "teilweise", "falsch", "offen") else "offen"
-    num = lambda x: x if isinstance(x, (int, float)) and not isinstance(x, bool) else None  # noqa: E731
+    num = lambda x: x if isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x) else None  # noqa: E731  json.loads accepts NaN
     target, actual = num(v.get("target")), num(v.get("actual"))
     return {"status": status, "near_miss": status == "falsch" and v.get("near_miss") is True, "reason": str(v.get("reason", ""))[:600],
             **({"target": target, "actual": actual, "unit": str(v.get("unit") or "")[:40]} if target and actual is not None else {}),

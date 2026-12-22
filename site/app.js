@@ -4,7 +4,7 @@
 
 const POINTS = { eingetroffen: 1, teilweise: 0.5, falsch: 0 };
 const SYMBOL = { eingetroffen: "●", teilweise: "◐", falsch: "×", offen: "○" };
-// shortcut: verbal confidence -> probability is our assumption, to be agreed with the user before publishing Brier scores
+// verbal confidence -> probability: our assumption, agreed 2026-12-22 and stated on the page (docs/adr/0006)
 const PROB = { sicher: 0.9, wahrscheinlich: 0.7, vielleicht: 0.4 };
 const PEOPLE = [["Pip", "pip"], ["Glöckler", "gl"]];
 const NOW = new Date().getFullYear();

@@ -104,6 +104,8 @@ try:
     assert v["near_miss"] is True and (v["target"], v["actual"], v["unit"]) == (25000, 22000, "Abos"), v
     pipeline.urllib.request.urlopen = fake_answer('{"status": "falsch", "target": "viel", "actual": 3, "reason": "r"}', [])
     assert "target" not in pipeline.deepseek_verify("p", "k")[0]  # non-numeric values are dropped
+    pipeline.urllib.request.urlopen = fake_answer('{"status": "falsch", "target": 10, "actual": NaN, "reason": "r"}', [])
+    assert "target" not in pipeline.deepseek_verify("p", "k")[0]  # NaN would break data.json in the browser
     pipeline.urllib.request.urlopen = fake_answer('{"status": "eingetroffen", "near_miss": true, "reason": "r"}', [])
     assert pipeline.deepseek_verify("p", "k")[0]["near_miss"] is False  # near miss only qualifies a miss
     pipeline.urllib.request.urlopen = fake_answer('{"status": "vielleicht", "reason": "r", "source": "https://erfunden.de"}', ["https://a.de/x"])
