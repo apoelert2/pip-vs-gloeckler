@@ -7,6 +7,9 @@ const SYMBOL = { eingetroffen: "●", teilweise: "◐", falsch: "×", offen: "�
 // shortcut: verbal confidence -> probability is our assumption, to be agreed with the user before publishing Brier scores
 const PROB = { sicher: 0.9, wahrscheinlich: 0.7, vielleicht: 0.4 };
 const PEOPLE = [["Pip", "pip"], ["Glöckler", "gl"]];
+const NOW = new Date().getFullYear();
+// year axes stop at the current year: predictions for later years can't be resolved yet (list filter "später")
+const pastYears = (data) => [...new Set(data.map((r) => r.year).filter((y) => Number.isInteger(y) && y <= NOW))].sort();
 
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
@@ -29,7 +32,7 @@ function renderScore(data) {
   document.querySelector(".board").classList.toggle("tie", pct(p) === pct(g));
   const open = data.filter((r) => r.status === "offen").length;
   document.getElementById("score-context").textContent =
-    `Trefferquote: Anteil der eingetroffenen Prognosen (teilweise = halb). Bewertet: Pip ${judged(p).length}, Glöckler ${judged(g).length}; ${open} noch offen. Punkte: Pip ${fmt(points(p))}, Glöckler ${fmt(points(g))}.`;
+    `Trefferquote: Anteil der eingetroffenen Prognosen (teilweise = halb). Bewertet: Pip ${judged(p).length}, Glöckler ${judged(g).length}; ${open} noch offen, davon ${data.filter((r) => r.year > NOW).length} für die Jahre nach ${NOW}. Punkte: Pip ${fmt(points(p))}, Glöckler ${fmt(points(g))}.`;
 }
 
 function renderLanes(data, years) {
@@ -124,7 +127,7 @@ function renderExpert(data) {
   const by = (key) => [...new Set(data.map((r) => r[key]))].sort();
   const cell = (rows) => `${pct(rows)} (${judged(rows).length})`;
   const split = (filter) => PEOPLE.map(([n]) => cell(data.filter((r) => r.speaker === n && filter(r))));
-  const years = [...new Set(data.map((r) => r.year).filter(Number.isInteger))].sort();
+  const years = pastYears(data);
   const topics = by("topic");
   document.getElementById("expert-body").replaceChildren(
     el("div", { class: "charts" },
@@ -145,7 +148,7 @@ function renderExpert(data) {
 
 function renderList(data) {
   const f = Object.fromEntries(new FormData(document.getElementById("filters")));
-  const rows = data.filter((r) => (!f.year || String(r.year) === f.year) && (!f.speaker || r.speaker === f.speaker)
+  const rows = data.filter((r) => (!f.year || (f.year === "später" ? r.year > NOW : String(r.year) === f.year)) && (!f.speaker || r.speaker === f.speaker)
     && (!f.topic || r.topic === f.topic) && (!f.status || r.status === f.status));
   document.getElementById("count").textContent = `${rows.length} von ${data.length} Prognosen`;
   document.getElementById("predictions").replaceChildren(...rows.map((r) => {
@@ -206,8 +209,8 @@ async function main() {
     document.getElementById("count").textContent = "Daten konnten nicht geladen werden.";
     return;
   }
-  const years = [...new Set(data.map((r) => r.year).filter(Number.isInteger))].sort();
-  fillSelect("year", years);
+  const years = pastYears(data);
+  fillSelect("year", [...years, "später"]);
   fillSelect("topic", [...new Set(data.map((r) => r.topic))].sort());
   renderScore(data);
   renderLanes(data, years);

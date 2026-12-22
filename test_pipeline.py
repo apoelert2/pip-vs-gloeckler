@@ -102,6 +102,10 @@ try:
     pipeline.urllib.request.urlopen = fake_answer('{"status": "vielleicht", "reason": "r", "source": "https://erfunden.de"}', ["https://a.de/x"])
     v, _ = pipeline.deepseek_verify("p", "k")
     assert v["status"] == "offen" and v["source"] == "", v
+    resp = {"choices": [{"message": {"content": '{"status": "falsch", "reason": "r", "source": "https://b.de/p"}',
+            "server_tool_calls": [{"calls": [{"action": {"type": "open_page", "url": "https://b.de/p#1"}}]}]}}]}
+    pipeline.urllib.request.urlopen = lambda *a, **k: io.BytesIO(json.dumps(resp).encode())
+    assert pipeline.deepseek_verify("p", "k")[0]["source"] == "https://b.de/p"  # a page the model opened counts
 finally:
     pipeline.urllib.request.urlopen = real_urlopen
 print("verify ok")

@@ -332,8 +332,9 @@ def deepseek_verify(prompt, key):
     m = resp["choices"][0]["message"]
     text = m.get("content") or ""
     v = json.loads(text[text.index("{"):text.rindex("}") + 1])
-    seen = {src["url"].split("#")[0] for c in m.get("server_tool_calls") or [] for call in c.get("calls", [])
-            for src in call.get("sources") or []}
+    calls = [call for c in m.get("server_tool_calls") or [] for call in c.get("calls", [])]
+    seen = {src["url"].split("#")[0] for call in calls for src in call.get("sources") or []}
+    seen |= {call["action"]["url"].split("#")[0] for call in calls if (call.get("action") or {}).get("url")}  # opened pages
     seen |= {a["url_citation"]["url"].split("#")[0] for a in m.get("annotations") or [] if "url_citation" in a}
     src = str(v.get("source") or "")
     status = v.get("status") if v.get("status") in ("eingetroffen", "teilweise", "falsch", "offen") else "offen"
