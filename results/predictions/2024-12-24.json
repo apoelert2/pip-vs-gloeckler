@@ -1,0 +1,39 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Palantir wird in den nächsten 20 Jahren nicht den Cashflow generieren, um die aktuelle Bewertung zu rechtfertigen.",
+   "quote": "dass Palantir in den nächsten 20 Jahren den Cashflow generieren wird, um die Bewertung zu rechtfertigen, da bin ich mir sehr sicher, dass das nicht passiert",
+   "time": "103:28",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2024-12-24",
+  "date": "2024-12-24T23:05:00+00:00",
+  "title": "Deep Dive Earnings Report Verstehen am Beispiel von Palantir #417"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:18.846959+00:00",
+  "prompt_tokens": 29064,
+  "completion_tokens": 219,
+  "total_tokens": 29283,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 29064
+ }
+}

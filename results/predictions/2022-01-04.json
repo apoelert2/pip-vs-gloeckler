@@ -1,0 +1,105 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Gast",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Der Fake-Instagram-Account von Pip wird den gesamten Januar überleben.",
+   "quote": "Ich glaube, der schafft es gut durch den Januar noch.",
+   "time": "07:47",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-01-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "PayPal wird ein schweres Jahr haben und den Gesamtmarkt underperformen.",
+   "quote": "Ich glaube, die werden ein schweres Jahr haben",
+   "time": "46:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "PayPal wird den Markt underperformen, aber nicht shortenswert sein.",
+   "quote": "Ich würde die auf Underperform setzen schon gegenüber dem Gesamtmarkt in Zukunft.",
+   "time": "44:38",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die Zwei-Jahres-Wachstumsrate von PayPal wird weiter sinken.",
+   "quote": "Die Zwei-Jahres-Käger wäre plus 32, aber die wird sinken, denke ich.",
+   "time": "36:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Dynatrace wird weiter mit über 30 Prozent wachsen.",
+   "quote": "es gibt noch einen guten Grund zu glauben, dass die weiter mit über 30 Prozent wachsen.",
+   "time": "54:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Dynatrace könnte beim Wachstum einknicken.",
+   "quote": "Deswegen kann es durchaus sein, dass vielleicht das Wachstum doch ein bisschen einknickt.",
+   "time": "55:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2032,
+   "claim": "Es wird mindestens fünf Jahre, wahrscheinlich eine Dekade dauern, bis sich Fintech-Konkurrenz in den Zahlen von Visa und Mastercard zeigt.",
+   "quote": "bis das sich irgendwie in den Zahlen zeigt, wird es noch, ich würde sagen, mindestens fünf Jahre dauern, wahrscheinlich eine Dekade.",
+   "time": "43:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2032-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2022-01-04",
+  "date": "2022-01-04T23:05:00+00:00",
+  "title": "#107 Zinsen vs. Growth Aktien | PayPal | Dynatrace"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:44:45.096679+00:00",
+  "prompt_tokens": 16339,
+  "completion_tokens": 943,
+  "total_tokens": 17282,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 16339
+ }
+}

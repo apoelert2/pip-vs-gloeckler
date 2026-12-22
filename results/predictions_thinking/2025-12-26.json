@@ -1,0 +1,170 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Wenn die KI-Blase platzt, fällt Groqs Bewertung auf unter 5 Milliarden Dollar (weniger als die Hälfte des Nvidia-Deal-Werts).",
+   "quote": "Es gibt ja schon noch das Szenario, dass die ganze KI-Bubble platzt... dann... ist es wieder bei unter 5 Milliarden.",
+   "time": "07:20",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Es ist fraglich, ob die Erlöse aus dem Groq-Asset-Deal zeitnah und vollständig bei den Secondary-Investoren ankommen.",
+   "quote": "jetzt bin ich mal gespannt, ob der Secondary Dealer auch wirklich das macht, was er verspricht",
+   "time": "08:20",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Earnout-Teil des Groq-Deals gilt nicht für die Investoren, sondern nur für das Leadership.",
+   "quote": "ich wäre überrascht, wenn der Earnout auch die Investoren betrifft",
+   "time": "09:10",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Google wird in den Chip-Markt einsteigen und TPUs auch Dritten (Miete/Betrieb) anbieten.",
+   "quote": "natürlich wird Google in den Markt für Chips gehen, für TPUs. Auf jeden Fall, sie vermieten wahrscheinlich auch anderen",
+   "time": "12:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Nvidia baut mit dem Groq-Leadership eine eigene LPU/TPU-Einheit und ein gezieltes Inferenz-Produkt (günstiger als Blackwell).",
+   "quote": "NVIDIA wird versuchen, mit dem Groq Leadership Team so eine Art LPU, TPU Unit zu bauen",
+   "time": "12:50",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Nvidia wird weiterhin jeden ernstzunehmenden Konkurrenten (z. B. im Bereich alternative KI-Chips) wegkaufen.",
+   "quote": "du kannst natürlich darauf setzen, dass Nvidia weiter jeden Konkurrent wegkauft, der zumindest ein gewisses ernsthaftes Bedrohungsszenario entwickelt",
+   "time": "14:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "In einem Szenario, in dem OpenAI pleitegeht/zusammenbricht, würden xAI und Perplexity zuerst kollabieren (nicht überleben).",
+   "quote": "wenn dieses Kartenhaus in sich zusammenfällt, dann müsste ... XAI und Perplexity eigentlich zuerst die Hufe hochreißen",
+   "time": "23:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Tesla wird nicht mehr als 20 Prozent des Robotaxi-Marktes erobern.",
+   "quote": "ob sie mehr als 20 Prozent des Marktes damit erhalten würden, das halte ich für höchst unwahrscheinlich",
+   "time": "45:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Rein kamerabasiertes autonomes Fahren (Tesla-Ansatz ohne LiDAR) wird sich in den USA nicht durchsetzen.",
+   "quote": "Ich kann mir nicht vorstellen, dass das in Amerika funktionieren wird",
+   "time": "43:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2030,
+   "claim": "xAI/Elon Musk wird in fünf Jahren nicht über so viel KI-Compute verfügen wie alle anderen Anbieter zusammen.",
+   "quote": "dass Elon Musk in fünf Jahren nicht genauso viel KI-Ressourcen hat wie alle anderen zusammen",
+   "time": "59:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2030-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Durch die DMA-Interoperabilität von Apple (Notifications/Proximity Pairing für Drittgeräte) wird es mehr Beziehungskrisen/Scheidungen geben.",
+   "quote": "es gibt wahrscheinlich mehr Scheidungen, weil dann ... die Push-Nachricht vom Android-Phone kommt",
+   "time": "69:29",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "Scherz",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die KI-Predigt als Podcast-Element wird höchstens einmal pro Jahr wiederholt.",
+   "quote": "Ich glaube, wir werden das maximal einmal im Jahr machen",
+   "time": "73:40",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Glöckler hatte bei Groq (Chip-Startup von Chamath/Jonathan Ross) damit gerechnet, dass das Unternehmen implodiert.",
+   "their_verdict": "falsch",
+   "time": "04:56"
+  }
+ ],
+ "episode": {
+  "id": "2025-12-26",
+  "date": "2025-12-26T23:00:00+00:00",
+  "title": "Pips Weihnachtsgeschenk: Groq-Exit - Nvidia kauft die Konkurrenz | 50 neue KI-Milliardäre 2025 | Closed CFO: Kredite an sich selbst #522"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:11:54.400057+00:00",
+  "prompt_tokens": 19967,
+  "completion_tokens": 10643,
+  "total_tokens": 30610,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8833
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 19967
+ }
+}

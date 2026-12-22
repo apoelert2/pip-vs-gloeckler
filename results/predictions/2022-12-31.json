@@ -1,0 +1,304 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler",
+  "SPEAKER_03": "unklar"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Apple wird 2023 eine AR-Brille vorstellen.",
+   "quote": "Apple wird eine Brille vorstellen, meintest damit wahrscheinlich ein AR Headset, richtig? Genau. Und ist das passiert? Ne. Ist es nicht passiert, wird es nächstes Jahr passieren? Ja.",
+   "time": "07:37",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Jeff Bezos kehrt 2023 zu Amazon zurück.",
+   "quote": "Jeff Bezos kommt in den nächsten zwei Jahren zu Amazon zurück. Okay, das steht noch unentschieden, weil du noch auf das zweite Jahr hoffst. Genau, es wird eintreffen.",
+   "time": "08:33",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Mark Zuckerberg tritt 2023 als CEO von Meta zurück.",
+   "quote": "Mark Zuckerberg geht, war auch nicht falsch, war auch nicht richtig. Jetzt geht er erst recht nächstes Jahr.",
+   "time": "09:36",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Joe Biden tritt 2023 als US-Präsident zurück oder wird abgewählt.",
+   "quote": "Joe Biden geht, hast du gesagt, ich weiß nicht mehr, was der Grund dafür war.",
+   "time": "10:05",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Apple kauft 2023 Snap.",
+   "quote": "Apple kauft Snap, hast du geglaubt? Ja. Das nehme ich mit ins nächste Jahr. Ja? Ja.",
+   "time": "13:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Cordae gewinnt 2023 einen Grammy.",
+   "quote": "Cordee bekommt ein Grammy, das ist dein Lieblings Rap Artist oder Hip Hop Artist, hat kein Grammy bekommen. ... Möchtest du das nochmal erneuern? Nö, das bleibt so.",
+   "time": "14:47",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Der Podcast erreicht 2023 monatlich über 625.000 Downloads.",
+   "quote": "Ich sage über 600. Im Monat. ... Oder dann nehmen wir die mit, dann nehmen wir 625 und drunter ich drüber drüber.",
+   "time": "19:20",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Es wird 2023 keine Tesla-Robotaxis geben.",
+   "quote": "Von daher würde ich sagen, das würde ich auch wieder erneuern, dass es auch 2023 wieder keine Tesla-Robotaxis gibt. Das können wir gerne sofort wieder aufnehmen.",
+   "time": "27:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Regulierung wird 2023 der neue Gewinner in Big Tech und Krypto.",
+   "quote": "Teaser 2023, Regulierung wird der neue Gewinner. Leute erkennen, dass in Big Tech und Kryptoregulierung doch ganz geil ist eigentlich.",
+   "time": "71:20",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Apple wird eine AR-Brille vorstellen.",
+   "their_verdict": "falsch",
+   "time": "07:37"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Jeff Bezos kommt in den nächsten zwei Jahren zu Amazon zurück.",
+   "their_verdict": "offen",
+   "time": "08:33"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Mark Zuckerberg geht.",
+   "their_verdict": "falsch",
+   "time": "09:36"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Joe Biden geht.",
+   "their_verdict": "falsch",
+   "time": "10:05"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Ich kaufe einen NFT.",
+   "their_verdict": "richtig",
+   "time": "12:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Amerika verbietet TikTok.",
+   "their_verdict": "falsch",
+   "time": "12:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Apple kauft Snap.",
+   "their_verdict": "falsch",
+   "time": "13:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Salesforce oder Square kaufen Twitter.",
+   "their_verdict": "falsch",
+   "time": "13:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Spotify kauft Acast.",
+   "their_verdict": "falsch",
+   "time": "13:45"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Cordae bekommt einen Grammy.",
+   "their_verdict": "falsch",
+   "time": "14:47"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Airtable, Discord, Notion, Stripe und Swapfeeds machen IPOs.",
+   "their_verdict": "falsch",
+   "time": "15:15"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die Podcast Creator Economy boomt und es gibt 4 Millionen Podcast-Shows.",
+   "their_verdict": "teilweise",
+   "time": "16:33"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Schamaath outperformed den Markt mit Shorts auf Visa und Mastercard.",
+   "their_verdict": "falsch",
+   "time": "20:16"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "GoPuff macht Ende 2022 ein IPO.",
+   "their_verdict": "falsch",
+   "time": "21:16"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Der CloneX NFT entwickelt sich schlechter als der MSCI World.",
+   "their_verdict": "richtig",
+   "time": "21:45"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Neue SPACs werden die Verlierer 2022.",
+   "their_verdict": "richtig",
+   "time": "22:42"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Das Jahr wird schwierig für E-Commerce.",
+   "their_verdict": "richtig",
+   "time": "23:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Es gibt mehr Media-for-Equity-Deals für Creator und Influencer.",
+   "their_verdict": "teilweise",
+   "time": "24:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Zwei der größten VCs führen Evergreen Funds ein.",
+   "their_verdict": "teilweise",
+   "time": "25:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Es gibt weniger als 560 neue Unicorns in 2022.",
+   "their_verdict": "richtig",
+   "time": "26:26"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Es gibt keine Tesla-Robotaxis.",
+   "their_verdict": "richtig",
+   "time": "27:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Der Lilium-Jet schafft keine 20 Kilometer.",
+   "their_verdict": "richtig",
+   "time": "28:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Jobmangel beschäftigt uns mehr als die Supply Chain.",
+   "their_verdict": "teilweise",
+   "time": "29:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die 2x-Kandidaten verdoppeln sich.",
+   "their_verdict": "falsch",
+   "time": "30:14"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die Cut-in-Half-Kandidaten halbieren sich.",
+   "their_verdict": "richtig",
+   "time": "35:00"
+  }
+ ],
+ "episode": {
+  "id": "2022-12-31",
+  "date": "2022-12-31T00:06:25+00:00",
+  "title": "#210 🏆 Jahresrückblick 2022: Predictions Review und unsere Gewinner & Verlierer des Jahres"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:45:01.138684+00:00",
+  "prompt_tokens": 19700,
+  "completion_tokens": 2786,
+  "total_tokens": 22486,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 19700
+ }
+}

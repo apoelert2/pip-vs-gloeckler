@@ -1,0 +1,64 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Unternehmen mit generativen KI-Modellen werden kurzfristig keine 80% Rohmarge erreichen.",
+   "quote": "Aber selbst die Inferenz ist teilweise so teuer, dass man davon ausgeht, dass man kurzfristig nicht auf 80% Rohmarge kommen wird bei Generative AI Modellen.",
+   "time": "29:59",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "KI-Unternehmen werden versuchen, Training als R&D und nur Inferenz als Cost of Revenue zu verbuchen.",
+   "quote": "Jetzt wird man sicherlich in Zukunft versuchen, dass man Training als R&D darstellt und nur Inferenz als Cost of Revenues.",
+   "time": "29:59",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2044,
+   "claim": "Palantir wird in den nächsten 20 Jahren nicht den Cashflow erwirtschaften, der nötig wäre, um die aktuelle Bewertung zu rechtfertigen.",
+   "quote": "Palantir in den nächsten 20 Jahren den Cashflow generieren wird, um die Bewertung zu rechtfertigen, da bin ich mir sehr sicher, dass das nicht passiert.",
+   "time": "103:28",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2044-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2024-12-24",
+  "date": "2024-12-24T23:05:00+00:00",
+  "title": "Deep Dive Earnings Report Verstehen am Beispiel von Palantir #417"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:07:29.610213+00:00",
+  "prompt_tokens": 29088,
+  "completion_tokens": 5666,
+  "total_tokens": 34754,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5269
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 29088
+ }
+}

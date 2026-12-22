@@ -1,0 +1,71 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Trump wird versuchen, das US-TikTok in mindestens zwei bis drei westlichen Ländern zwangsweise durchzudrücken.",
+   "quote": "dass er in mindestens zwei, drei westliche Länder versucht, zwangsweise durchzudrücken",
+   "time": "09:30",
+   "confidence_speaker": "wahrscheinlich",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Das US-TikTok wird in den USA Marktanteile verlieren, da Nutzer auf andere Varianten oder chinesische Apps ausweichen.",
+   "quote": "dass es Marktanteil verliert in den USA",
+   "time": "09:30",
+   "confidence_speaker": "wahrscheinlich",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "In den nächsten fünf Jahren wird es einen Kipppunkt geben, ab dem das Wachstum bei Uber überwiegend durch autonome Autos und weniger durch menschliche Fahrer gestellt wird.",
+   "quote": "wird es in den nächsten fünf Jahren schon einen Kipppunkt geben, wo das Wachstum überwiegend durch autonome Autos gestellt wird",
+   "time": "12:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2030-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die Speicherpreise könnten weiter steigen und damit auch die Preise für Gaming-PCs.",
+   "quote": "Müssen wir mal gucken, ob die vielleicht noch weiterläuft. Könnte eine Prediction für 2026 sein.",
+   "time": "42:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2025-12-23",
+  "date": "2025-12-23T23:00:00+00:00",
+  "title": "Wenn dein VPN deine KI-Chats verkauft | Waymo Blackout | Spiegel: Jens Spahn Villa & Angermayer Verbindung #521"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:46.429133+00:00",
+  "prompt_tokens": 17409,
+  "completion_tokens": 613,
+  "total_tokens": 18022,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 17409
+ }
+}

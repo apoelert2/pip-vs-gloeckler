@@ -1,0 +1,72 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Klarna wird der AI-Fail des Jahres 2025.",
+   "quote": "Ich glaube, Klarna wird der AI-Fail des Jahres, nächstes Jahr.",
+   "time": "35:36",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Hims & Hers Aktie wird wieder über 30 Dollar steigen.",
+   "quote": "Ich glaube, HIMSS geht wieder über 30.",
+   "time": "52:46",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Google wird eine der spannenderen Magnificent-7-Aktien der nächsten drei Jahre sein.",
+   "quote": "Ich könnte mir vorstellen, dass Google eine der spannenderen Mac 7 Aktien der nächsten drei Jahre.",
+   "time": "20:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Elon Musk wird sich noch deutlicher in die deutsche Politik einmischen.",
+   "quote": "Ich bin mir relativ sicher, dass er noch deutlicher sich in deutsche Politik versuchen wird, einzumischen.",
+   "time": "64:00",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2024-12-20",
+  "date": "2024-12-20T23:00:00+00:00",
+  "title": "OpenAI ♥️ WhatsApp | Schönwetter CEO Sundar Pichai wird Innovator | Google Sheets droht Pip | Soho House Übernahme #416 "
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:16.745703+00:00",
+  "prompt_tokens": 19221,
+  "completion_tokens": 557,
+  "total_tokens": 19778,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 19221
+ }
+}

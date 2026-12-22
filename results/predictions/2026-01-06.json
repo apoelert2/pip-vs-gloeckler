@@ -1,0 +1,501 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Elon Musk kehrt in die Politik zurück und unterstützt Trump bei den Midterms massiv.",
+   "quote": "Elon Musk wird bei den Midterms wieder Trump massiv unterstützen",
+   "time": "55:00",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die US-Leitzinsen enden unter oder um 3%.",
+   "quote": "die US-Leitzinsen das Jahr unter 3% oder um die 3% beenden",
+   "time": "56:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die US-Inflation liegt Ende des Jahres über 3%.",
+   "quote": "die Inflation über 3% sein wird Ende des Jahres",
+   "time": "56:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die KI-Blase platzt 2026 wahrscheinlich nicht; falls doch, eher im Q3 als im Q1.",
+   "quote": "höchstwahrscheinlich passiert es dieses Jahr aber eher nicht",
+   "time": "58:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die USA machen keinen Backstop für KI-Firmen, sondern dehnen Tax Credits auf Data Center aus.",
+   "quote": "die USA werden keinen Backstop machen",
+   "time": "59:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die MAG7-CapEx steigen Richtung 500 Milliarden Dollar.",
+   "quote": "die MAG7 CapEx werden über das Jahr Richtung 500 Milliarden gehen",
+   "time": "61:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "OpenAI und Anthropic werden Billion-Dollar-Unternehmen und mindestens ein IPO ankündigen.",
+   "quote": "OpenAI und Anthropic werden beide eine Billion Dollar Companies nächstes Jahr",
+   "time": "61:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Perplexity scheidet aus dem Rennen der großen KI-Firmen aus.",
+   "quote": "Perplexity wird aus diesem Rennen ausscheiden",
+   "time": "62:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "SpaceX könnte XAI kaufen, um Musk einen gesichtswahrenden Exit zu ermöglichen.",
+   "quote": "SpaceX XAI kauft am Ende",
+   "time": "62:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Jensen Huang wird zum größten Energielobbyisten der Welt.",
+   "quote": "Jensen Wang selber zum größten Energielobbyist der Welt wird",
+   "time": "64:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "GE Vernova und Siemens Energy outperformen den breiten Markt.",
+   "quote": "GE Vernova und Siemens Energy auf Sicht eher von zwei bis drei Jahren, aber meinetwegen auch 2026 den breiten Markt outperformen",
+   "time": "66:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Chinesische KI- und Chip-Aktien outperformen den Nasdaq 100.",
+   "quote": "die China-KI und Chip-Stocks outperformen auch den breiten Markt",
+   "time": "68:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Amazon outperformed den Nasdaq 100.",
+   "quote": "Amazon eher outperformen, würde ich sagen",
+   "time": "73:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Google outperformed den Nasdaq 100.",
+   "quote": "Google wird auch outperformen",
+   "time": "73:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Meta outperformed den Nasdaq 100 mit geringer Überzeugung.",
+   "quote": "Meta mal auf Outperform, aber nicht aus Überzeugung",
+   "time": "74:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Small Caps und der DAX laufen besser als der Nasdaq.",
+   "quote": "Small Caps werden besser laufen als der Nasdaq und der DAX könnte auch erneut besser laufen",
+   "time": "78:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Tesla, Apple und Nvidia underperformen den Nasdaq 100.",
+   "quote": "Underperformen glaube ich eher Tesla, eher Apple und eher Nvidia",
+   "time": "79:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Microsoft performt etwa wie der breite Markt.",
+   "quote": "Microsoft würde ich auf Marketperform setzen",
+   "time": "79:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "AMI Labs wird relativ früh von Apple übernommen oder erhält ein signifikantes Investment.",
+   "quote": "AMI Labs wird relativ früh von Apple übernommen",
+   "time": "80:00",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Thinking Machines Lab wird von Google, Salesforce oder SAP übernommen.",
+   "quote": "Thinking Machine Labs könnte entweder von Google übernommen werden oder aber auch von Salesforce oder SAP",
+   "time": "81:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "SpaceX kauft EchoStar oder geht über EchoStar an die Börse.",
+   "quote": "SpaceX kauft EchoStar",
+   "time": "82:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "SpaceX sichert sich den Ticker SEX, SEXY oder SETS.",
+   "quote": "SpaceX entweder den Ticker Sets oder Sex oder Sexy bekommt",
+   "time": "83:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Nvidia kauft Firmen für photonische oder thermodynamische Chips.",
+   "quote": "Nvidia wird sehr akquisitorisch sein nächstes Jahr",
+   "time": "84:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "2030 wird erneut ein Rekordjahr für Robotik.",
+   "quote": "2030 wird das Rekordjahr für Robotics",
+   "time": "85:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2030-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "China bringt eine AR-Brille auf Android-Basis für unter 1.000 Euro auf den Markt.",
+   "quote": "China baut eine AR-Brille auf Android-Basis für unter 1.000 Euro",
+   "time": "87:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der EU-KI-Act wird novelliert oder gelockert.",
+   "quote": "der KI-Act in der EU wird novelliert oder gelockert",
+   "time": "87:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Es wird viele Insider- und Riggingskandale auf Prediction Markets geben.",
+   "quote": "viele Insider- und Riggingskandale auf Prediction Markets sehen",
+   "time": "88:00",
+   "confidence_speaker": "hoch",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Krypto hat ein schlechtes Jahr, weil Geld in Prediction Markets fließt.",
+   "quote": "die Prediction Markets werden Krypto kaputt machen",
+   "time": "88:30",
+   "confidence_speaker": "hoch",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "2026 bringt die teuersten Smartphones und PCs wegen des Semiconductor Crunch.",
+   "quote": "Wir werden die teuersten Smartphones und PC 2026 sehen",
+   "time": "89:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "PC- und Smartphone-Markt schrumpfen in Stückzahlen.",
+   "quote": "der PC-Markt wird in Stückzahl kleiner, der Smartphone-Markt wird in Stückzahl kleiner",
+   "time": "90:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Datenqualität wird wichtiger als Rechenkapazität.",
+   "quote": "Wir werden viel über Datenqualität versus Computerkapazität sprechen",
+   "time": "90:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Es kommt zu einem Churn-Schock bei KI-Startups mit hohen ARR-Zahlen.",
+   "quote": "den ARR-Realismus sehen oder ich nenne es mal den Churn-Schock",
+   "time": "91:30",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Human Made wird zum neuen Bio-Siegel für Content.",
+   "quote": "Human Weight wird das neue Bio-Siegel",
+   "time": "92:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Es kommt zu einem KI-Agenten-Skandal mit großem finanziellen Schaden.",
+   "quote": "wir werden so einen KI-Agenten-Skandal haben",
+   "time": "93:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "2026 gibt es einen großen Roll-Up-Boom bei KI-übernommenen Dienstleistungsfirmen.",
+   "quote": "Wir werden den großen Roll-Up-Boom haben 2026",
+   "time": "94:00",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Meta braucht einen neuen Head of AI Research, Alexander Wang wird Produktchef.",
+   "quote": "Neuer Head of Research bei Meta haben wir vorhin schon drüber geredet. Alexander Wangward, Produktchef",
+   "time": "95:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die Anti-NGO-Kampagne weitet sich aus und schwappt nach Europa über.",
+   "quote": "Diese Anti-NGO-Kampagne wird sich noch viel mehr ausrollen dieses Jahr",
+   "time": "95:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Ein Land gibt KI und Robotern Bürger- oder Menschenrechte.",
+   "quote": "Irgendein Land wird KI und Robotern, Bürgern, Menschenrechte geben",
+   "time": "97:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Neue Deepfake- und Desinformationskampagnen vor deutschen Landtagswahlen, aus Russland gesteuert.",
+   "quote": "neue Deepfakes und Desinformationskampagnen sehen. Aus Russland gesteuert",
+   "time": "97:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Fokus bei KI-Risiken verschiebt sich von Halluzinationen zu Persuasion und AI-Psychose.",
+   "quote": "man wird weniger über Halluzination und mehr über Persuasion, Psychophancy und AI-Paranoia oder AI-Psychose sprechen",
+   "time": "99:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "OpenAI schadet sich mit Werbung, Gemini bleibt länger werbefrei.",
+   "quote": "OpenAI schadet sich selbst mit Werbung und Gemini wird lange werbefrei bleiben",
+   "time": "101:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Gemini hat Ende des Jahres mehr Nutzer als OpenAI, wenn man alle Google-Produkte zählt.",
+   "quote": "Ende des Jahres hat Gemini weniger Werbung als OpenAI für normale Konsumenten",
+   "time": "101:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Newsletter erreicht 30.000 Abonnenten.",
+   "quote": "Newsletter 30.000 Abonnenten. Das ist ein Stretch-Goal",
+   "time": "102:30",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2026-01-06",
+  "date": "2026-01-06T23:00:00+00:00",
+  "title": "Pips Predictions 2026 & Venezuela-Angriff #525"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:47:21.892469+00:00",
+  "prompt_tokens": 29773,
+  "completion_tokens": 5121,
+  "total_tokens": 34894,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 29773
+ }
+}

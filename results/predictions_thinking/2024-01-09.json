@@ -1,0 +1,171 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Custom-GPTs bzw. LLM-Assistenten werden in einem Jahr deutlich besser funktionieren (u. a. mit mehr Memory/Token-Kapazität).",
+   "quote": "Was ich 100% weiß, wie krass gut das einfach in einem Jahr sein wird.",
+   "time": "34:20",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Die wettbewerbsrechtliche Prüfung des Microsoft-OpenAI-Deals bleibt 2024 ein relevantes Thema.",
+   "quote": "Also auf jeden Fall bleibt das, also wird das wahrscheinlich 2024 noch relevanter bleiben.",
+   "time": "40:40",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Falls es im Microsoft-OpenAI-Kartellverfahren Auflagen gibt, werden diese erst in etwa fünf Jahren wirksam.",
+   "quote": "dass frühestens in fünf Jahren wahrscheinlich irgendwie wirksam werden würde, wäre meine Vermutung",
+   "time": "41:00",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Doppelgänger GPT gehört im deutschen GPT-Store zu den ersten 100, realistischerweise zu den ersten 10 Apps.",
+   "quote": "meine Erwartung ist, dass wir eine der ersten 100 Apps, eine der ersten 10 eigentlich im deutschen GPT-Store sind",
+   "time": "42:10",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple kündigt auf der WWDC im Juni 2024 ein KI-Update für Siri an, wahrscheinlich mit einem On-Device Small Language Model.",
+   "quote": "im Juni, wird höchstwahrscheinlich veröffentlicht, dass genau das passiert",
+   "time": "43:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-06-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Small Language Models bzw. On-Device-KI werden in den nächsten zwei Jahren stark weiterentwickelt.",
+   "quote": "Dass in die Richtung viel gearbeitet wird in den nächsten zwei Jahren.",
+   "time": "44:05",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Apple Vision Pro wird nicht an den Erfolg der AirPods heranreichen.",
+   "quote": "Aber mit den AirPods wird es kein Vergleich werden, würde ich behaupten.",
+   "time": "53:05",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2034,
+   "claim": "In 10 Jahren nutzen weniger als 10 bis 15 Prozent der Menschen Spatial Computing.",
+   "quote": "Ich glaube nicht, dass in 10 Jahren Spatial Computing mehr als 15% der Menschen macht.",
+   "time": "53:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Der nächste Bitcoin-Zyklus beginnt und der Kurs kann wieder in den hohen fünfstelligen bis niedrigen sechsstelligen Bereich steigen.",
+   "quote": "Der könnte dann auch wieder hoch in die fünfstelligen, vielleicht sogar niedrig sechsstelligen Regionen gehen.",
+   "time": "57:00",
+   "confidence_speaker": "hoch",
+   "topic": "Krypto",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Payment for Order Flow fällt 2026 weg, wenn die geplante Gesetzgebung so kommt.",
+   "quote": "Das wird ja 2026, wenn die Gesetzgebung jetzt so kommt, wegfallen.",
+   "time": "78:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Trade Republic wird in drei bis vier Jahren mehr wert sein als Robinhood.",
+   "quote": "ich glaube, Trade Republic könnte in drei, vier Jahren mehr wert sein als Robin Hood",
+   "time": "91:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2028,
+   "claim": "Trade Republic erreicht wieder eine Bewertung von 5 Milliarden Euro und kann ein Dekacorn (10 Mrd.) werden.",
+   "quote": "dass die ihre 5 Milliarden nochmal sehen, da bin ich sehr optimistisch. Dass sie ein Dekacorn werden können",
+   "time": "93:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Frühere Prediction, dass Apple Siri per KI-Update deutlich verbessert.",
+   "their_verdict": "richtig",
+   "time": "44:30"
+  }
+ ],
+ "episode": {
+  "id": "2024-01-09",
+  "date": "2024-01-09T23:02:00+00:00",
+  "title": "#317 OpenAI Store | Carta | Siri Update & Vision Pro | Nvidia | Substack | Trade Republic | DoppelgängerGPT"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:06:27.642489+00:00",
+  "prompt_tokens": 29678,
+  "completion_tokens": 10229,
+  "total_tokens": 39907,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8750
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 29678
+ }
+}

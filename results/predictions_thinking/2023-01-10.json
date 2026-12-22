@@ -1,0 +1,189 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "unklar"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Der KI-Boom wird den Cloud-Hosting-Markt noch einmal beleben, kurz bevor das Wachstum stark abflacht.",
+   "quote": "der Boom in dem AI-Sektor könnte den Cloud-Hosting-Markt nochmal wiederbeleben",
+   "time": "19:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "OpenAI wird trotz der hohen Bewertung von rund 29 Milliarden Dollar sehr exponentiell weiterwachsen.",
+   "quote": "Scheint natürlich nach einer hohen Bewertung, aber ich glaube, das wird sehr exponentiell wachsen",
+   "time": "20:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Es wird nicht zu einem Microsoft-Deal kommen, bei dem Microsoft rund 10 Milliarden investiert und 49 Prozent an OpenAI hält.",
+   "quote": "Ich bin gespannt, ob es tatsächlich zu so einem Deal kommt. Ich kann es mir kaum vorstellen.",
+   "time": "25:57",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "KI-Features werden Bing nicht wiederbeleben.",
+   "quote": "Woran ich nicht glaube, ist, dass das jetzt Bing wiederbelebt.",
+   "time": "25:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Konversationelle KI-Suche wird die klassische Google-Suche nicht schnell ablösen – das dauert rund zehn Jahre und verläuft graduell, nicht exponentiell.",
+   "quote": "dass das jetzt sowas wie Suche überholt, das wird, glaube ich, zehn Jahre dauern",
+   "time": "32:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2033-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Durch die extrem günstige, hochwertige KI-Content-Produktion werden reale („Vintage“-)Erlebnisse relativ stark an Wert gewinnen; die Gegenbewegung setzt aber erst in 10 bis 15 Jahren ein.",
+   "quote": "die Gegenbewegung wird wahrscheinlich erst in 10, 15 Jahren kommen oder so",
+   "time": "16:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2038-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Der größte Wertschöpfungshebel von Generative AI liegt darin, sie auf bestehende Geschäftsmodelle und Produkte anzuwenden – vor Infrastruktur und nativen KI-Modellen.",
+   "quote": "Und das glaube ich 100 Prozent.",
+   "time": "22:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "2023 wird ein günstiges Jahr zum Klamottenkaufen.",
+   "quote": "Bleib auf jeden Fall dabei, dass es ein günstiges Jahr zum Klamotten kaufen wird.",
+   "time": "88:06",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "About Yous nächstes Quartal wird wegen der weiterhin sehr hohen Lagerbestände ähnlich schwach ausfallen wie das gerade berichtete.",
+   "quote": "das nächste Quartal wird ... sehr ähnlich aussehen",
+   "time": "73:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "About You wird im nächsten Quartal erneut starken Abverkaufsdruck haben, um die hohen Inventories abzubauen.",
+   "quote": "im nächsten Quartal werden sie wieder sehr starken Abverkaufsdruck haben",
+   "time": "74:30",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "About You wird in den Geschäftsjahren 2023/2024 die schwarze Null in etwa erreichen und dabei weiter wachsen.",
+   "quote": "dass sie da die schwarze Null einigermaßen treffen und trotzdem noch wachsen",
+   "time": "90:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Der Trend geht zu anwendungsspezifischen Chips (ASICs): jeder große Anbieter wird eigene Speziallösungen bauen.",
+   "quote": "dass da jeder Anbieter seine eigenen Lösungen bauen wird",
+   "time": "95:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die angekündigte Palantir-Cloudflare-Kooperation ist ein Non-Event und schafft beiden Firmen kein enormes Potenzial.",
+   "quote": "Ich glaube, es ist höchstwahrscheinlich ein Non-Event.",
+   "time": "97:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Ich hatte vorausgesagt, dass das Cloud-Geschäft von Microsoft langsamer wächst und die Aktie entsprechend schwach läuft – das ist so eingetreten.",
+   "their_verdict": "richtig",
+   "time": "18:57"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Ich hatte für About Yous Q3-Zahlen ein sehr pessimistisches Szenario (rund 500 Mio. Euro Umsatz, ca. -14% EBIT-Marge) und einen Kursrückgang von etwa 10% prognostiziert; die Zahlen lagen deutlich daneben, der Kursrückgang (rund 18%) trat ein.",
+   "their_verdict": "teilweise",
+   "time": "49:00"
+  }
+ ],
+ "episode": {
+  "id": "2023-01-10",
+  "date": "2023-01-10T23:26:26+00:00",
+  "title": "#213 🛍️ About You Earnings ☎️ ESOPs 💰 Microsoft + OpenAI 🍄 atai Life Sciences 💉 Fate Therapeutics"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:00:44.166928+00:00",
+  "prompt_tokens": 26308,
+  "completion_tokens": 7847,
+  "total_tokens": 34155,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5897
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 26308
+ }
+}

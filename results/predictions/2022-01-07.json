@@ -1,0 +1,94 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Gast",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Affirm wird bei den kommenden Earnings negativ überraschen.",
+   "quote": "Ich glaube, Affirm wird Negativ Überraschung bei den Earnings.",
+   "time": "58:11",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Klarna wird nicht vor den nächsten Earnings an die Börse gehen.",
+   "quote": "entweder müssen wir ihn wirklich schnell machen, aber im Q1 schaffen es ja nicht mehr vor den nächsten Earnings.",
+   "time": "58:11",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der Suchdeal zwischen Apple und Google wird keine zwei Jahre mehr überleben.",
+   "quote": "Ich glaube, der Deal darf keine zwei Jahre mehr überleben",
+   "time": "60:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-01-07"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Apple wird in den nächsten Monaten vermehrt Search Engineers suchen, um eine eigene Suche zu bauen.",
+   "quote": "Vielleicht wird das jetzt in den nächsten Monaten sein, dass die jetzt vermehrt schauen nach Entwicklern, um die Suche selbst zu bauen.",
+   "time": "64:25",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2032,
+   "claim": "Cloudflare wird sich in zehn Jahren mindestens verdoppelt haben.",
+   "quote": "Ich würde mich freuen, wenn sie in zehn Jahren sich nochmal verdoppelt haben.",
+   "time": "65:24",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2032-01-07"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2032,
+   "claim": "Cloudflare wird sich in zehn Jahren eher verdreifacht haben.",
+   "quote": "Ja, verdreifacht vielleicht eher in zehn Jahren.",
+   "time": "65:52",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2032-01-07"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2022-01-07",
+  "date": "2022-01-07T23:05:00+00:00",
+  "title": "#108 SEA | Dlocal | Opensea | Metaverse | 🩳 Fraser Perring shortet Tesla | Google Apple Antitrust"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:44:47.935166+00:00",
+  "prompt_tokens": 18024,
+  "completion_tokens": 808,
+  "total_tokens": 18832,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 18024
+ }
+}

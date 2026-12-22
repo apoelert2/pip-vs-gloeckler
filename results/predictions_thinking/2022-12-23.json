@@ -1,0 +1,98 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Pip",
+  "SPEAKER_03": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2027,
+   "claim": "Shein wird in fünf Jahren mit weniger als 100 Milliarden Dollar bewertet sein.",
+   "quote": "Ich glaube immer noch, Shein in fünf Jahren unter 100 Milliarden.",
+   "time": "11:19",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "In den kommenden Jahren wird es viele kleinere Bootstrap-Exits geben; kleine No-Code-/AI-Teams verkaufen ihre Software zu moderaten Bewertungen.",
+   "quote": "meine Prediction wird sein, dass sehr viele jetzt so No-Code oder kleine Teams gute Produkte bauen, mithilfe von AI",
+   "time": "26:46",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Passionfruit und Lollipot werden 2023 zusammenarbeiten.",
+   "quote": "ich glaube, dass wir nächstes Jahr bestimmt zusammen arbeiten werden.",
+   "time": "45:01",
+   "confidence_speaker": "niedrig",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Palantirs Umsatz wird weiter wegbrechen, weil SPACs pleitegehen.",
+   "quote": "da wird noch mehr Umsatz wegbrechen, weil die Specs jetzt pleite gehen",
+   "time": "70:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Tesla wird 2023 trotz Rabatten keine besseren Ergebnisse erzielen.",
+   "quote": "Das wird nicht dafür sorgen, dass es bessere Tesla-Ergebnisse gibt nächstes Jahr.",
+   "time": "70:45",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Glöckler wird sein Auto irgendwann verkaufen.",
+   "quote": "Ich glaube, dass du dein Auto auch irgendwann verkaufen wirst.",
+   "time": "60:34",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2022-12-23",
+  "date": "2022-12-23T23:05:00+00:00",
+  "title": "#208 🎄 SBF $250m 🎄 VC vs. Bootstrapped 🎄 Funding Fragen 🎄 Investorenmarke 🎄 Nachhaltige ETFs 🎄"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:55:25.677392+00:00",
+  "prompt_tokens": 20984,
+  "completion_tokens": 10520,
+  "total_tokens": 31504,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9881
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 20984
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "unklar"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Gegenbewegung zu virtuellen AI-Inhalten, also eine stärkere Wertschätzung realer Erlebnisse, wird erst in etwa 10 bis 15 Jahren kommen.",
+   "quote": "die Gegenbewegung wird wahrscheinlich erst in 10, 15 Jahren kommen",
+   "time": "16:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "OpenAI wird sehr exponentiell wachsen, sofern das möglich ist.",
+   "quote": "ich glaube, das wird sehr exponentiell wachsen, sofern das möglich ist",
+   "time": "19:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Der größte Wertschöpfungshebel von Generative AI liegt darin, sie auf bestehende Geschäftsmodelle und große Datenmodelle anzuwenden, nicht in neuen Startups.",
+   "quote": "der größte Anlock von Value ist, glaube ich, das Ding auf Modelle anzuwenden, die es schon gibt",
+   "time": "23:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Microsoft wird den Deal mit OpenAI gewinnen müssen.",
+   "quote": "für Microsoft ist das ein Deal, den sie gewinnen müssen",
+   "time": "24:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Bing wird durch KI nicht wiederbelebt; Pip würde keinen Cent darauf setzen.",
+   "quote": "dass das jetzt Bing wiederbelebt. Boah, da würde ich keinen Cent draufsetzen",
+   "time": "24:50",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Google wird sein eigenes Geschäftsmodell nicht radikal disruptieren.",
+   "quote": "ich sehe nicht, glaube ich, dass sie sich trauen, ihr eigenes Modell zu disruptieren",
+   "time": "30:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "OpenAI wird die Google-Suche nicht von heute auf morgen zerstören.",
+   "quote": "ich sehe aber auch nicht, dass OpenAI das von heute auf morgen zerstört",
+   "time": "30:45",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "KI-basierte Suche wird die klassische Suche erst in etwa zehn Jahren überholen; es wird graduell passieren, nicht von heute auf morgen.",
+   "quote": "dass das jetzt sowas wie Suche überholt, das wird, glaube ich, zehn Jahre dauern",
+   "time": "32:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die meisten Biotech-Anleger werden eher enttäuscht werden.",
+   "quote": "Ich habe das Gefühl, dass die meisten Biotech-Anleger eher enttäuscht werden",
+   "time": "44:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Biotech ist keine gute Investmentkategorie, außer man ist 100% Experte.",
+   "quote": "ich halte es für keine gute Investmentkategorie. Außer man ist da 100% Experte",
+   "time": "45:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Das nächste Quartal von About You wird mit Ausnahme von Marketingverbesserungen sehr ähnlich aussehen, weil die Inventories weiterhin hoch sind.",
+   "quote": "das nächste Quartal wird mit Ausnahme von ein paar Marketingverbesserungen sehr ähnlich aussehen",
+   "time": "72:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "About You wird im nächsten Quartal wieder starken Abverkaufsdruck haben.",
+   "quote": "im nächsten Quartal werden sie wieder sehr starken Abverkaufsdruck haben",
+   "time": "73:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "About You könnte es schaffen, wieder über 20% Wachstum zu kommen, wenn der Markt anzieht.",
+   "quote": "schaffen die es nochmal über 20% Wachstum zu kommen?",
+   "time": "80:30",
+   "confidence_speaker": "niedrig",
+   "topic": "E-Commerce",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Palantir-Cloudflare-Kooperation ist höchstwahrscheinlich ein Non-Event und wird kaum Potenzial entfalten.",
+   "quote": "ich glaube, es ist höchstwahrscheinlich ein Non-Event",
+   "time": "96:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Pip hatte eine negative Prognose zu den About-You-Earnings (Umsatzrückgang, negative EBIT-Marge) und lag mit den Zahlen daneben, aber mit der Kursentwicklung richtig.",
+   "their_verdict": "teilweise",
+   "time": "49:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Pip hatte gesagt, About You könnte eventuell schrumpfen und nur 500 Millionen Umsatz schaffen; tatsächlich waren es 555 Millionen, also besser als gedacht.",
+   "their_verdict": "falsch",
+   "time": "50:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Pip hatte eine negative EBIT-Marge von rund 14% erwartet; tatsächlich lag sie bei minus 8%, also besser als gedacht.",
+   "their_verdict": "falsch",
+   "time": "51:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Pip hatte Marketingkosten von rund 100 Millionen erwartet; tatsächlich waren es 90 Millionen, also besser als gedacht.",
+   "their_verdict": "falsch",
+   "time": "57:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Pip hatte Fulfillment-Kosten von 130 Millionen geschätzt; tatsächlich waren es 129,8 Millionen, also richtig.",
+   "their_verdict": "richtig",
+   "time": "56:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Pip hatte eine Gross Margin von 37% angenommen; tatsächlich lag sie bei 35%, also etwas schlechter als gedacht.",
+   "their_verdict": "teilweise",
+   "time": "52:00"
+  }
+ ],
+ "episode": {
+  "id": "2023-01-10",
+  "date": "2023-01-10T23:26:26+00:00",
+  "title": "#213 🛍️ About You Earnings ☎️ ESOPs 💰 Microsoft + OpenAI 🍄 atai Life Sciences 💉 Fate Therapeutics"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:45:36.808409+00:00",
+  "prompt_tokens": 26284,
+  "completion_tokens": 2259,
+  "total_tokens": 28543,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 26284
+ }
+}

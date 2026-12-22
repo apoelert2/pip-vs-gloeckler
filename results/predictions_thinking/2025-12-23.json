@@ -1,0 +1,111 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Trump wird versuchen, das US-TikTok in mindestens zwei bis drei westlichen Ländern zwangsweise durchzusetzen.",
+   "quote": "dass er in mindestens zwei, drei westliche Länder versucht, zwangsweise durchzudrücken",
+   "time": "08:45",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Das US-TikTok wird in den USA Marktanteile verlieren; verbleibende Nutzer weichen auf andere oder chinesische Apps aus.",
+   "quote": "die andere ist, dass es Marktanteil verliert in den USA",
+   "time": "09:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Uber wird 2026 und 2027 netto mehr menschliche Fahrer auf die Straße bringen.",
+   "quote": "dass Uber mehr Autos auf die Straße packen wird, dass damit netto auch mehr Fahrer",
+   "time": "13:50",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2030,
+   "claim": "In den nächsten fünf Jahren gibt es einen Kipppunkt, ab dem das Uber-Wachstum überwiegend durch autonome Autos statt menschliche Fahrer kommt.",
+   "quote": "wird es in den nächsten fünf Jahren schon einen Kipppunkt geben, wo das Wachstum überwiegend durch autonome Autos gestellt wird",
+   "time": "13:30",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2030-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2035,
+   "claim": "Big-Tech-Firmen werden ihre CO2-Neutralitätsziele (2030/2035) wegen KI nicht erreichen.",
+   "quote": "auch die werden durch KI ihre CO2-Ziele nicht schaffen",
+   "time": "35:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2035-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Trumps Patriot Games 2026 werden im UFC-/Medien-Universum der Allisons stattfinden.",
+   "quote": "es wird irgendwie innerhalb dieses UFC-Universums oder dem Medien-Universum von den Allisons passieren",
+   "time": "57:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Big Tech wird nicht groß in die Energieversorgung einsteigen, weil Energie margenarm ist.",
+   "their_verdict": "teilweise",
+   "time": "34:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die Zukunft wird Hunger-Games-artig: verarmte Massen werden mit Unterhaltung ruhiggestellt.",
+   "their_verdict": "teilweise",
+   "time": "55:00"
+  }
+ ],
+ "episode": {
+  "id": "2025-12-23",
+  "date": "2025-12-23T23:00:00+00:00",
+  "title": "Wenn dein VPN deine KI-Chats verkauft | Waymo Blackout | Spiegel: Jens Spahn Villa & Angermayer Verbindung #521"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:11:08.308665+00:00",
+  "prompt_tokens": 17433,
+  "completion_tokens": 10827,
+  "total_tokens": 28260,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9810
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 17433
+ }
+}

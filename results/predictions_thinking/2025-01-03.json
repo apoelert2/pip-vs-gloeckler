@@ -1,0 +1,508 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Der Newsletter erreicht bis Ende 2025 25.000 Abonnenten.",
+   "quote": "Meine erste Prediction ist, wo landen wir Ende des Jahres mit dem Newsletter? Und ich sage 25.000.",
+   "time": "04:30",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "OpenAI steigt 2025 nicht über eine Bewertung von 150/160 Mrd. USD; eine neue Runde liegt darunter oder hat schlechtere Terms.",
+   "quote": "Ich glaube nicht, dass die Bewertung noch mal höher geht in diesem Jahr von Open AI.",
+   "time": "10:58",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Meta nimmt OpenAI über WhatsApp massiv B2C-Nutzer weg.",
+   "quote": "ich glaube, dass Meta mit WhatsApp den B2C-Konsumenten von OpenAI massiv Leute wegnimmt.",
+   "time": "12:55",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "WhatsApp wird 2025 für Firmen teurer.",
+   "quote": "Ich glaube, dass WhatsApp teurer wird für Firmen.",
+   "time": "15:32",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Microsoft ist 2025 die schlechteste Mag-7-Aktie.",
+   "quote": "Microsoft wird kein gutes Jahr für dich haben. ... das wird dieses Jahr 2025 auch so sein.",
+   "time": "17:51",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Microsofts Office-365-Umsatz wächst 2025 erstmals nur einstellig.",
+   "quote": "Sehr gut, vielen Dank, nehme ich so.",
+   "time": "21:57",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Der Klarna-IPO läuft 2025 nicht so gut wie erwartet; Klarnas KI-Versprechen sind übertrieben.",
+   "quote": "dass das vielleicht nicht ganz so gut läuft, wie man sich das so vorstellt",
+   "time": "21:57",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Das Agentic Web wird 2025 eine Nullnummer wie die Custom GPTs.",
+   "quote": "Agentic Web wird eine Nullnummer wie Custom GPTs.",
+   "time": "23:48",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Smartphone-Verkäufe und Bildschirmnutzung gehen 2025 in der westlichen Welt zurück.",
+   "quote": "Ich glaube, wir sehen, dass die Telefonzahlen einfach runtergehen.",
+   "time": "27:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2029,
+   "claim": "Ein E-Ink-Gerät wird in den nächsten fünf Jahren zum iPhone-Moment und Statusprodukt.",
+   "quote": "Ich glaube, das Zukunftsprodukt ist ein E-Ink-Produkt.",
+   "time": "28:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2029-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Apple erlebt in China 2025 das, was deutsche Automobilkonzerne erlebt haben.",
+   "quote": "Apple wird in China das gleiche erleben, was die deutschen Automobilkonzerne erlebt haben.",
+   "time": "30:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Apple kauft 2025 Snap, vor allem wegen eines neuen CEO/Produktvision.",
+   "quote": "Apple kauft Snap, hauptsächlich auf der Suche nach einem neuen CEO",
+   "time": "30:30",
+   "confidence_speaker": "niedrig",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Acast entwickelt sich 2025 besser als Spotify.",
+   "quote": "Acast, das Unternehmen, das du mal interessant fandest, wird dieses Jahr besser laufen als Spotify",
+   "time": "31:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "2025 kommt es in Europa zu Podcast-Transaktionen: Shows und Studios werden gekauft.",
+   "quote": "Wir sehen Podcast-Transaktionen. Also in Europa.",
+   "time": "32:42",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "DOGE/Elon Musks Zusammenarbeit mit Trump funktioniert 2025; die US-Regierung gibt weniger aus als 2024.",
+   "quote": "dass die nächsten zwölf Monate in Amerika das, was sich Elon da ausmalt, mit Trump funktionieren wird.",
+   "time": "34:35",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Die PayPal-Mafia-Aktien outperformen 2025 den Nasdaq.",
+   "quote": "die PayPal-Mafia-Aktien den Nasdaq outperformen werden.",
+   "time": "35:03",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "KI wird 2025 zur Chance für Europa, unabhängiger von US-Innovation und US-VC zu werden.",
+   "quote": "AI wird zur Chance für Europa.",
+   "time": "36:30",
+   "confidence_speaker": "niedrig",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Die Arbeitslosenquote in Deutschland liegt 2025 über 8 Prozent.",
+   "quote": "Die Arbeitslosenquote in Deutschland wird über 8% sein.",
+   "time": "37:10",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "New Work wird neu definiert: Manager messen sich an durch KI ersetzten Stellen; gut bezahlte Computerarbeit wird schwerer.",
+   "quote": "New Work wird neu definiert.",
+   "time": "38:45",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Oliver Samwer engagiert sich 2025 in deutscher Politik/Standort und motiviert junge Leute.",
+   "quote": "Oliver Samba baut das Deutsche Deutsch.",
+   "time": "40:02",
+   "confidence_speaker": "niedrig",
+   "topic": "Politik/Regulierung",
+   "hedging": "Scherz",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Glöckler überholt Pip 2025 bei LinkedIn-Followern.",
+   "quote": "ich überhole dich dieses Jahr auf LinkedIn.",
+   "time": "42:20",
+   "confidence_speaker": "niedrig",
+   "topic": "Sonstiges",
+   "hedging": "Scherz",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Der DAX outperformen 2025 den S&P 500.",
+   "quote": "Vielleicht werde ich sogar, dass der DAX den S&P ausperformt",
+   "time": "44:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "2025 wird das Jahr der Agenten und Roboter.",
+   "quote": "2025 das Jahr der Agenten und Roboter wird.",
+   "time": "45:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Keine börsennotierte Firma kann 2025 sagen, eine Million Kunden nutzten ihren Agenten.",
+   "quote": "es wird keine börsennotierte Firma geben, die sagen kann, wir haben eine Million Kunden, die unseren Agenten schon nutzen.",
+   "time": "46:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Das globale IPO-Volumen vervierfacht sich 2025 gegenüber 2024.",
+   "quote": "Vervierfachung des IPO-Volumens.",
+   "time": "47:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Klarna und Shein gehen 2025 an die Börse.",
+   "quote": "Wir werden Klana und Shein sehr sicher sehen.",
+   "time": "48:30",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Mindestens zwei von GetYourGuide, Personio und Celonis gehen 2025 an die Börse.",
+   "quote": "mindestens zwei von den dreien ... werden es schaffen.",
+   "time": "49:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Shein schließt 2025 unter dem IPO-Preis.",
+   "quote": "SHEIN das Jahr unter IPO-Preis schließt",
+   "time": "50:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Pinduoduo verliert 2025 weiter an Wert und underperformt den Markt.",
+   "quote": "PinduDo ... weiterhin Wert verlieren werden",
+   "time": "51:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Energie-Lage wird 2025 angespannter; große Tech-Konzerne sichern sich Kraftwerke und Netzzugang.",
+   "quote": "Kampf um Energie wird sich weiter verfestigen oder die Lage wird noch angespannter werden.",
+   "time": "52:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Inference-Compute wächst 2025 schneller als Training-Compute.",
+   "quote": "Inference wird mehr Compute verbrauchen oder schneller steigen als Training.",
+   "time": "55:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Tesla ist 2025 die schlechteste Mag-7-Aktie.",
+   "quote": "Tesla, glaube ich, tatsächlich am schlechtesten.",
+   "time": "57:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Apple bleibt 2025 schwach; es gibt keine Innovationsgründe für neue Hardware.",
+   "quote": "Apple, hausgemachte Probleme, keine Innovation, kein Grund neue Smartphones zu kaufen",
+   "time": "58:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Meta ist 2025 die beste Mag-7-Aktie.",
+   "quote": "Beste Magnificent Seven-Aktie würde ich auf Meta setzen",
+   "time": "59:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Google outperformen 2025 den Nasdaq 100.",
+   "quote": "Google wird tendenziell Outperformen.",
+   "time": "60:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Amazon outperformen 2025 den Nasdaq leicht.",
+   "quote": "Amazon würde ich sagen leicht overperformen.",
+   "time": "61:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Microsoft underperformt 2025 eher die Mag-7 bzw. den Markt.",
+   "quote": "Microsoft ... eher Underperformen als Outperformen",
+   "time": "62:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Schuldenbremse wird 2025 aufgeweicht.",
+   "quote": "die Schuldenbremse wird aufgeweicht werden unter März",
+   "time": "63:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Elon Musk übernimmt 2025 die Republikanische Partei.",
+   "quote": "Musk die republikanische Partei übernehmen wird.",
+   "time": "64:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2035,
+   "claim": "Rückblickend werden die 2020er Jahre als die Jahre gelten, in denen die Medien verloren gingen.",
+   "quote": "das die Jahre waren, in denen wir die Medien verloren haben",
+   "time": "65:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2035-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Bitcoin steht Ende 2025 über 160.000 USD.",
+   "quote": "Bitcoin ... Ende 2025 ... 160.000",
+   "time": "66:24",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "TikTok wird in den USA 2025 wahrscheinlich an ein US-Unternehmen verkauft; in Europa bleibt TikTok verfügbar.",
+   "quote": "in Amerika wird TikTok wahrscheinlich vielleicht verkauft werden an US-Unternehmen und in Europa wird TikTok auch bestehen bleiben",
+   "time": "67:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der Newsletter erreicht 10.000 Empfänger.",
+   "their_verdict": "richtig",
+   "time": "00:55"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Apple kauft Snap.",
+   "their_verdict": "offen",
+   "time": "30:30"
+  }
+ ],
+ "episode": {
+  "id": "2025-01-03",
+  "date": "2025-01-03T23:20:00+00:00",
+  "title": "Predictions 2025 #420"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:09:54.494024+00:00",
+  "prompt_tokens": 19820,
+  "completion_tokens": 20028,
+  "total_tokens": 39848,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14746
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 19820
+ }
+}

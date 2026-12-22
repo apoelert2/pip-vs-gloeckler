@@ -1,0 +1,173 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Sam Altman ist Ende 2026 nicht mehr bei OpenAI.",
+   "quote": "das Ende des Jahres, wenn wir hier wieder sitzen und über die, über 2026 reden, Sam Altman nicht mehr bei OpenAI ist.",
+   "time": "37:47",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Google und Microsoft gewinnen im KI-Wettbewerb, weil KI in ihre Arbeits-Suites integriert ist.",
+   "quote": "Google und Microsoft gewinnen AI, weil es halt überall integriert ist.",
+   "time": "38:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Amazon gehört 2026 zu den zwei besten Magnificent-Seven-Aktien nach Performance.",
+   "quote": "meine Prediction ist, dass Amazon, ich habe geschrieben, Top 3 der Magnificent Seven Aktien wird.",
+   "time": "53:36",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Ein Korb aus Atlassian, Asana, Monday, Salesforce, Adobe und Workday performt 2026 schlechter als der Nasdaq 100.",
+   "quote": "der Korb performt schlechter als in die Stack 100 ist dann die Wette.",
+   "time": "58:08",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Meta kauft 2026 Whatnot.",
+   "quote": "Ich glaube, Meta kauft und zwar keine AI-Bude, sondern WhatNot.",
+   "time": "58:30",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "LVMH kauft 2026 On Running.",
+   "quote": "LWM Asch kauft On Running, die Premium Schuhmarke aus der Schweiz.",
+   "time": "59:30",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Apple bringt 2026 eine Brille auf den Markt; Glöckler und Jan kaufen sie.",
+   "quote": "Apple bringt die Brille auf den Markt.",
+   "time": "62:08",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Die BaFin begrenzt 2026 die Neukunden eines Neo-Brokers mit schlechtem Customer Service.",
+   "quote": "Die BaFin begrenzt die Neukunden eines Neo-Brokers, der sein Customer Service nicht in den Griff bekommt.",
+   "time": "64:10",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Glöcklers Golf-YouTube-Account erreicht 2026 5000 Abonnenten und sein Handicap liegt unter 7 (6,9).",
+   "quote": "mein Golf YouTube Account erreicht 5000 Abonnenten und ich Werde unter Handicap 7 sein, also 6,9 zählt.",
+   "time": "65:29",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "2026 wird in Deutschland das Racketsport-Jahr mit Padel und Pickleball.",
+   "quote": "ich glaube, dass 2026 das Racketsport-Year wird, also Padel und Pickleball werden in Deutschland",
+   "time": "67:30",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Google und China sind 2026 die Innovationsmotoren für KI.",
+   "quote": "Google und China sind die Innovationsmotoren für KI nächstes Jahr.",
+   "time": "44:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Werbung in KI wird 2026 nicht gut funktionieren; Affiliate-Marketing ist das bessere Modell.",
+   "quote": "dass ich nicht glaube, dass Werbung in AI sehr gut funktionieren wird",
+   "time": "30:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Microsoft baut keine stark genutzte Consumer-KI-App, sondern verteilt Co-Pilot erfolgreich im B2B-Bereich über Windows und Office.",
+   "quote": "Microsoft wird keine Consumer App bauen, die unheimlich viele Leute freiwillig nutzen",
+   "time": "45:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2026-01-03",
+  "date": "2026-01-03T01:04:00+00:00",
+  "title": "Glöcklers Predictions 2026 & CEO Scams #524"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:13:39.571898+00:00",
+  "prompt_tokens": 23388,
+  "completion_tokens": 12586,
+  "total_tokens": 35974,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10857
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 23388
+ }
+}

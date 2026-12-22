@@ -1,0 +1,581 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Gast",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Microsoft, Nvidia und OpenAI kühlen sich nach dem AI-Rave ab; Microsoft und Nvidia underperformen die übrigen Magnificent Seven.",
+   "quote": "Ich sage, nachdem Microsoft, Nvidia und OpenAI den AI-Rave",
+   "time": "26:27",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Alphabet underperformt 2024 den Durchschnitt der Magnificent Seven; Gemini überzeugt noch nicht.",
+   "quote": "Alphabet braucht länger als erwartet, um im AI-Wettrennen aufzuholen.",
+   "time": "29:08",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Amazon und Apple kommen 2024 mit KI-Angeboten auf die Tanzfläche und überraschen.",
+   "quote": "Amazon und Apple kommen auf die AI-Tanzfläche und überraschen.",
+   "time": "30:20",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "OpenAI ist Ende 2024 weniger als 100 Milliarden US-Dollar wert.",
+   "quote": "OpenAI wird Ende 2024 unter 100 Milliarden wert sein.",
+   "time": "31:13",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die KI-Hardware von Sam Altman und Johnny Ive wird 2024 enttäuschen.",
+   "quote": "Die AI-Hardware von Sam Altman und Johnny Ive wird enttäuschen.",
+   "time": "31:13",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Der US-Wahlkampf erhöht 2024 die Werbepreise massiv und zeigt, dass KI und Social Media stärker reguliert werden müssen.",
+   "quote": "Der US-Wahlkampf in den USA wird zum einen die Werbepreise massiv erhöhen und zeigen, dass AI und Social Media stärker reguliert werden müssen.",
+   "time": "33:40",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Amazon überholt Walmart im Umsatz erstmals in Q3 2024.",
+   "quote": "durch das wachsende Servicegeschäft, durch AWS, Advertising, Third-Party-Seller und Prime wird Amazon erstmals Walmart im Umsatz überholen",
+   "time": "33:40",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-09-30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "BYD ist 2024 in Deutschland unter den Top Ten der neu zugelassenen Elektroautos.",
+   "quote": "BYD wird in diesem Jahr in Deutschland unter den Top Ten neu zugelassenen Elektroautos sein.",
+   "time": "34:39",
+   "confidence_speaker": "niedrig",
+   "topic": "Sonstiges",
+   "hedging": "vielleicht",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die Fußball-EM im Juli 2024 holt Deutschland aus der Krise und verbessert die Stimmung.",
+   "quote": "mit Fußball ziehen wir Deutschland im Juli 2024 aus der Krise",
+   "time": "36:04",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-07-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die Apple Vision Pro verkauft 2024 mehr Einheiten als das aktuelle Meta-Quest-Modell.",
+   "quote": "die Apple Vision Pro mehr Einheiten in diesem Jahr verkaufen wird, als das aktuellste MetaQuest Modell",
+   "time": "36:58",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "GLP-1-Medikamente werden 2024 noch nicht massentauglich.",
+   "quote": "Ich sehe das überhaupt nicht Mainstream werden und dementsprechend wird es noch nicht das Jahr.",
+   "time": "06:39",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Elon Musk verkauft X/Twitter 2024 nicht und verliert nicht die Kontrolle.",
+   "quote": "Elon Musk verliert die Kontrolle über Twitter oder verkauft Twitter? Das glaube ich nicht. Never.",
+   "time": "09:07",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "KI ermöglicht 2024 Blinden teilweise Sehen und Tauben Hören.",
+   "quote": "Menschen, die nicht sehen können, werden nächstes Jahr durch AI sehen lernen.",
+   "time": "09:07",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Die US-Inflationsrate fällt 2024 unter 2,5 Prozent.",
+   "quote": "die Inflationsrate in den USA geht unter 2,5 Prozent",
+   "time": "12:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Biden wird 2024 wieder Präsident und Trump wird verurteilt.",
+   "quote": "Biden wird wieder Präsident und Trump wird verurteilt.",
+   "time": "13:30",
+   "confidence_speaker": "niedrig",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der Ukraine-Krieg endet in der ersten Jahreshälfte 2024; die Krim bleibt bei Russland und Russland erhält Teile des Donbass.",
+   "quote": "in der ersten Jahreshälfte wird der Ukraine-Krieg beendet",
+   "time": "39:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-06-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Amazon und Microsoft outperformen 2024 den Nasdaq Composite.",
+   "quote": "Amazon und Microsoft sind beide vorne",
+   "time": "42:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Amazon kauft 2024 Anthropic.",
+   "quote": "Amazon kauft Entropic, ist mein Punkt 3.",
+   "time": "43:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Neue KI-Wearables wie Humane setzen sich 2024 nicht durch; AirPods werden das KI-Interface.",
+   "quote": "Ich glaube, keins dieser Variables wird sich durchsetzen. Es gibt schon das ultimative AI-Variable und das sind die AirPods.",
+   "time": "45:32",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple verbessert Siri 2024 deutlich mit KI.",
+   "quote": "Ich glaube, Siri bekommt ein deutliches Upgrade einfach mit AI.",
+   "time": "46:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Google Cloud verdient 2024 weniger Gewinn als 2023, um im Wachstumsrennen zu bleiben.",
+   "quote": "die Google Cloud verdient 2024 weniger Geld als 2023, um im Rennen zu bleiben.",
+   "time": "47:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Alphabet/Google liefert 2024 die schlechteste GAFAM-Aktienperformance.",
+   "quote": "Google wird die schlechteste GAFAM Performance haben",
+   "time": "50:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Microsoft gewinnt 2024 weiter Cloud-Marktanteil.",
+   "quote": "Microsoft gewinnt weiter Marktanteil in der Cloud.",
+   "time": "55:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Meta bleibt 2024 der Good Guy; Wahlprobleme in Social Media zeigen sich überwiegend bei X/Twitter.",
+   "quote": "Meta wird auch nächstes Jahr der Good Guy bleiben.",
+   "time": "56:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "2024 erscheinen News, dass GPT-5 oder höher künstlich gebremst wird, weil es für die Öffentlichkeit zu mächtig ist.",
+   "quote": "GPT 5 oder höher eine künstliche Handbremse bekommen hat, weil es zu mächtig wäre",
+   "time": "58:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Nvidia investiert 2024 mehr als 12 Milliarden US-Dollar in KI-Startups; die Aktie steigt weniger als 250 Prozent.",
+   "quote": "sie investieren mehr als 10 Milliarden in AI-Startups, um das Geschäft am Laufen zu haben",
+   "time": "60:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Teslas Rohermarge wird 2024 einstellig und der Gewinn halbiert sich gegenüber 2023.",
+   "quote": "Teslas Rohmarge wird nur noch einstellig sein. Nächstes Jahr.",
+   "time": "61:30",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Frank Thelen schließt seinen Fonds eher 2025 als 2024.",
+   "quote": "ich glaube ehrlich gesagt, er macht es erst in 25, weil er stur genug ist",
+   "time": "63:00",
+   "confidence_speaker": "niedrig",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Zwei Portfolio-Firmen von Christian Angermeyer sind Ende 2024 nicht mehr börsennotiert.",
+   "quote": "zwei Firmen aus dem Portfolio von Christian Angermeyer verlassen die Börse",
+   "time": "67:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Amazon Kuiper tritt 2024 als starke Starlink-Konkurrenz auf und erhält viel Presse.",
+   "quote": "Kuiper als Starlink-Konkurrenz sehr stark auf die Bühne treten wird nächstes Jahr",
+   "time": "74:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Shein schafft 2024 relativ sicher einen Börsengang; Celonis könnte folgen.",
+   "quote": "Ich glaube, Shein wird relativ safe einen Börsengang schaffen nächstes Jahr.",
+   "time": "76:00",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Kurzfristig fließt 2024 viel chinesisches Werbegeld in westliche Werbeplattformen.",
+   "quote": "kurzfristig, glaube ich, kommt einfach viel Werbegeld aus China",
+   "time": "77:30",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "2024 wird das Jahr des Content-Hustle mit mehr bezahlten Newslettern von Kreatoren.",
+   "quote": "2024 wird so das Jahr des Content-Hustle.",
+   "time": "78:30",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Elon Musk investiert 2024 mehr als eine Milliarde US-Dollar in X, um es über Wasser zu halten.",
+   "quote": "Elon Musk investiert eine Milliarde entweder in die Schulden von Ex oder in Equity",
+   "time": "79:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Amazon wird den MSCI World outperformen.",
+   "their_verdict": "richtig",
+   "time": "15:23"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Apple wird den MSCI World outperformen.",
+   "their_verdict": "richtig",
+   "time": "15:23"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Ethereum wird den MSCI World outperformen.",
+   "their_verdict": "richtig",
+   "time": "15:23"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "LVMH wird den MSCI World outperformen.",
+   "their_verdict": "falsch",
+   "time": "15:23"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Zoom kommt zurück.",
+   "their_verdict": "falsch",
+   "time": "17:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Microsoft wird outperformen.",
+   "their_verdict": "richtig",
+   "time": "18:18"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "ZipRecruiter wird outperformen.",
+   "their_verdict": "falsch",
+   "time": "18:18"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "SentinelOne wird outperformen.",
+   "their_verdict": "richtig",
+   "time": "18:18"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "CrowdStrike wird outperformen.",
+   "their_verdict": "richtig",
+   "time": "18:18"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Fortinet wird outperformen.",
+   "their_verdict": "richtig",
+   "time": "18:18"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Palo Alto Networks wird outperformen.",
+   "their_verdict": "richtig",
+   "time": "18:18"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "DataDog wird outperformen.",
+   "their_verdict": "richtig",
+   "time": "18:18"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Google/Alphabet wird underperformen.",
+   "their_verdict": "falsch",
+   "time": "19:42"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Adobe wird wegen KI ein Verlierer.",
+   "their_verdict": "falsch",
+   "time": "19:42"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "HP wird schlecht performen.",
+   "their_verdict": "richtig",
+   "time": "19:42"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Tesla fällt unter 100 US-Dollar.",
+   "their_verdict": "falsch",
+   "time": "21:09"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Apple wird underperformen.",
+   "their_verdict": "falsch",
+   "time": "21:09"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Meta fällt unter 100 US-Dollar.",
+   "their_verdict": "falsch",
+   "time": "21:09"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "RockTech Lithium wird underperformen.",
+   "their_verdict": "richtig",
+   "time": "21:39"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Atai wird underperformen.",
+   "their_verdict": "richtig",
+   "time": "21:39"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "C3 AI wird underperformen.",
+   "their_verdict": "falsch",
+   "time": "21:39"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Affirm wird underperformen.",
+   "their_verdict": "falsch",
+   "time": "23:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Plug Power wird underperformen.",
+   "their_verdict": "richtig",
+   "time": "23:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Krysalis wird underperformen.",
+   "their_verdict": "richtig",
+   "time": "24:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Opendoor wird underperformen.",
+   "their_verdict": "falsch",
+   "time": "24:00"
+  }
+ ],
+ "episode": {
+  "id": "2023-12-29",
+  "date": "2023-12-29T23:00:00+00:00",
+  "title": "#314 🎊 Unsere Predictions 2024 | The New York Times klagt gegen OpenAI | Pips neues Projekt"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:03:36.530943+00:00",
+  "prompt_tokens": 26845,
+  "completion_tokens": 21077,
+  "total_tokens": 47922,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16693
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 26845
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Twitter wird Ende 2023 nicht mehr existieren.",
+   "quote": "dass es Ende nächsten Jahres überhaupt kein Twitter mehr gibt",
+   "time": "04:02",
+   "confidence_speaker": "vielleicht",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die nächsten Generationen werden ohne Drucker leben.",
+   "quote": "dass die nächsten Generationen printerless leben werden",
+   "time": "25:30",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Rheinmetall wird nicht auf das Niveau vor dem Russland-Ukraine-Krieg zurückfallen.",
+   "quote": "ich vermute jetzt nicht, dass Rheinmetall auf das alte Niveau herabfallen wird",
+   "time": "53:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die Welt bleibt auf längere Zeit unsicher und wir befinden uns eher in einer Phase der Aufrüstung als der Abrüstung.",
+   "quote": "dass wir eher in einer Phase der Aufrüstung als der Abrüstung befinden",
+   "time": "52:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Twitter wird schlimmer als Facebook werden, wenn die Polarisierungsdynamik sich bestätigt.",
+   "quote": "dass Twitter also schlimmer als Facebook wird in Rekordzeit",
+   "time": "65:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2022-12-27",
+  "date": "2022-12-27T23:05:00+00:00",
+  "title": "#209 🖨️ HP shorten? 👨‍💼 CEO 🚨 LastPass 📈 Einfluss als Aktionär 🎄 Weihnachtsgedicht"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:44:53.390241+00:00",
+  "prompt_tokens": 17160,
+  "completion_tokens": 658,
+  "total_tokens": 17818,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 17160
+ }
+}

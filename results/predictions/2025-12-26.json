@@ -1,0 +1,236 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Nvidia wird eine eigene Inferenz-Chip-Plattform (LPU/TPU-Konkurrenz) auf Basis des Groq-Teams und der Groq-IP bauen.",
+   "quote": "NVIDIA wird versuchen, mit dem Grog Leadership Team so eine Art LPU, TPU Unit zu bauen",
+   "time": "11:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Google wird in den Markt für KI-Chips (TPUs) gehen und diese auch anderen anbieten.",
+   "quote": "Google wird in den Markt für Chips gehen, für TPUs. Auf jeden Fall, sie vermieten wahrscheinlich auch anderen anbieten",
+   "time": "11:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Nvidia wird weiter jeden Konkurrenten wegkaufen, der ein ernsthaftes Bedrohungsszenario entwickelt.",
+   "quote": "dass Nvidia weiter jeden Konkurrent wegkauft, der zumindest ein gewisses ernsthaftes Bedrohungsszenario entwickelt",
+   "time": "13:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Groq hätte innerhalb der nächsten zehn Jahre nicht das nächste Nvidia werden können.",
+   "quote": "Grog wäre jetzt nicht das nächste Nvidia innerhalb der nächsten zehn Jahre geworden",
+   "time": "10:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Groq hätte im Inferenzmarkt potenziell 10 bis 15 Prozent Marktanteil gewinnen können.",
+   "quote": "der im Inferenzmarkt vielleicht 10, 15 Prozent hätte bekommen können",
+   "time": "10:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Chamath Palihapitiya hat durch den Groq-Deal privat etwa eine Milliarde Dollar gemacht und ist damit wieder Milliardär.",
+   "quote": "man kann davon ausgehen, dass er allein durch diesen Deal jetzt auch privat eine Milliarde gemacht hat",
+   "time": "18:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Frank Thelen ist eine brillante Medienfigur, die sich dumm stellt, um Publicity zu bekommen.",
+   "quote": "der ist einfach total abgewichste Medienfigur, der sich so dumm stellt, um einfach, der fährt halt gegen Garagentore",
+   "time": "22:00",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "OpenAI geht pleite, aber xAI überlebt und wird eventuell größer als OpenAI.",
+   "quote": "Open AI geht safe pleite. Aber XAI überlebt. Das finde ich eine spannende These",
+   "time": "23:30",
+   "confidence_speaker": "niedrig",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Wenn das KI-Kartenhaus zusammenfällt, müssten xAI und Perplexity zuerst die Hufe hochreißen.",
+   "quote": "müsste XAI und Perplexity eigentlich zuerst die Hufe hochreißen",
+   "time": "24:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Elon Musk wird in fünf Jahren nicht so viel KI-Ressourcen haben wie alle anderen zusammen.",
+   "quote": "dass Elon Musk in fünf Jahren nicht genauso viel KI-Ressourcen hat wie alle anderen zusammen",
+   "time": "63:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2030-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Es ist eine profitable Strategie, auf Prediction Markets gegen Elon Musks Versprechen zu wetten, da 95% nicht im angegebenen Zeitraum wahr werden.",
+   "quote": "eine der besten Polymarket-Strategien ist einfach gegen gegen all diese Elon Musk-Halsversprechen zu wetten",
+   "time": "62:00",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Tesla wird irgendwann seine Taxis als Full-Self-Driving-Cars auf die Straße bekommen.",
+   "quote": "Ich finde nicht ausschließend, dass Tesla irgendwann seine Taxis als Full-Self-Driving-Cars auf die Straße bekommt",
+   "time": "44:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Tesla wird höchstwahrscheinlich nicht mehr als 20 Prozent des Robotaxi-Marktes erhalten.",
+   "quote": "ob sie mehr als 20 Prozent des Marktes damit erhalten würden, das halte ich für höchst unwahrscheinlich",
+   "time": "45:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Entscheidung über Tesla-Robotaxis wird auf Regulierungsebene fallen, die derzeit käuflich ist.",
+   "quote": "Ich glaube, es wird auf der Regulierungsebene am Ende eigentlich entschieden. Und damit ist es ja mehr oder weniger käuflich derzeit gefühlt",
+   "time": "45:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die EU wird Apple dazu zwingen, Proximity Pairing und Notifications für Drittanbieter freizugeben.",
+   "quote": "Die Europäische Kommission hat für euch durchgesetzt, dass Apple in Zukunft Features, die sie bisher den eigenen Geräten vorbehalten haben, an andere Entwickler freigeben muss",
+   "time": "66:00",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "61% der Pastoren nutzen KI mindestens einmal pro Woche, Tendenz steigend.",
+   "quote": "61 Prozent der Pastoren nutzen KI mindestens einmal die Woche",
+   "time": "70:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Eine App, die täglich eine personalisierte Predigt generiert, ist eine gute Geschäftsidee.",
+   "quote": "Glaube ich, ist immer noch eine geile App-Idee",
+   "time": "70:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Es wird einen neuen Begriff für Mitarbeiter geben, die Gehalt bekommen, während KI 90% ihrer Aufgaben erledigt.",
+   "quote": "Ich warte auf einen neuen Term für irgendwie Job, wo man das Gehalt noch bekommt, aber die AI eigentlich 90% der Aufgaben macht",
+   "time": "36:20",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Die Freigabe von Apple-Features für Drittanbieter wird zu mehr Scheidungen führen, weil Push-Nachrichten auf Familien-iPads sichtbar werden.",
+   "quote": "Und es gibt wahrscheinlich mehr Scheidungen, weil dann auf einmal auf dem Familien-iPad die Push-Nachricht vom Android-Phone kommt",
+   "time": "69:30",
+   "confidence_speaker": "niedrig",
+   "topic": "Sonstiges",
+   "hedging": "Scherz",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2025-12-26",
+  "date": "2025-12-26T23:00:00+00:00",
+  "title": "Pips Weihnachtsgeschenk: Groq-Exit - Nvidia kauft die Konkurrenz | 50 neue KI-Milliardäre 2025 | Closed CFO: Kredite an sich selbst #522"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:55.065355+00:00",
+  "prompt_tokens": 19943,
+  "completion_tokens": 2536,
+  "total_tokens": 22479,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 19943
+ }
+}

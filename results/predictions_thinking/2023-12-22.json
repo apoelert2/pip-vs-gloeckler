@@ -1,0 +1,104 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Lime wird den Konsolidierungsprozess im E-Scooter-Markt überleben.",
+   "quote": "Mein Gefühl ist, dass Lime überleben wird und ich weiß nicht, wer noch",
+   "time": "67:30",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Bolt bleibt vermutlich weiter im E-Scooter-Geschäft aktiv.",
+   "quote": "Vielleicht bleiben die auch dabei.",
+   "time": "68:05",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Enpal wächst 2023 wahrscheinlich um 80 bis 120 Prozent.",
+   "quote": "dass sie höchstwahrscheinlich irgendwo zwischen 80 und 120 Prozent wachsen dieses Jahr, würde ich vermuten",
+   "time": "75:00",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple könnte noch der größte Feind von Tesla werden.",
+   "quote": "Ich glaube ja, dass Apple noch der größte Feind werden könnte von Tesla",
+   "time": "78:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Elon Musk wird nur noch mächtiger werden.",
+   "quote": "Und er wird nur noch mächtiger. Er hat Starlink, Raketen, Autos, Roboter, all das.",
+   "time": "84:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Ab dem 1. Januar 2024 gibt es ein Doppelgänger-Live-Zoom-Seminar für 799 Euro.",
+   "quote": "Ab dem 1. Januar gibt es das Doppelgänger-Live-Zoom-Seminar. Wie schreibe ich meinen ersten Prompt? Für 799 Euro.",
+   "time": "55:10",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "Scherz",
+   "deadline": "2024-01-01"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "KI würde 2023 das relevanteste Thema sein.",
+   "their_verdict": "teilweise",
+   "time": "46:50"
+  }
+ ],
+ "episode": {
+  "id": "2023-12-22",
+  "date": "2023-12-22T23:00:00+00:00",
+  "title": "#312 🎄All I want for Christmas is Business Angel überzeugen | Podcast Rebranding | Wayback Machine | Bird Insolvenz"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:01:17.880319+00:00",
+  "prompt_tokens": 23230,
+  "completion_tokens": 7680,
+  "total_tokens": 30910,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6820
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 23230
+ }
+}

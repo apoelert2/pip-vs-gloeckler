@@ -1,0 +1,115 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Lilium wird 2025 keinen bemannten Testflug über mehr als 100 Kilometer durchführen.",
+   "quote": "Ich glaube nicht, dass wir einen bemannten Testflug, also keinen über mehr als 100 Kilometer sehen werden mit Lilium nächstes Jahr.",
+   "time": "25:07",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "OpenAI wird 2025 und 2026 noch keine AGI erreichen.",
+   "quote": "Ich glaube, dass wir nächstes Jahr und übernächstes Jahr auch noch keine AGI haben.",
+   "time": "25:07",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "KI-Systeme werden 2025 deutlich fähiger und näher an menschlichen Fähigkeiten sein.",
+   "quote": "Ich glaube, dass wir aber sehr, sehr capable AI haben werden.",
+   "time": "25:07",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Chinesische KI-Modelle werden 2025 nicht mehr als sechs Monate hinter der westlichen Spitzenleistung zurückliegen.",
+   "quote": "sie sind auch nicht weiter als sechs Monate oder wahrscheinlich drei Monate entfernt von westlicher Performance.",
+   "time": "27:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Apple wird 2025 eine smarte Türklingel auf den Markt bringen oder ankündigen.",
+   "quote": "Apples nächster Plan ist smarte Türklingel.",
+   "time": "31:58",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die AirPods werden 2025 um Gesundheitsfunktionen wie Herzfrequenzmessung erweitert.",
+   "quote": "Die AirPods sollen weiter sozusagen Richtung Health Device ausgebaut werden.",
+   "time": "38:08",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die CDU wird 2025 ein Digitalministerium schaffen.",
+   "quote": "Die CDU plant ein Digitalministerium.",
+   "time": "70:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Verena Pauscher oder Christian Miele wird Chief Digital Officer für Deutschland.",
+   "quote": "Wer wird Chief Digital Officer für Deutschland? Verena Pauster oder Christian Miele?",
+   "time": "70:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2024-12-27",
+  "date": "2024-12-27T23:00:00+00:00",
+  "title": "Browser Plugin betrügt MrBeast | Lindner, Eminem & Crypto | Lilium Übernahme | Versicherungen für Reiche #418 "
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:22.279344+00:00",
+  "prompt_tokens": 20798,
+  "completion_tokens": 1042,
+  "total_tokens": 21840,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 20798
+ }
+}

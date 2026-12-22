@@ -1,0 +1,223 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Microsoft und Nvidia entwickeln sich schlechter als der Mittelwert der fünf weiteren Magnificent Seven.",
+   "their_verdict": "teilweise",
+   "time": "33:55"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Alphabet braucht länger als erwartet, um im AI-Wettrennen aufzuholen, und wird nicht die bestlaufende Magnificent Seven Aktie.",
+   "their_verdict": "richtig",
+   "time": "38:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Amazon und Apple kommen auf die AI-Tanzfläche und überraschen.",
+   "their_verdict": "teilweise",
+   "time": "41:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "OpenAI wird Ende 2024 unter 100 Milliarden wert sein.",
+   "their_verdict": "falsch",
+   "time": "46:53"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die AI-Hardware von Sam Altman und Jony Ive wird enttäuschen.",
+   "their_verdict": "offen",
+   "time": "47:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Der Wahlkampf in den USA wird die Werbepreise erhöhen und zeigen, dass AI und Social Media stärker reguliert werden müssen.",
+   "their_verdict": "falsch",
+   "time": "48:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Amazon wird erstmals im Q3 2024 Walmart im Umsatz überholen.",
+   "their_verdict": "falsch",
+   "time": "50:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Ein BYD-Modell kommt 2024 unter die Top 10 der neu zugelassenen Elektroautos in Deutschland.",
+   "their_verdict": "falsch",
+   "time": "51:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die Fußball-Europameisterschaft zieht Deutschland im Juli 2024 aus der Krise.",
+   "their_verdict": "falsch",
+   "time": "52:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die Apple Vision Pro wird mehr Einheiten 2024 verkaufen als das aktuellste Meta Quest-Modell.",
+   "their_verdict": "falsch",
+   "time": "52:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der Ukraine-Krieg wird beendet.",
+   "their_verdict": "falsch",
+   "time": "56:21"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Amazon und Microsoft outperformen den Nasdaq Tech und den Nasdaq Composite.",
+   "their_verdict": "teilweise",
+   "time": "56:51"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Amazon kauft Anthropic.",
+   "their_verdict": "falsch",
+   "time": "57:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple wird zur AI-Talk und Siri mit einem kleinen On-Premise-Modell upgraden.",
+   "their_verdict": "teilweise",
+   "time": "58:34"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apples Service-Geschäft bricht ein, weil Google sie nicht mehr für die Monopolisierung der Suche bezahlen darf.",
+   "their_verdict": "falsch",
+   "time": "59:34"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Google verdient mit der Cloud-Plattform weniger Geld als 2023.",
+   "their_verdict": "falsch",
+   "time": "60:27"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Microsoft gewinnt weitere Marktanteile in der Cloud, auch dank OpenAI.",
+   "their_verdict": "richtig",
+   "time": "61:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Meta bleibt der Good Guy und kommt relativ gut durch die US-Wahl, während X wie der Vorort der Hölle aussieht.",
+   "their_verdict": "richtig",
+   "time": "63:34"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "OpenAI wird bekannt geben, dass sein Modell ab GPT-5 nicht nur sicherer ist, sondern sogar künstlich bremst oder beschneidet, weil es zu leistungsfähig wird.",
+   "their_verdict": "teilweise",
+   "time": "65:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Nvidia investiert mehr als 10 Milliarden US-Dollar in AI-Startups, auch um das eigene Geschäft zu befeuern.",
+   "their_verdict": "teilweise",
+   "time": "67:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Teslas Rohmarge wird einstellig und der Gewinn halbiert sich.",
+   "their_verdict": "teilweise",
+   "time": "69:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Spekulationen über Optimus im Weltraum kommen auf.",
+   "their_verdict": "falsch",
+   "time": "72:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Frank Thelen schließt 10xDNA vor, aber eher 2025.",
+   "their_verdict": "teilweise",
+   "time": "73:16"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Zwei Angermeyer Investments verschwinden von der Börse.",
+   "their_verdict": "offen",
+   "time": "76:37"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Kuiper wird für Starlink, was Threads für Twitter wird.",
+   "their_verdict": "offen",
+   "time": "78:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Elon Musk investiert zwei Milliarden in X, indem er Schulden oder Equity hinzukauft.",
+   "their_verdict": "falsch",
+   "time": "78:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Coinbase läuft besser als Scott Galloway.",
+   "their_verdict": "richtig",
+   "time": "79:16"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Alphabet wird nicht Top Performer der Mag7 und Birkenstock läuft besser als Alphabet.",
+   "their_verdict": "teilweise",
+   "time": "79:30"
+  }
+ ],
+ "episode": {
+  "id": "2025-01-01",
+  "date": "2025-01-01T00:00:00+00:00",
+  "title": "Wie waren unsere Vorhersagen für 2024? #419"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:27.600355+00:00",
+  "prompt_tokens": 22806,
+  "completion_tokens": 1983,
+  "total_tokens": 24789,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 22806
+ }
+}

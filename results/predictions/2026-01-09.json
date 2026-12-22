@@ -1,0 +1,115 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropic wird bis Ende 2026 eine Bewertung von einer Billion US-Dollar erreichen.",
+   "quote": "eine meiner Predictions war, dass sie nächstes Jahr eine Billion wert ist",
+   "time": "14:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "OpenAI und Anthropic werden einen Börsengang ankündigen.",
+   "quote": "ein IPO ankündigen, habe ich auch noch gesagt",
+   "time": "15:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "SpaceX wird die wertvollste Firma von Elon Musk sein und könnte XAI kaufen.",
+   "quote": "SpaceX wird die wertvollste Firma von Elon Musk sein. Damit wird er vielleicht XAI raus wählen.",
+   "time": "31:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2031,
+   "claim": "Google TPUs und Amazon-Chips werden in den nächsten fünf Jahren zweistellige Marktanteile im AI-Compute-Markt gewinnen.",
+   "quote": "Google TPUs und Amazon Chips, die, glaube ich, schon zweistellig Marktanteile gewinnen werden über die nächsten fünf Jahre",
+   "time": "43:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2031-01-09"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Mistral wird 2026 nicht an die Börse gehen.",
+   "quote": "Niemals wird Mistral, das ist krass, 31 Prozent glauben, dass Mistral dieses Jahr an die Börse geht, halte ich für höchst unwahrscheinlich.",
+   "time": "50:00",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Es wird eine große Klagewelle gegen KI-Firmen wegen Urheberrechtsverletzungen geben.",
+   "quote": "eigentlich hätte doch eine unserer Predictions für dieses Jahr noch sein müssen, dass es irgendwie eine richtig, richtig krasse Klagewelle geben wird",
+   "time": "81:40",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die Tech-Industrie wird sich gegen eine Klagewelle der IP-Industrie durchsetzen, da sie mächtiger ist.",
+   "quote": "die Tech-Konzerne sind so viel mächtiger als die IP-Industrie",
+   "time": "84:00",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Umsatz von Google Network (Werbung auf Partner-Websites) wird weiter sinken, weil das offene Internet stirbt.",
+   "quote": "das ist der einzige Geschäftsbereich von Google, der sinkt. Und ich glaube, es liegt daran, weil der Rest des Internets stirbt.",
+   "time": "85:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2026-01-09",
+  "date": "2026-01-09T23:00:00+00:00",
+  "title": "Anthropic $350 Mrd. & OpenAI Health | Pips Purpose | Polymarket verweigert Auszahlung für Venezuela-Wette #526"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:47:26.428851+00:00",
+  "prompt_tokens": 25192,
+  "completion_tokens": 1129,
+  "total_tokens": 26321,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 25192
+ }
+}

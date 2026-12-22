@@ -1,0 +1,317 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Webflow macht nächstes oder übernächstes Jahr eine Finanzierungsrunde.",
+   "quote": "Webflow macht bestimmt nächstes oder übernächstes Jahr eine Runde",
+   "time": "14:24",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Spotify wird das Kommentar-/Video-Feature 2024 nicht stärker promoten.",
+   "quote": "Ich wäre überrascht, wenn das Feature noch stärker promotet wird 2024",
+   "time": "34:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Beyond Meat geht pleite und Oatly wird übernommen, wahrscheinlich aber umgekehrt.",
+   "quote": "Beyond Meat geht pleite und Oatly wird übernommen. Aber wahrscheinlich wird es genau anders rumkommen.",
+   "time": "37:20",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Temu wird eine große Gefahr für Discounter wie KiK, NKD, Seemann und Dollar General.",
+   "quote": "Ich glaube, Temu ist eine große Gefahr für die Kicks, NKDs, Seemanns und so weiter",
+   "time": "94:10",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die Marketing-Einnahmen des Podcasts verdoppeln sich nächstes Jahr.",
+   "quote": "ich freue mich schon auf die Verdopplung der Marketing-Eingnahmen nächstes Jahr",
+   "time": "109:17",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "Scherz",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Bewertungen im privaten Markt halbieren sich 2023; jedes zweite Einhorn verliert sein Horn.",
+   "their_verdict": "teilweise",
+   "time": "01:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "2023 wird es weniger Einhörner geben.",
+   "their_verdict": "richtig",
+   "time": "05:01"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Es gibt die ersten AI-generierten Pornofilme.",
+   "their_verdict": "richtig",
+   "time": "07:19"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Zwei bis drei Kreatoren bauen ihre eigene Plattform und verlassen YouTube/Twitch.",
+   "their_verdict": "falsch",
+   "time": "07:19"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "OpenAI verändert die Arbeitswelt in den kommenden fünf Jahren komplett.",
+   "their_verdict": "richtig",
+   "time": "09:13"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "10xDNA steht unter 10 Euro.",
+   "their_verdict": "falsch",
+   "time": "09:13"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "SaaS-Werte laufen schlecht; Cloud-ETF underperformt Nasdaq 100.",
+   "their_verdict": "richtig",
+   "time": "09:13"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "No-Code is eating the world; No-Code-Firmen steigen und machen Exits.",
+   "their_verdict": "falsch",
+   "time": "12:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "LinkedIn Engagement wächst.",
+   "their_verdict": "richtig",
+   "time": "14:51"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Apple stellt eine Brille vor.",
+   "their_verdict": "richtig",
+   "time": "22:13"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Apple kauft Snap.",
+   "their_verdict": "falsch",
+   "time": "24:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Es kommt ein neues soziales Netzwerk für Arbeit, das über Intros funktioniert.",
+   "their_verdict": "falsch",
+   "time": "27:57"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Die USA verbieten TikTok.",
+   "their_verdict": "teilweise",
+   "time": "28:24"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Spotify baut ein eigenes Gerät fürs Kinderzimmer.",
+   "their_verdict": "falsch",
+   "time": "29:19"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Jeff Bezos kommt zu Amazon zurück.",
+   "their_verdict": "falsch",
+   "time": "35:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Große Firmen kaufen gescheiterte grüne Firmen wie Oatly, Beyond Meat oder Rent the Runway.",
+   "their_verdict": "falsch",
+   "time": "37:20"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Twitter und LinkedIn bekommen Konkurrenz.",
+   "their_verdict": "teilweise",
+   "time": "48:45"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Twitter ist mehr als 25 Milliarden Dollar wert.",
+   "their_verdict": "falsch",
+   "time": "52:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Tesla fällt unter 100 Dollar.",
+   "their_verdict": "falsch",
+   "time": "55:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Disney, Netflix oder Spotify kauft Tonys.",
+   "their_verdict": "falsch",
+   "time": "58:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Bestseller kauft About You, Asos und Zalando und nimmt sie von der Börse.",
+   "their_verdict": "falsch",
+   "time": "65:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "On Running läuft besser als Fix.",
+   "their_verdict": "richtig",
+   "time": "70:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "About You und Zalando stehen im Dezember 2023 besser da als im Juli.",
+   "their_verdict": "falsch",
+   "time": "76:24"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Bolt kauft Tier und FreeNow.",
+   "their_verdict": "falsch",
+   "time": "87:45"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Amazon oder Rewe kauft Picknick.",
+   "their_verdict": "falsch",
+   "time": "89:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Rewe kauft Flink.",
+   "their_verdict": "falsch",
+   "time": "91:00"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Indoor-Golf wird der Wintersport 2023.",
+   "their_verdict": "falsch",
+   "time": "92:47"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Shein gewinnt an Bedeutung in Deutschland; Bewertung über 150 Milliarden in 2023.",
+   "their_verdict": "teilweise",
+   "time": "94:10"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Snap läuft besser als Meta.",
+   "their_verdict": "falsch",
+   "time": "99:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Value läuft besser als Growth; beides läuft schlecht.",
+   "their_verdict": "falsch",
+   "time": "101:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Über BeReal spricht niemand mehr.",
+   "their_verdict": "richtig",
+   "time": "103:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Die Polarisierung in den USA wird stärker, unter anderem durch Twitter.",
+   "their_verdict": "richtig",
+   "time": "104:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "2023 wird das Jahr für Antitrust gegen Apple, Amazon, Facebook und TikTok.",
+   "their_verdict": "teilweise",
+   "time": "105:30"
+  }
+ ],
+ "episode": {
+  "id": "2023-12-26",
+  "date": "2023-12-26T23:00:00+00:00",
+  "title": "#313 Rückblick auf unsere 2023 Predictions | Pips Portfolio Performance | Big Tech, Bewertungen, Antitrust, Bezos, Tesla, Twitter, Mode E-commerce, TikTok, Spotify, LinkedIn "
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:02:13.994532+00:00",
+  "prompt_tokens": 28524,
+  "completion_tokens": 14742,
+  "total_tokens": 43266,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12036
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 28524
+ }
+}

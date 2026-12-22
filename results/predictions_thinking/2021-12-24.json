@@ -1,0 +1,152 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Gast",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Zum Jahresende 2021 könnte es wieder eine kleine Krypto-Rallye geben.",
+   "quote": "Ja, auf jeden Fall könnte es wieder eine kleine Krypto-Jahresend-Rallye geben.",
+   "time": "03:34",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "vielleicht",
+   "deadline": "2021-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Das neue TV-Programm auf Twitch mit wiederkehrenden Shows und prominenten Investoren wird funktionieren.",
+   "quote": "Kann ich mir schon vorstellen, dass das funktioniert.",
+   "time": "09:52",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "TikTok wird in den USA 2022 oder 2023 nicht mehr wie bisher agieren dürfen.",
+   "quote": "meine Wette wird auf jeden Fall sein, dass die nächstes, wenn nicht übernächstes Jahr in Amerika nicht mehr agieren dürfen",
+   "time": "26:36",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Indien überholt 2022 Großbritannien und wird fünftgrößte Volkswirtschaft.",
+   "quote": "wird nächstes Jahr wahrscheinlich UK überholen und dann auf Platz 5 sein",
+   "time": "20:41",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Indien überholt bis 2025 Deutschland und Japan und wird drittgrößte Volkswirtschaft nach BIP.",
+   "quote": "vielleicht schon bis 2025 auch überholen, dann sind sie die drittgrößte Volkswirtschaft",
+   "time": "20:41",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Shopee wird bei der Expansion nur in etwa der Hälfte der Länder erfolgreich sein und sich aus einigen zurückziehen.",
+   "quote": "Ich würde jetzt schon damit rechnen, dass vielleicht nur die Hälfte der Länder überhaupt funktioniert",
+   "time": "20:41",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Jack Dorsey wird sich in den nächsten zwölf Monaten stark für Bitcoin und Web3 einsetzen.",
+   "quote": "der wird halt die nächsten zwölf Monate sehr, sehr für Bitcoin und alles andere kämpfen",
+   "time": "31:31",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-24"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "SimilarWeb wächst in den nächsten drei Quartalen in Rule-of-40-Territorium.",
+   "quote": "Ich könnte mir vorstellen, dass das in Rule of 40 Territorium reinwachst über die nächsten drei Quartale",
+   "time": "44:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2022-09-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "SimilarWeb und SEMrush werden beide überleben.",
+   "quote": "Ich glaube prinzipiell, dass die beiden überleben.",
+   "time": "52:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Getir wird entweder weiter massiv Geld verbrennen oder als Nächster aus dem Markt aussteigen.",
+   "quote": "dass Getty entweder weiter enorm Geld verbrennt oder als nächster sich aus dem Markt zurückzieht",
+   "time": "67:10",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "GoPuff wird Akquisitionen tätigen, aber organisch in neuen Märkten nicht erfolgreich sein.",
+   "quote": "natürlich wird GoPuff was kaufen. Vor allen Dingen werden sie es selber nicht hinbekommen.",
+   "time": "67:40",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2021-12-24",
+  "date": "2021-12-24T23:05:00+00:00",
+  "title": "#104 🎄🎄🎄 Jack Dorsey vs. Web3 | TikTok > Google | SimilarWeb vs. Semrush | Hubspot | 🇩🇪 DeliveryHero"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:48:55.387808+00:00",
+  "prompt_tokens": 17413,
+  "completion_tokens": 14292,
+  "total_tokens": 31705,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12833
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 17413
+ }
+}

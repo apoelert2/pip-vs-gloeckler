@@ -1,0 +1,137 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Sam Altman ist Ende 2026 nicht mehr CEO von OpenAI.",
+   "quote": "Sam Altman nicht mehr bei OpenAI ist. Er hat OpenAI verlassen",
+   "time": "38:00",
+   "confidence_speaker": "sicher",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Google und Microsoft gewinnen im KI-Wettbewerb durch die Integration von KI in ihre Office-Suiten.",
+   "quote": "Google und Microsoft jetzt wirklich tanzen beginnen und durch die Integration von AI in Sheets, Excel, Word, PowerPoint",
+   "time": "38:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Amazon wird unter den Magnificent Seven die zweitbeste Aktienperformance erzielen.",
+   "quote": "Amazon, ich habe geschrieben, Top 3 der Magnificent Seven Aktien wird. Vielleicht sollte man sagen Top 1. Top 2 würde ich akzeptieren",
+   "time": "54:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Ein Korb aus sechs SaaS-Aktien (Atlassian, Asana, Monday, Salesforce, Adobe, Workday) performt schlechter als der Nasdaq 100.",
+   "quote": "der Korb performt schlechter als in die Stack 100 ist dann die Wette",
+   "time": "58:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Meta kauft Whatnot (Live-Shopping-Plattform).",
+   "quote": "Meta kauft und zwar keine AI-Bude, sondern WhatNot. Also dieses Live-Shopping-Ding",
+   "time": "58:20",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "LVMH kauft die Schuhmarke On Running.",
+   "quote": "LWM Asch kauft On Running, die Premium Schuhmarke aus der Schweiz",
+   "time": "59:00",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Apple bringt 2026 eine Brille auf den Markt.",
+   "quote": "Apple bringt die Brille auf den Markt. Tim Apple will nochmal, bevor er in Rente geht, zeigen, dass er es kann",
+   "time": "61:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Die BaFin begrenzt die Neukundenzahl eines Neo-Brokers mit schlechtem Kundenservice.",
+   "quote": "Die BaFin begrenzt die Neukunden eines Neo-Brokers, der sein Customer Service nicht in den Griff bekommt",
+   "time": "63:50",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Glöcklers Golf-YouTube-Kanal erreicht 5000 Abonnenten und sein Handicap sinkt auf 6,9.",
+   "quote": "mein Golf YouTube Account erreicht 5000 Abonnenten und ich Werde unter Handicap 7 sein, also 6,9 zählt",
+   "time": "65:30",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "2026 wird das Racketsport-Jahr in Deutschland (Padel und Pickleball).",
+   "quote": "2026 das Racketsport-Year wird, also Padel und Pickleball werden in Deutschland",
+   "time": "67:00",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2026-01-03",
+  "date": "2026-01-03T01:04:00+00:00",
+  "title": "Glöcklers Predictions 2026 & CEO Scams #524"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:47:08.441377+00:00",
+  "prompt_tokens": 23364,
+  "completion_tokens": 1379,
+  "total_tokens": 24743,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 23364
+ }
+}

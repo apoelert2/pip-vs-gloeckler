@@ -1,0 +1,243 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip",
+  "SPEAKER_03": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Die Agora-Aktie, die seit dem Kauf im Januar über 100 % zugelegt hat, crasht spätestens Ende Mai 2021.",
+   "quote": "Mal gucken, wann es crasht. Ja, es crasht. Spätestens Folge 48, Ende Mai.",
+   "time": "20:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2021-05-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Der Podcast macht im kommenden Jahr einfach Comedy weiter.",
+   "quote": "Vielleicht machen wir einfach jetzt nächstes Jahr, wir machen einfach Comedy.",
+   "time": "26:10",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "Scherz",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "ESG-konforme Aktien werden im kommenden Jahr den Markt outperformen.",
+   "quote": "Ich glaube, dass ESG-konforme Aktien den Markt outperformen werden im nächsten Jahr.",
+   "time": "36:50",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2031,
+   "claim": "Biontech bleibt über die nächsten zehn Jahre als mRNA-Plattform (Booster, neue Pandemien, weitere Krankheiten) ein Thema und hat gute Upside.",
+   "quote": "Das wird sowieso ein Thema bleiben in den nächsten zehn Jahren. Ich glaube, das hat eine gute Upside.",
+   "time": "37:45",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2031-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die Aussetzung der Impfpatente wird früher oder später wieder aufgehoben.",
+   "quote": "Und früher oder später wird es eh wieder in Kraft gesetzt.",
+   "time": "39:05",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Plug Power steht Ende 2021 unter 30 US-Dollar (gehaltene Short-/Optionswette).",
+   "quote": "die Wette ist, dass er Ende des Jahres unter 30 Dollar steht.",
+   "time": "44:45",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2021-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Bis 2025 gibt es keinen bemannten, vollbesetzten Lilium-Flug von mehr als fünf Minuten Dauer.",
+   "quote": "bis 2025 wird es kein bemannt, also mit keinem vollbesetzten Flug eines Lilium Jets über mehr als fünf Minuten geben",
+   "time": "70:50",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Lilium erzielt im kommenden Jahr keinen relevanten Umsatz.",
+   "quote": "ich glaube auch, dass kein relevanter Umsatz gemacht werden kann im nächsten Jahr.",
+   "time": "71:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Lilium könnte vor dem Totalverlust noch einmal rund dreimal so viel wert werden (Short daher gefährlich).",
+   "quote": "Ich kann mir schon vorstellen, dass Livium nochmal dreimal so viel wert wird, bevor es nichts mehr wert ist.",
+   "time": "71:50",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Der Signaling-Wert von Elite-Universitäten (LSE, WHU, St. Gallen) bleibt im Recruiting bestehen.",
+   "quote": "diesen Signaling-Wert, den wird es weiterhin geben.",
+   "time": "94:30",
+   "confidence_speaker": "niedrig",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "In zwei Jahren (also 2023) ist die Tesla-Miete für längere Strecken eine sinnvolle Empfehlung.",
+   "quote": "Aber ich glaube, in zwei Jahren macht es total Sinn, das so zu machen.",
+   "time": "110:00",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Clubhouse ist trotz 4-Mrd.-Bewertung eine gute Wette, weil ein funktionierendes Social Network sehr wahrscheinlich riesig wird.",
+   "quote": "selbst wenn es nur eine 10% Chance darauf hat zu funktionieren, dann ist das ja immer noch eine gute Wette",
+   "time": "117:00",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die herkömmliche Musikbranche verliert durch direkte Künstler-Monetarisierung; Square/Cash App gewinnt als günstigster Kundenakquise-Kanal und Engagement-Treiber.",
+   "quote": "Verlierer ist so oder so die herkömmliche Musikbranche. Und Gewinner ist Square App, die damit den günstigsten Kundenakquise-Kanal haben und das höchste Engagement",
+   "time": "143:20",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Zooms Umsatz stagniert im nächsten Quartal (nur noch knapp über 1,05 Mrd. USD), weil die Collections als Vorlaufindikator sinken.",
+   "quote": "Ich würde sagen, es schrumpft oder ich würde sagen, es stagniert sogar mit dem Revenue jetzt nächstes Quartal.",
+   "time": "151:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2021-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2020,
+   "claim": "Pip hielt Glöckler in Folge 1 von Wirecard-Aktien ab – der Zusammenbruch gab ihm recht.",
+   "their_verdict": "richtig",
+   "time": "28:35"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Biontech-Kauf Anfang Mai bei ca. 150 Euro, im August kurzzeitig 370 Euro, danach noch etwa 215 Euro.",
+   "their_verdict": "richtig",
+   "time": "38:25"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2021,
+   "claim": "Pips Skepsis zu Jumia aus Folge 21 (Nov 2020) bestätigt sich: Aktie seit Februar rund zwei Drittel weniger wert.",
+   "their_verdict": "richtig",
+   "time": "39:40"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Plug Power hat sich seit der ersten Short-These halbiert (70 auf 35 Dollar), bleibt aber zu teuer; der Optionsschein braucht Kurse unter 30 Dollar.",
+   "their_verdict": "teilweise",
+   "time": "44:20"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Pip hält weiter eine Tesla-Short-Position, mit der er meistens Geld verliert (aktuell nur leicht im Plus).",
+   "their_verdict": "falsch",
+   "time": "32:55"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2021,
+   "claim": "Agora legte nach dem Januar-Kauf 113 % zu, wurde aber mit 16 % Verlust verkauft, weil Wachstum und DBNER enttäuschten.",
+   "their_verdict": "teilweise",
+   "time": "21:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Die Skepsis zu Zoom seit Folge 16 (Oktober) bestätigt sich: nur noch 2,9 % Wachstum zum Vorquartal, sinkende Collections.",
+   "their_verdict": "richtig",
+   "time": "144:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2021,
+   "claim": "Pip hat Glöckler am absoluten Peak aus Zoom 'rausgequatscht'; die danach berichteten Zahlen gaben ihm recht.",
+   "their_verdict": "richtig",
+   "time": "148:00"
+  }
+ ],
+ "episode": {
+  "id": "2022-01-03",
+  "date": "2022-01-03T04:00:00+00:00",
+  "title": "Bonusfolge: Ein paar Highlights aus 2️⃣0️⃣2️⃣1️⃣"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:53:07.407432+00:00",
+  "prompt_tokens": 44040,
+  "completion_tokens": 29299,
+  "total_tokens": 73339,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 26888
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 44040
+ }
+}

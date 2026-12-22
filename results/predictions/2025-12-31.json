@@ -1,0 +1,320 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Es wird mehr M&A-Deals geben, bei denen unsicher ist, ob das Produkt des übernommenen Unternehmens noch Zukunft hat.",
+   "quote": "dass wir mehr und mehr so M&A-Deals jetzt sehen, bei denen man nicht ganz so sicher ist, ob das Produkt vielleicht ausgedient hat",
+   "time": "05:30",
+   "confidence_speaker": "wahrscheinlich",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Zielkonflikt zwischen Engagement-Maximierung und Modellqualität/Wahrhaftigkeit wird für KI-Firmen zum großen Problem.",
+   "quote": "der Zielkonflikt zwischen Engagement und Verbesserung der Modelle ... das wird ein Riesenproblem",
+   "time": "09:39",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Das Thema KI-Bewertungen und Rückgänge bei KI-Startups wie Lovable wird nächstes Jahr wieder aufkommen.",
+   "quote": "das Thema wird sicherlich nächstes Jahr auch nochmal aufkommen",
+   "time": "02:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "OpenAI wird implodieren bzw. an Bewertung verlieren (Peak OpenAI).",
+   "their_verdict": "falsch",
+   "time": "08:02"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "WhatsApp wird OpenAI die B2C-Konsumenten wegnehmen.",
+   "their_verdict": "falsch",
+   "time": "10:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "WhatsApp wird für Firmen teurer.",
+   "their_verdict": "richtig",
+   "time": "12:47"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Microsoft wird die schlechteste Mag-7-Aktie.",
+   "their_verdict": "teilweise",
+   "time": "13:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "KI-Realität tritt ein: mehr Talk als Walk, Klarna-IPO nicht gut.",
+   "their_verdict": "richtig",
+   "time": "15:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Agentic Web wird eine Nullnummer wie Custom GPTs.",
+   "their_verdict": "richtig",
+   "time": "17:24"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "KI macht das Internet kaputt, Smartphone-Nutzung geht zurück.",
+   "their_verdict": "teilweise",
+   "time": "19:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Es werden weniger Smartphones verkauft.",
+   "their_verdict": "teilweise",
+   "time": "20:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Das tatsächliche KI-Zukunftsprodukt ist ein E-Ink-Reader.",
+   "their_verdict": "falsch",
+   "time": "21:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Apple wird in China das gleiche erleben wie deutsche Automobilkonzerne.",
+   "their_verdict": "falsch",
+   "time": "23:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Apple kauft Snap.",
+   "their_verdict": "falsch",
+   "time": "24:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Acast wächst deutlich schneller als Spotify.",
+   "their_verdict": "richtig",
+   "time": "25:21"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Mehr Podcast-Transaktionen in Europa.",
+   "their_verdict": "richtig",
+   "time": "28:52"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "DOGE wird funktionieren und den US-Haushalt entlasten.",
+   "their_verdict": "falsch",
+   "time": "30:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "PayPal-Mafia-Aktien werden den Nasdaq outperformen.",
+   "their_verdict": "teilweise",
+   "time": "32:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "KI wird zur Chance für Europa.",
+   "their_verdict": "offen",
+   "time": "35:53"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Arbeitslosenquote in Deutschland über 8% wegen KI.",
+   "their_verdict": "falsch",
+   "time": "37:20"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "New Work wird neu definiert: Manager messen sich an KI-Einsatz.",
+   "their_verdict": "teilweise",
+   "time": "38:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Olli Sammer kommt vom Tegernsee nach Berlin und räumt Deutschland auf.",
+   "their_verdict": "falsch",
+   "time": "40:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Pip überholt Glöckler auf LinkedIn.",
+   "their_verdict": "falsch",
+   "time": "40:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "2025 wird das Jahr der Agenten und Roboter.",
+   "their_verdict": "teilweise",
+   "time": "51:43"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Es wird ein super IPO-Jahr.",
+   "their_verdict": "teilweise",
+   "time": "55:08"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Shein schließt das Jahr unter IPO-Preis.",
+   "their_verdict": "teilweise",
+   "time": "57:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Temu verliert Momentum.",
+   "their_verdict": "richtig",
+   "time": "58:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Kampf um Energie wird wichtiger als Kampf um Chips.",
+   "their_verdict": "richtig",
+   "time": "60:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Inference verbraucht mehr Compute als Training.",
+   "their_verdict": "richtig",
+   "time": "61:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Meta wird OpenAI platt machen.",
+   "their_verdict": "falsch",
+   "time": "64:39"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Google/Alphabet wird gut performen.",
+   "their_verdict": "richtig",
+   "time": "65:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Tesla und Apple werden Underperformer.",
+   "their_verdict": "teilweise",
+   "time": "66:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Nvidia wird Market Perform bis leichte Outperformance.",
+   "their_verdict": "richtig",
+   "time": "66:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Microsoft wird kein einfaches Jahr.",
+   "their_verdict": "richtig",
+   "time": "67:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Trump wird die FED angreifen und Kontrolle übernehmen.",
+   "their_verdict": "richtig",
+   "time": "68:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "DAX wird gut laufen.",
+   "their_verdict": "richtig",
+   "time": "70:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Edelmetalle (Gold, Silber) werden gut laufen.",
+   "their_verdict": "richtig",
+   "time": "72:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Krypto wird nicht gut laufen.",
+   "their_verdict": "richtig",
+   "time": "74:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Schuldenbremse wird aufgeweicht.",
+   "their_verdict": "richtig",
+   "time": "91:01"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Musk wird die republikanische Partei übernehmen.",
+   "their_verdict": "falsch",
+   "time": "92:00"
+  }
+ ],
+ "episode": {
+  "id": "2025-12-31",
+  "date": "2025-12-31T00:32:00+00:00",
+  "title": "Jahresrückblick 2025 #523"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:47:03.232113+00:00",
+  "prompt_tokens": 29755,
+  "completion_tokens": 2707,
+  "total_tokens": 32462,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 29755
+ }
+}

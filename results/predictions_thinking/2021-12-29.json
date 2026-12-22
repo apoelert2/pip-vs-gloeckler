@@ -1,0 +1,178 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Gast",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Beratungsreisen werden nach Corona wieder zunehmen, aber nicht das Vor-Corona-Niveau erreichen.",
+   "quote": "das Reisen kommt bestimmt wieder ein bisschen zurück dort, aber nicht zu dem Level von vor Corona",
+   "time": "20:42",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Ozon wird mindestens fünf Jahre brauchen, bis Profitabilität auf Unit-Economics-Basis absehbar ist.",
+   "quote": "es wird mindestens fünf Jahre dauern, bis da Profitabilität absehbar ist auf Union Economic Basis",
+   "time": "41:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die Allegro-Aktie wird weiter fallen.",
+   "quote": "von daher würde ich vermuten, dass der Kurs weiter ein bisschen abfällt von Allegro",
+   "time": "51:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Allegro steht vor ein paar schwierigen Quartalen; das Wachstum könnte ins Stocken geraten.",
+   "quote": "Ich glaube, die haben ein paar schwierige Quartale vor sich und es könnte jetzt gut sein, dass die Wachstumsmaschine in Stocken gerät",
+   "time": "50:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Coupang wird im nächsten Jahr im Q2 unter dem Q1 liegen.",
+   "quote": "das Q2 wird ganz sicher unter Q1 liegen. Das wird nächstes Jahr aber mit Sicherheit so sein",
+   "time": "57:30",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "sicher",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Coupangs Wachstum wird nachlassen, auch wegen des abflauenden Corona-Effekts.",
+   "quote": "Ich glaube, das Wachstum wird runtergehen. Auch da wird sozusagen das Wegbrechen des Corona-Effekt dafür sorgen, dass es nicht so schön aussieht",
+   "time": "58:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "E-Commerce-Unternehmen haben wegen des abflauenden Corona-Sondereffekts schwere Quartale vor sich.",
+   "quote": "E-Commerce hat durch das Abflauen der Sonderkonjunktur Corona schwere Quartale vor sich, glaube ich",
+   "time": "61:30",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Alle genannten E-Commerce-Werte werden es im nächsten Jahr schwer haben.",
+   "quote": "Ich glaube aber trotzdem, dass dies alle schwer haben werden im nächsten Jahr",
+   "time": "63:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Jumia wird es im nächsten Jahr noch schwerer haben als die anderen E-Commerce-Firmen.",
+   "quote": "Für die wird es, glaube ich, noch schwerer als für alle anderen im nächsten Jahr",
+   "time": "64:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Amazons GMV und eigenes Retail-Business werden 2022 relativ enttäuschen.",
+   "quote": "beim GMV und dem eigenen Retail-Business, da wird es auch relativ viel Ernüchterung geben, glaube ich",
+   "time": "66:00",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "GoDaddy könnte nächstes Jahr wieder privatisiert werden.",
+   "quote": "Also werden sie nächstes Jahr wieder private? Das könnte auch sein",
+   "time": "72:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Der Podcast erreicht bis Ende 2022 50.000 Hörer.",
+   "quote": "du meinst ja, wir kommen auf 50.000 Hörer zum Ende des 2022",
+   "time": "79:50",
+   "confidence_speaker": "niedrig",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Apple Car existiert bereits.",
+   "their_verdict": "falsch",
+   "time": "78:43"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Twitter und LinkedIn verlieren an Bedeutung.",
+   "their_verdict": "falsch",
+   "time": "78:43"
+  }
+ ],
+ "episode": {
+  "id": "2021-12-29",
+  "date": "2021-12-29T06:20:12+00:00",
+  "title": "#105 Groß vs. klein | 🛍 e-Commerce Weltreise 🇷🇺 Ozon 🇵🇱 Allegro 🇰🇷 Coupang | Starboard + GoDaddy"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:49:37.863037+00:00",
+  "prompt_tokens": 21107,
+  "completion_tokens": 10498,
+  "total_tokens": 31605,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9163
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 21107
+ }
+}

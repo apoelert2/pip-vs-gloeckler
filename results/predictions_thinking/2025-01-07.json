@@ -1,0 +1,63 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Googles Project Mariner wird in der Beta-Phase zu Fehlern und Fehlkäufen kommen.",
+   "quote": "weil es natürlich zu Fehlern kommen wird dabei, Fehlkäufe und so weiter",
+   "time": "23:52",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Die USA werden in den nächsten vier Jahren Grönland übernehmen; Pip beziffert die Chance auf über 10 Prozent.",
+   "quote": "ich halte die Chance, dass das passiert, für größer als 10 Prozent",
+   "time": "23:52",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2029-01-20"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Das Silicon Valley wird die Republikanische Partei übernehmen.",
+   "quote": "meine Prediction war ja, dass quasi Silicon Valley jetzt die Republikanische Partei übernimmt",
+   "time": "23:52",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2025-01-07",
+  "date": "2025-01-07T23:03:00+00:00",
+  "title": "Job Interview Fragen von Pip & NVIDIA auf der CES #421"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:10:21.525001+00:00",
+  "prompt_tokens": 11046,
+  "completion_tokens": 5611,
+  "total_tokens": 16657,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5280
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 11046
+ }
+}

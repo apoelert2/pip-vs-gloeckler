@@ -1,0 +1,68 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Robotik wird eines der spannendsten Themen des Jahres 2025.",
+   "quote": "Robotics dieses Jahr. Eigentlich habe ich es letztes Jahr schon gesagt, aber ich glaube es wird eines der spannendsten Themen dieses Jahr.",
+   "time": "05:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Elon Musk wird im Laufe des Jahres 2025 politisch etwas weniger präsent sein.",
+   "quote": "Es wird bestimmt irgendwann ein bisschen weniger.",
+   "time": "32:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Wahrscheinlichkeit, dass die USA Grönland übernehmen, liegt bei über 10 Prozent in den nächsten vier Jahren.",
+   "quote": "ich halte die Chance, dass das passiert, für größer als 10 Prozent, ehrlich gesagt.",
+   "time": "33:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2029-01-20"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Robotik wird eines der spannendsten Themen des Jahres 2024.",
+   "their_verdict": "offen",
+   "time": "05:00"
+  }
+ ],
+ "episode": {
+  "id": "2025-01-07",
+  "date": "2025-01-07T23:03:00+00:00",
+  "title": "Job Interview Fragen von Pip & NVIDIA auf der CES #421"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:42.550780+00:00",
+  "prompt_tokens": 11022,
+  "completion_tokens": 513,
+  "total_tokens": 11535,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 11022
+ }
+}

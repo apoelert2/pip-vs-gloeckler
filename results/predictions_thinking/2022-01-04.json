@@ -1,0 +1,167 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Gast",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Der gefälschte Instagram-Account, der Pip impersoniert, wird den Januar 2022 überleben.",
+   "quote": "Ich glaube, der schafft es gut durch den Januar noch.",
+   "time": "07:20",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-01-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Elizabeth Holmes wird wahrscheinlich zu drei bis vier Jahren Haft verurteilt.",
+   "quote": "wahrscheinlich drei, vier werden",
+   "time": "13:40",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die E-Commerce-Ernüchterung wird PayPal eher verschlechtern als verbessern.",
+   "quote": "das wird wahrscheinlich eher noch hässlicher als schöner werden für Paypal",
+   "time": "37:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "PayPals Zwei-Jahres-Wachstumsrate wird weiter sinken.",
+   "quote": "Ich vermute aber, auch die wird jetzt weiter runtergehen",
+   "time": "38:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "PayPal wird in den nächsten zwei Jahren ein Wachstumsproblem haben.",
+   "quote": "dann haben sie glaube ich ein Wachstumsproblem in den nächsten zwei Jahren",
+   "time": "41:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "PayPals Bewertung könnte auf das Fünf- bis Siebenfache des Umsatzes fallen.",
+   "quote": "eventuell auch ganz schnell fünf bis siebenmal Umsatz gemacht",
+   "time": "42:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Der Fintech-/Peer-to-Peer-Druck auf Visa und Mastercard wird sich mindestens fünf Jahre nicht in deren Zahlen zeigen.",
+   "quote": "wird es noch, ich würde sagen, mindestens fünf Jahre dauern, wahrscheinlich eine Dekade",
+   "time": "43:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "PayPal wird 2022 ein schweres Jahr haben.",
+   "quote": "Ich glaube, die werden ein schweres Jahr haben",
+   "time": "46:10",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "PayPal wird 2022 hinter dem Gesamtmarkt zurückbleiben.",
+   "quote": "wenn der Markt 30% plus macht, machen sie vielleicht nur 10% plus",
+   "time": "46:40",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Dynatrace wird weiterhin mit über 30 Prozent wachsen.",
+   "quote": "weiter mit über 30 Prozent wachsen",
+   "time": "53:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Dynatrace' Wachstum könnte etwas einknicken.",
+   "quote": "kann es durchaus sein, dass vielleicht das Wachstum doch ein bisschen einknickt",
+   "time": "55:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Bezos' Neujahrsfotos haben eine frühere Prediction des Sprechers bestätigt.",
+   "their_verdict": "richtig",
+   "time": "10:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Die nach der Predictions-Folge gemachten Predictions waren falsch; die Verrisse waren fast alle gut.",
+   "their_verdict": "teilweise",
+   "time": "46:30"
+  }
+ ],
+ "episode": {
+  "id": "2022-01-04",
+  "date": "2022-01-04T23:05:00+00:00",
+  "title": "#107 Zinsen vs. Growth Aktien | PayPal | Dynatrace"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:53:47.316128+00:00",
+  "prompt_tokens": 16363,
+  "completion_tokens": 9901,
+  "total_tokens": 26264,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8384
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 16363
+ }
+}

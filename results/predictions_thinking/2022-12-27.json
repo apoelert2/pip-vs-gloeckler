@@ -1,0 +1,74 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Ende 2023 existiert Twitter nicht mehr.",
+   "quote": "dass es Ende nächsten Jahres überhaupt kein Twitter mehr gibt",
+   "time": "04:02",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2030,
+   "claim": "HP wird in fünf bis zehn Jahren schlechter dastehen als Ende 2022.",
+   "quote": "dass HP in fünf bis zehn Jahren noch schlechter dasteht, als sie aktuell sind",
+   "time": "11:07",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2032-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Rheinmetall wird nicht auf das alte Kursniveau zurückfallen.",
+   "quote": "aber ich vermute jetzt nicht, dass Rheinmetall auf das alte Niveau herabfallen wird",
+   "time": "45:58",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Twitter wird in Rekordzeit schlimmer als Facebook.",
+   "quote": "dass Twitter also schlimmer als Facebook wird in Rekordzeit, wenn das sich so bewahrheitet",
+   "time": "65:02",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2023-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2022-12-27",
+  "date": "2022-12-27T23:05:00+00:00",
+  "title": "#209 🖨️ HP shorten? 👨‍💼 CEO 🚨 LastPass 📈 Einfluss als Aktionär 🎄 Weihnachtsgedicht"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:55:48.760679+00:00",
+  "prompt_tokens": 17184,
+  "completion_tokens": 5410,
+  "total_tokens": 22594,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5008
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 17184
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Gast",
+  "SPEAKER_02": "unklar"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Die aktuelle Börsenkorrektur wird nicht so schlimm wie die Dotcom-Blase.",
+   "quote": "Ich glaube nicht, dass es so krass wird wie damals.",
+   "time": "08:06",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Wer 2022 nur in Tech-Aktien investiert ist, könnte ein schweres Börsenjahr erleben.",
+   "quote": "Wenn man jetzt nur ein Tech ist, wird es eventuell ein schweres Jahr.",
+   "time": "17:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "In den nächsten fünf Jahren wird es ein bis zwei schwere Börsenjahre geben.",
+   "quote": "Da wird ja zwischen ein, zwei schwere Börsenjahre dazwischen sein.",
+   "time": "17:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-01-07"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Dlocal wird im nächsten Quartal voraussichtlich weiter mit über 100 Prozent wachsen.",
+   "quote": "sie wachsen mit über 100 Prozent und werden das relativ wahrscheinlich fortsetzen können im nächsten Quartal",
+   "time": "21:19",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-03-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "OpenSea wird 2022 etwa 30 Milliarden Dollar Umsatz machen.",
+   "quote": "dass die 30 Milliarden Umsatz wohl dieses Jahr machen",
+   "time": "30:16",
+   "confidence_speaker": "niedrig",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "OpenSeas Netto-Take-Rate könnte durch Wiederverkäufe Richtung 10 Prozent gehen.",
+   "quote": "Vielleicht ist es so, dass die Netto-Take-Rate am Ende doch Richtung 10% geht",
+   "time": "31:11",
+   "confidence_speaker": "niedrig",
+   "topic": "Krypto",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2024,
+   "claim": "Robotaxis sind in den nächsten zwei Jahren regulatorisch nicht möglich.",
+   "quote": "regulatorisch unmöglich ist die nächsten zwei Jahre",
+   "time": "45:30",
+   "confidence_speaker": "niedrig",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2024-01-07"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Bei einem Tesla-Absturz werden eher große Fonds wegen Mittelabflüssen verkaufen als die Hardcore-Tesla-Anleger.",
+   "quote": "Dass jetzt die puren Tesla-Anleger zuerst aussteigen, da glaube ich ja nicht dran.",
+   "time": "50:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Affirm wird weiter fallen und bei den Earnings negativ überraschen.",
+   "quote": "Das wird auch noch ein bisschen weiter runtergehen, glaube ich. Ich glaube, Affirm wird Negativ Überraschung bei den Earnings.",
+   "time": "58:11",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Klarna hat das IPO-Fenster verpasst und schafft es nicht mehr im Q1 vor den nächsten Earnings an die Börse.",
+   "quote": "Klana hat das Windows so ein bisschen verpasst",
+   "time": "59:00",
+   "confidence_speaker": "niedrig",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-03-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der Google-Apple-Suchdeal wird keine zwei Jahre mehr überleben.",
+   "quote": "Ich glaube, der Deal darf keine zwei Jahre mehr überleben",
+   "time": "60:00",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-01-07"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2023,
+   "claim": "Amazon, Apple und Facebook werden früher oder später ebenfalls als paramount significance eingestuft.",
+   "quote": "die anderen sind früher oder später auch auf dem Teller",
+   "time": "61:30",
+   "confidence_speaker": "niedrig",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Apple wird in den nächsten Monaten vermehrt Search-Entwickler suchen.",
+   "quote": "Vielleicht wird das jetzt in den nächsten Monaten sein, dass die jetzt vermehrt schauen nach Entwicklern",
+   "time": "64:25",
+   "confidence_speaker": "niedrig",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2032,
+   "claim": "Cloudflare wird sich in zehn Jahren verdoppelt oder verdreifacht haben.",
+   "quote": "verdreifacht vielleicht eher in zehn Jahren",
+   "time": "65:24",
+   "confidence_speaker": "niedrig",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2032-01-07"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "E-Commerce wird es in den kommenden Monaten schwieriger haben.",
+   "their_verdict": "teilweise",
+   "time": "18:26"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Regulierer schauen sich NowPileta an.",
+   "their_verdict": "richtig",
+   "time": "58:11"
+  }
+ ],
+ "episode": {
+  "id": "2022-01-07",
+  "date": "2022-01-07T23:05:00+00:00",
+  "title": "#108 SEA | Dlocal | Opensea | Metaverse | 🩳 Fraser Perring shortet Tesla | Google Apple Antitrust"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:54:44.096293+00:00",
+  "prompt_tokens": 18048,
+  "completion_tokens": 14189,
+  "total_tokens": 32237,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12268
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 18048
+ }
+}

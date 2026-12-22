@@ -1,0 +1,85 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2030,
+   "claim": "Bis 2030 wird Lilium abheben und OpenAI AGI erreichen.",
+   "quote": "Ich glaube, beides passiert bis 2030.",
+   "time": "24:45",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2030-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Pip wettet dagegen, dass Lilium mit dem neuen Konsortium erfolgreich durchstartet.",
+   "quote": "Ich würde tendenziell weiterhin hoffen, dass es funktioniert und trotzdem dagegen wetten, dass es passiert.",
+   "time": "18:13",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Lilium absolviert 2025 keinen bemannten Testflug über mehr als 100 Kilometer.",
+   "quote": "Ich glaube nicht, dass wir einen bemannten Testflug, also keinen über mehr als 100 Kilometer sehen werden mit Lilium nächstes Jahr.",
+   "time": "25:07",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Bis Ende 2026 gibt es weiterhin keine AGI.",
+   "quote": "Ich glaube, dass wir nächstes Jahr und übernächstes Jahr auch noch keine AGI haben.",
+   "time": "25:07",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Trump wird bewusst gegen Elon Musk handeln, um zu zeigen, wer der Chef ist.",
+   "quote": "nervt ihn bestimmt zu einem Maß, wo er auch mal mit Absicht gegen Elon handeln wird.",
+   "time": "62:38",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2024-12-27",
+  "date": "2024-12-27T23:00:00+00:00",
+  "title": "Browser Plugin betrügt MrBeast | Lindner, Eminem & Crypto | Lilium Übernahme | Versicherungen für Reiche #418 "
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:08:00.623035+00:00",
+  "prompt_tokens": 20822,
+  "completion_tokens": 7028,
+  "total_tokens": 27850,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6486
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 20822
+ }
+}

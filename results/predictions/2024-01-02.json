@@ -1,0 +1,105 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "OpenAI wird Ende 2024 eine Bewertung von mehr als 100 Milliarden US-Dollar haben.",
+   "quote": "Ich glaube auch schon, dass sie mehr als 100 Milliarden wert sind gegen Ende des Jahres.",
+   "time": "25:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Die Aktien von UiPath, Palantir und C3 AI werden 2024 fallen, weil sie das erwartete KI-Wachstum nicht liefern können.",
+   "quote": "dass diese Quatsch-AI-Firmen, irgendwie UiPath und Palantir und C3 AI, dass die eigentlich wieder runterkommen müsste",
+   "time": "27:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple wird ein schweres Börsenjahr haben, unter anderem weil der Google-Suchdeal platzen könnte.",
+   "quote": "Ich glaube Apple hat ein schweres Jahr. Große Gefahr für Apple wird, dass der Google-Deal platzt.",
+   "time": "28:50",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Microsoft und Amazon werden 2024 stärker von KI-Cloud-Umsätzen profitieren als Google.",
+   "quote": "dass Microsoft, aber auch Amazon ein bisschen weniger Google so stark von den Hyperscaling-Umsätzen profitieren werden",
+   "time": "26:50",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Die Zinsen könnten gegen Mitte 2024 etwas sinken, was kleinere Techwerte begünstigt.",
+   "quote": "wenn der Zins noch ein bisschen runtergehen könnte gegen Mitte des Jahres",
+   "time": "27:10",
+   "confidence_speaker": "niedrig",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2024-06-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Kaspi wird den Höchstkurs von 145 wieder erreichen, sofern keine größeren Skandale oder Risiken eintreten.",
+   "quote": "Ich glaube schon, dass sie nochmal die 145 sehen, wenn es da keine größten Skandale gibt",
+   "time": "58:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Das Umsatz-Multiple von Kaspi wird nicht von 5 auf 8 steigen, weil die politischen Risiken kurzfristig nicht verschwinden.",
+   "quote": "Worauf ich nicht wetten würde, ist, dass das Umsatz-Multiple von 5 auf 8 steigt irgendwann.",
+   "time": "59:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2024-01-02",
+  "date": "2024-01-02T23:00:00+00:00",
+  "title": "#315 Magnificent 7 vs. kleine Techwerte | OpenAI $1.6 Milliarden Annualized Revenue & Microsoft Copilot | Kaspi IPO | BYD überholt Tesla"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:04.445993+00:00",
+  "prompt_tokens": 18678,
+  "completion_tokens": 1041,
+  "total_tokens": 19719,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 18678
+ }
+}

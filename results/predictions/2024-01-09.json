@@ -1,0 +1,113 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Die EU wird den Microsoft-OpenAI-Deal untersuchen, aber mögliche Auflagen werden frühestens in fünf Jahren wirksam.",
+   "quote": "dass wenn sowas passiert, dass frühestens in fünf Jahren wahrscheinlich irgendwie wirksam werden würde",
+   "time": "40:30",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple wird auf der WWDC im Juni 2024 ein Siri-Update mit einem On-Device-Small-Language-Model vorstellen.",
+   "quote": "auf der WWDC ... im Juni, wird höchstwahrscheinlich veröffentlicht, dass genau das passiert",
+   "time": "42:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-06-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Nvidia wird Chips für Endgeräte (Consumer-PCs/Laptops) bauen, die auf Machine-Learning-Inferenz optimiert sind.",
+   "quote": "Nvidia bekannt gegeben, dass sie auch Chips bauen werden, die eben nicht aus der Datacenter-Sparte kommen",
+   "time": "44:30",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2034,
+   "claim": "In zehn Jahren werden weniger als 15% der Menschen Spatial Computing nutzen.",
+   "quote": "Ich glaube nicht, dass in 10 Jahren Spatial Computing mehr als 15% der Menschen macht.",
+   "time": "53:30",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2034-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der nächste Bitcoin-Zyklus beginnt und der Kurs könnte in fünfstellige oder sogar niedrig sechsstellige Regionen steigen.",
+   "quote": "dass so der nächste Cycle gerade beginnt ... hoch in die fünfstelligen, vielleicht sogar niedrig sechsstelligen Regionen gehen",
+   "time": "56:30",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Trade Republic könnte in drei bis vier Jahren mehr wert sein als Robinhood.",
+   "quote": "Trade Republic könnte in drei, vier Jahren mehr wert sein als Robin Hood",
+   "time": "91:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2028-01-09"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Trade Republic wird seine 5-Milliarden-Bewertung wiedersehen und könnte ein Dekacorn werden.",
+   "quote": "dass die ihre 5 Milliarden nochmal sehen, da bin ich sehr optimistisch. Dass sie ein Dekakorn werden können, bin ich auch optimistisch.",
+   "time": "93:30",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple würde Siri ein AI-Update geben.",
+   "their_verdict": "richtig",
+   "time": "42:00"
+  }
+ ],
+ "episode": {
+  "id": "2024-01-09",
+  "date": "2024-01-09T23:02:00+00:00",
+  "title": "#317 OpenAI Store | Carta | Siri Update & Vision Pro | Nvidia | Substack | Trade Republic | DoppelgängerGPT"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:46:14.287294+00:00",
+  "prompt_tokens": 29654,
+  "completion_tokens": 1051,
+  "total_tokens": 30705,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 29654
+ }
+}

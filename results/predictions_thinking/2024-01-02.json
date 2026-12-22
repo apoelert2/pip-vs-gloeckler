@@ -1,0 +1,138 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "OpenAI wird gegen Ende 2024 mit mehr als 100 Mrd. USD bewertet sein.",
+   "quote": "Ich glaube auch schon, dass sie mehr als 100 Milliarden wert sind gegen Ende des Jahres.",
+   "time": "23:46",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "OpenAI wird die 5-Mrd.-Umsatzprognose 2024 nicht allein über ChatGPT-Pro-Abos erreichen; zusätzliche 3 Mrd. könnten über API und Ökosystem kommen.",
+   "quote": "Ich glaube nicht, dass sie mit Nutzern, die für ChatGPT Pro zahlen, auf diese Summe kommen.",
+   "time": "23:46",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "KI-Hype-Firmen wie UiPath, Palantir und C3 AI werden 2024 wieder fallen, weil sie das erwartete Wachstum nicht liefern.",
+   "quote": "Und dann müssten die eigentlich wieder runterkommen ... Da bin ich mir wiederum sehr sicher.",
+   "time": "27:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Apple wird 2024 ein schweres Jahr haben.",
+   "quote": "Ich glaube Apple hat ein schweres Jahr.",
+   "time": "28:34",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Der Google-Suchdeal mit Apple könnte 2024 platzen oder untersagt werden.",
+   "quote": "Große Gefahr für Apple wird, dass der Google-Deal platzt.",
+   "time": "28:34",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Tesla wird 2024 ein schweres Jahr haben, ohne dass der Kurs zwingend fallen muss.",
+   "quote": "Tesla kriegt, glaube ich, ein schweres Jahr, aber das muss den Kurs überhaupt nicht bewegen bei Tesla.",
+   "time": "29:01",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Die Zinsen könnten gegen Mitte 2024 etwas sinken.",
+   "quote": "wenn der Zins noch ein bisschen runtergehen könnte gegen Mitte des Jahres.",
+   "time": "27:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2024-06-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Kaspi-Aktie wird wieder 145 erreichen, sofern keine größeren Skandale oder Risiken eintreten.",
+   "quote": "Ich glaube schon, dass sie nochmal die 145 sehen, wenn es da keine größten Skandale gibt",
+   "time": "55:00",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Kaspi könnte jedes Jahr etwa 40% wachsen und zweimal 30% Rendite liefern.",
+   "quote": "vielleicht wächst das jedes Jahr 40% oder noch zweimal 30% ... Das könnte passieren.",
+   "time": "56:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2024-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "BYD wird bis Ende 2024 unter den Top 10 der Elektroauto-Zulassungen in Deutschland sein.",
+   "their_verdict": "offen",
+   "time": "66:02"
+  }
+ ],
+ "episode": {
+  "id": "2024-01-02",
+  "date": "2024-01-02T23:00:00+00:00",
+  "title": "#315 Magnificent 7 vs. kleine Techwerte | OpenAI $1.6 Milliarden Annualized Revenue & Microsoft Copilot | Kaspi IPO | BYD überholt Tesla"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:04:33.262567+00:00",
+  "prompt_tokens": 18702,
+  "completion_tokens": 13555,
+  "total_tokens": 32257,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12533
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 18702
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Lime wird im E-Scooter-Markt überleben.",
+   "quote": "Mein Gefühl ist, dass Lime überleben wird",
+   "time": "67:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Enpal wird 2023 zwischen 80 und 120 Prozent wachsen.",
+   "quote": "dass sie höchstwahrscheinlich irgendwo zwischen 80 und 120 Prozent wachsen dieses Jahr",
+   "time": "75:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Elon Musk wird seine Macht weiter missbrauchen, wenn sich die Gelegenheit bietet.",
+   "quote": "wenn man ihm Macht gibt und die Möglichkeit, die zu missbrauchen, hat er das zuverlässig getan",
+   "time": "84:00",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2024-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2023-12-22",
+  "date": "2023-12-22T23:00:00+00:00",
+  "title": "#312 🎄All I want for Christmas is Business Angel überzeugen | Podcast Rebranding | Wayback Machine | Bird Insolvenz"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:45:38.856339+00:00",
+  "prompt_tokens": 23206,
+  "completion_tokens": 417,
+  "total_tokens": 23623,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 23206
+ }
+}

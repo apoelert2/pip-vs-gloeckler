@@ -1,0 +1,256 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Das gleiche Private-Equity-Konsortium, das Lilium übernimmt, wird Volocopter nicht kaufen.",
+   "quote": "Ich würde es ausschließen, dass das gleiche Konsortium das kauft.",
+   "time": "31:10",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Amazon könnte 2025 Walmart im Quartalsumsatz überholen.",
+   "quote": "Nächstes Jahr könntest du vielleicht recht haben, aber das ist so nicht passiert.",
+   "time": "52:30",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Microsoft und Nvidia entwickeln sich 2024 schlechter als der Mittelwert der übrigen Magnificent Seven.",
+   "their_verdict": "teilweise",
+   "time": "33:55"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Alphabet braucht länger im KI-Rennen, Gemini überzeugt nicht, und Alphabet läuft unter dem Magnificent-Seven-Mittelwert.",
+   "their_verdict": "teilweise",
+   "time": "39:52"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Amazon und Apple kommen auf die KI-Tanzfläche und überraschen.",
+   "their_verdict": "teilweise",
+   "time": "41:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "OpenAI ist Ende 2024 unter 100 Milliarden Dollar wert.",
+   "their_verdict": "falsch",
+   "time": "46:53"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die KI-Hardware von Sam Altman und Jony Ive wird enttäuschen.",
+   "their_verdict": "richtig",
+   "time": "47:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Der US-Wahlkampf erhöht Werbepreise und zeigt, dass KI und Social Media stärker reguliert werden müssen.",
+   "their_verdict": "falsch",
+   "time": "48:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Amazon überholt im Q3 2024 erstmals Walmart im Umsatz.",
+   "their_verdict": "falsch",
+   "time": "50:13"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Ein BYD-Modell kommt 2024 unter die Top 10 der neu zugelassenen Elektroautos in Deutschland.",
+   "their_verdict": "falsch",
+   "time": "51:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die Fußball-EM zieht Deutschland im Juli 2024 aus der Krise.",
+   "their_verdict": "falsch",
+   "time": "52:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2024,
+   "claim": "Die Apple Vision Pro verkauft 2024 mehr Einheiten als das aktuellste Meta-Quest-Modell.",
+   "their_verdict": "falsch",
+   "time": "53:54"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der Ukraine-Krieg wird beendet.",
+   "their_verdict": "falsch",
+   "time": "56:21"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Amazon und Microsoft outperform den Nasdaq Composite.",
+   "their_verdict": "teilweise",
+   "time": "56:51"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Amazon kauft Anthropic.",
+   "their_verdict": "falsch",
+   "time": "57:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apple wird der KI-Talk und upgradet Siri mit einem kleinen On-Premise-Modell.",
+   "their_verdict": "teilweise",
+   "time": "58:34"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Apples Service-Geschäft bricht ein, weil Google nicht mehr für die Monopolisierung der Suche zahlen darf.",
+   "their_verdict": "falsch",
+   "time": "59:34"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Google verdient mit der Cloud-Plattform weniger Geld als 2023.",
+   "their_verdict": "falsch",
+   "time": "60:27"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Microsoft gewinnt weitere Marktanteile in der Cloud, auch dank OpenAI.",
+   "their_verdict": "richtig",
+   "time": "61:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Meta bleibt der Good Guy und kommt gut durch die US-Wahl, während X wie der Vorort der Hölle aussieht.",
+   "their_verdict": "richtig",
+   "time": "63:34"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "OpenAI bremst oder beschneidet Modelle ab GPT-5 künstlich, weil sie zu leistungsfähig werden.",
+   "their_verdict": "teilweise",
+   "time": "65:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Nvidia investiert mehr als 10 Milliarden Dollar in KI-Startups.",
+   "their_verdict": "teilweise",
+   "time": "70:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Teslas Rohmarge wird einstellig und der Gewinn halbiert sich.",
+   "their_verdict": "teilweise",
+   "time": "71:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Spekulationen über Optimus-Roboter im Weltraum kommen auf.",
+   "their_verdict": "falsch",
+   "time": "72:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Frank Thelen schließt 10xDNA vor, eher 2025.",
+   "their_verdict": "falsch",
+   "time": "73:16"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Zwei Angermeyer-Investments verschwinden von der Börse.",
+   "their_verdict": "offen",
+   "time": "76:37"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Kuiper wird für Starlink, was Threads für Twitter wird.",
+   "their_verdict": "offen",
+   "time": "77:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Elon Musk investiert zwei Milliarden in X, indem er Schulden oder Equity hinzukauft.",
+   "their_verdict": "falsch",
+   "time": "78:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Coinbase läuft besser als Scott Galloways Vergleichswert.",
+   "their_verdict": "richtig",
+   "time": "79:16"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Alphabet wird nicht Top-Performer der Magnificent Seven.",
+   "their_verdict": "richtig",
+   "time": "79:16"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Birkenstock läuft besser als Alphabet.",
+   "their_verdict": "falsch",
+   "time": "79:16"
+  }
+ ],
+ "episode": {
+  "id": "2025-01-01",
+  "date": "2025-01-01T00:00:00+00:00",
+  "title": "Wie waren unsere Vorhersagen für 2024? #419"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:08:40.410068+00:00",
+  "prompt_tokens": 22830,
+  "completion_tokens": 9682,
+  "total_tokens": 32512,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7441
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 22830
+ }
+}

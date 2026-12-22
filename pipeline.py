@@ -217,7 +217,7 @@ def deepseek(prompt, key, thinking=False):
     # deepseek-flash thinks by default; the main extraction runs without (consistency with 2025-01-03, cost),
     # extract_thinking re-runs with it so phase 4 can compare quality. Reasoning tokens count toward max_tokens.
     body = {"model": "deepseek-flash", "thinking": {"type": "enabled" if thinking else "disabled"}, "temperature": 0,
-            "max_tokens": 32768 if thinking else 8192, "response_format": {"type": "json_object"},
+            "max_tokens": 32768 if thinking else 16384, "response_format": {"type": "json_object"},
             "messages": [{"role": "user", "content": prompt}]}
     req = urllib.request.Request("https://api.deepseek.com/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json", "Authorization": f"Bearer {key}"})

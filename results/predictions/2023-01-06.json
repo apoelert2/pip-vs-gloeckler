@@ -1,0 +1,163 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "unklar"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Das Eckpunktepapier zu ESOPs wird so nicht kommen; die 25-Prozent-Besteuerung und die Erhöhung des Freibetrags werden von SPD und Grünen einkassiert.",
+   "quote": "meine nächste Prediction für 2023 wäre, dass das so auf keinen Fall kommen wird",
+   "time": "12:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die Softwarebranche wird ein schweres Jahr haben; Salesforce-Entlassungen sind ein Makrosignal für die gesamte SaaS-Branche.",
+   "quote": "ich gehe davon aus, dass es, so wie prognostiziert, eben ein unheimlich schweres Jahr für Software wird",
+   "time": "74:30",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Cybersecurity wird 2023 besser laufen als der Rest von SaaS, aber auch der Cybersecurity-Markt wird es schwer haben.",
+   "quote": "Ich glaube, Cybersecurity besser als Rest of SaaS. Aber die Aussage, Cybersecurity-Markt wird es auch schwer haben, 2023 ist trotzdem richtig",
+   "time": "79:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Twilio muss deutlich mehr als 10 Prozent der Leute entlassen, weil die Kosten mit 54 Prozent schneller wachsen als der Umsatz mit 33 Prozent.",
+   "quote": "Twilio muss eigentlich deutlich mehr als 10% der Leute entlassen",
+   "time": "81:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "About You wird im fiskalen Q3 2022/23 knapp unter 500 Millionen Euro Umsatz machen (ca. 501 Mio., minus 2,2 Prozent) und ein EBITDA von rund minus 70 Millionen Euro (ca. minus 14,6 Prozent Marge) ausweisen.",
+   "quote": "ich glaube, sie haben gekämpft, um die 500 Millionen zu halten und machen 501 Millionen Umsatz",
+   "time": "86:30",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-01-10"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "About You wird im Laufe des Jahres 2023 (gegen Ende Q2/Mitte Q3) wieder unter 6 oder 7 Euro zu kaufen sein; dann ist ein guter Einstiegszeitpunkt.",
+   "quote": "ich bin mir relativ sicher, dass ich irgendwann im Laufe des nächsten Jahres wahrscheinlich gegen Ende Q2, Mitte Q3 nochmal einsteige",
+   "time": "97:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die About-You-Inventories werden auf etwa 90 Prozent des Quartalsumsatzes zurückgehen (von 127 Prozent).",
+   "quote": "Inventories sind 450, auf 90 Prozent des Umsatzes zurück. Das ist das, womit ich rechne",
+   "time": "90:30",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-01-10"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "About You wird im fiskalen Q3 2022/23 nicht mehr als 5 Prozent gegenüber dem Vorjahr wachsen (also nicht über 530 Millionen Euro Umsatz kommen).",
+   "quote": "müssten sie mehr als 5% gegenüber dem Vorjahr gewinnen. Das wären 530 Millionen, das glaube ich nicht",
+   "time": "98:30",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-01-10"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Twitter wird eine Podcast-App werden (frühere Prediction, erneut bekräftigt).",
+   "quote": "kannst du noch mal daran erinnern, dass Twitter eine Podcast-App wird?",
+   "time": "54:45",
+   "confidence_speaker": "niedrig",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Apple verliert substanziell und gibt die 2-Billionen-Dollar-Bewertung auf.",
+   "their_verdict": "richtig",
+   "time": "00:20"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Tesla fällt deutlich (Richtung 100).",
+   "their_verdict": "teilweise",
+   "time": "00:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Die Softwarebranche hat eine schwere Zeit vor sich.",
+   "their_verdict": "richtig",
+   "time": "00:40"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Google Podcasts wird verschwinden bzw. die One-Box wird scheitern.",
+   "their_verdict": "falsch",
+   "time": "45:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Zoom hat den zweiten Frühling dieses Jahr.",
+   "their_verdict": "offen",
+   "time": "19:50"
+  }
+ ],
+ "episode": {
+  "id": "2023-01-06",
+  "date": "2023-01-06T23:05:00+00:00",
+  "title": "#212 🏦 ESOPs 🤿 Apple Headset 🗓️ Shopify Meetings 🎧 Podcast CRM 🪙 Zinsen bei TR 🌧️ Layoffs 🛍️ About You Preview"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:45:29.026814+00:00",
+  "prompt_tokens": 27233,
+  "completion_tokens": 1688,
+  "total_tokens": 28921,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 27233
+ }
+}

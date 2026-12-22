@@ -1,0 +1,672 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "unklar",
+  "SPEAKER_03": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Web3 erreicht in den nächsten vier bis fünf Jahren weniger als 10 Prozent der Consumer.",
+   "quote": "in den nächsten vier, fünf Jahren wird Web3 weniger als zehn Prozent der Consumer erreichen",
+   "time": "04:10",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Visa und Mastercard performen 2022 den Markt aus.",
+   "quote": "Ich würde sagen, sie performen den Markt aus.",
+   "time": "06:23",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Apple bringt 2022 ein Device zwischen Brille und Kopfhörer auf den Markt.",
+   "quote": "es wird auf jeden Fall ein Device geben von Apple ... zwischen einer Brille und einem Kopfhörer",
+   "time": "11:33",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2031,
+   "claim": "Ein Apple Car kommt, aber erst im nächsten Jahrzehnt.",
+   "quote": "Ich glaube auch, dass ein Auto kommt, aber wahrscheinlich erst in den nächsten ... Jahrzehnt.",
+   "time": "12:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2031-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Metaverse und VR werden 2022 ein Thema.",
+   "quote": "Ich würde überhaupt nicht bezweifeln, dass 2022 ein Thema werden wird, Metaverse und VR.",
+   "time": "36:20",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Mark Zuckerberg tritt als Meta-CEO zurück bzw. zieht sich zurück.",
+   "quote": "Mark Zuckerberg tritt zurück ... nicht mehr CEO von Meta ... zieht sich zurück.",
+   "time": "93:49",
+   "confidence_speaker": "niedrig",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Joe Biden tritt zurück, Kamala Harris wird US-Präsidentin.",
+   "quote": "Joe Biden geht und Harris wird Präsident.",
+   "time": "94:20",
+   "confidence_speaker": "niedrig",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Die vier großen Zehn-Minuten-Supermarkt-Player sind Ende 2022 im Schnitt weniger wert.",
+   "quote": "dann nehmen wir alle vier Player und die sind im Schnitt weniger wert",
+   "time": "97:02",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Getir zieht sich aus Ländern zurück; Flink und Gorillas machen keine Downrounds; GoPuff geht Ende 2022 an die Börse.",
+   "quote": "die ziehen sich aus ein paar Ländern zurück ... GoPuff wird Ende des Jahres an die Börse gehen",
+   "time": "97:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Der NFT-Avatar entwickelt sich 2022 schlechter als der MSCI World.",
+   "quote": "Ich sage, dass dein NFT stellvertretend für die Asset-Klasse den MSCI World underperformt.",
+   "time": "99:17",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Der andere Host kauft 2022 ein NFT.",
+   "quote": "Meine Gegenwette ist, du kaufst ein NFT nächstes Jahr.",
+   "time": "99:41",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "NFTs gewinnen 2022 stark an Breite, auch in Sportclubs und Entertainment.",
+   "quote": "NFTs werden unheimlich an Breite gewinnen nächstes Jahr ... in jedem Sportclub",
+   "time": "100:40",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "SPACs sind 2022 Verlierer; viele Targets kommen nicht zustande und Redemption Rates sind hoch.",
+   "quote": "Der Speck ist ein Verlierer 2022 ... viele nicht zum Zug kommen ... hohe Redemption Rates",
+   "time": "101:20",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Die USA verbieten TikTok bzw. TikTok verlässt Amerika in den nächsten zwölf Monaten.",
+   "quote": "TikTok geht aus Amerika raus. Amerika verbietet TikTok.",
+   "time": "102:59",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Apple kauft Snapchat.",
+   "quote": "Apple kauft Snapchat.",
+   "time": "103:20",
+   "confidence_speaker": "niedrig",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Salesforce oder Square kauft Twitter.",
+   "quote": "Salesforce oder Square kauft Twitter?",
+   "time": "103:40",
+   "confidence_speaker": "niedrig",
+   "topic": "Big Tech",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Spotify kauft Acast.",
+   "quote": "Spotify kauft eine neue Lieblingsaktie Acast.",
+   "time": "104:20",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Der Rapper Corday gewinnt einen Grammy für das beste Album.",
+   "quote": "Der Rapper Corday kriegt ein Grammy fürs beste Album",
+   "time": "104:56",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Die Hosts verbringen 2022 mehr Zeit auf Twitch, konsumierend und produzierend.",
+   "quote": "Wir werden ... mehr Zeit auf Twitch verbringen.",
+   "time": "105:10",
+   "confidence_speaker": "niedrig",
+   "topic": "Sonstiges",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Airtable, Discord, Notion, Stripe und Swapfiets gehen 2022 an die Börse.",
+   "quote": "Airtable, Discord, Notion, Stripe und Swapfeeds. Stripe, Klanner logischerweise.",
+   "time": "105:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Podcasts und Creator Economy wachsen weiter; mehr als vier Millionen Podcasts.",
+   "quote": "Es gibt vier Millionen Podcasts ... Podcast, Creator Economy wird weiter Boom",
+   "time": "106:23",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "E-Commerce und E-Commerce-Aktien haben 2022 ein sehr schweres Jahr.",
+   "quote": "es wird für E-Commerce ein unheimlich schweres Jahr.",
+   "time": "107:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Media-for-Equity-Deals für Creatoren und Influencer nehmen 2022 zu.",
+   "quote": "es wird mehr und mehr so Media for Equity für Creatoren und Influencer geben",
+   "time": "107:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Mindestens zwei der größten VC-Fonds wechseln 2022 auf ein Evergreen-Modell nach Sequoia-Vorbild.",
+   "quote": "mindestens zwei der größten VC-Fonds auf das Sequoia-Model umsteigen",
+   "time": "108:40",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "2022 gibt es weniger neue Unicorns als 2021 mit 560.",
+   "quote": "Mehr. Ich sage weniger.",
+   "time": "113:10",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "VC-Renditen werden in den nächsten Jahren schlechter.",
+   "quote": "ich glaube, die Renditen werden schlechter in den nächsten Jahren.",
+   "time": "115:12",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "2022 gibt es keine Robotaxis.",
+   "quote": "dass wir auch keine Robotoxys wiederbekommen 2022",
+   "time": "115:30",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Kein Lilium-Jet fliegt 2022 mehr als 20 Kilometer vorwärts.",
+   "quote": "kein Liliumjet mehr als 20 Kilometer vorwärts fliegen wird",
+   "time": "115:40",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Peloton halbiert sich 2022 erneut.",
+   "quote": "Ich glaube, dass die sich nochmal halbieren werden.",
+   "time": "116:40",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Tesla und Meta werden 2022 schwierig laufen.",
+   "quote": "Ich glaube, dass es für Tesla schwierig wird. Ich glaube, dass es für Meta schwierig wird.",
+   "time": "116:10",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Diese Short-Kandidaten fallen 2022 weiter: Veganz, Exasol, UiPath, C3 AI, Social Chain, Northern Data, Plug Power, Beyond Meat; Resolve ist nach IPO negativ.",
+   "quote": "Northern Data, Resolve, Social Chain, C3, UiPass, Exasol und Vegans.",
+   "time": "117:40",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Apple erreicht eine Marktkapitalisierung von 4 Billionen US-Dollar.",
+   "quote": "Klar, Apple, Brille und Auto, 4 Milliarden, Trillionen.",
+   "time": "119:53",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Brace ist ein Long-Kandidat für 2022.",
+   "quote": "Ich glaube an CRM ... Brace ist einer meiner Kandidaten.",
+   "time": "120:10",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Samsara ist ein Long-Kandidat für 2022.",
+   "quote": "Zamsara, die das machen ... eine meiner drei Wetten",
+   "time": "121:40",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2022,
+   "claim": "Ether und MobileCoin sind Long-Kandidaten für 2022.",
+   "quote": "meine vierte Wette sind zwei Coins. Einmal Ether und MobileCoin.",
+   "time": "122:10",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Acast ist ein Long-Kandidat für 2022.",
+   "quote": "A-Cast. Dann habe ich ...",
+   "time": "124:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "SipRecruiter und Headhunter Group sind 2022 spannende Long-Kandidaten.",
+   "quote": "2022 SipRecruiter für spannend halte ... Headhunter Group aus Russland",
+   "time": "124:40",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Okta, CrowdStrike, Zscaler, SentinelOne und Datadog sind 2022 SaaS-Long-Kandidaten.",
+   "quote": "Okta ... CrowdStrike ... Zscaler und Sentinel-One ... Datadoc",
+   "time": "126:30",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Ethereum und Crypto.com/CRO sind 2022 Krypto-Long-Kandidaten.",
+   "quote": "mein Crypto-Hedge wäre ... Ethereum ... Crow, den CRO",
+   "time": "128:00",
+   "confidence_speaker": "mittel",
+   "topic": "Krypto",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Chamath setzt seine Karriere als Stock-Market-Con-Artist fort.",
+   "their_verdict": "teilweise",
+   "time": "03:10"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Deutsche Auto-Ingenieure gehen zu Tesla und Apple.",
+   "their_verdict": "teilweise",
+   "time": "09:40"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Apple Maps gewinnt Nutzer, weil Google Maps mit Werbung kaputt gemacht wird.",
+   "their_verdict": "falsch",
+   "time": "12:20"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Apple verdoppelt sich auf über 4,5 Billionen US-Dollar.",
+   "their_verdict": "teilweise",
+   "time": "12:50"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Facebook halbiert sich im Wert.",
+   "their_verdict": "falsch",
+   "time": "14:20"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Mark Zuckerberg wird sympathisch wie Bill Gates.",
+   "their_verdict": "falsch",
+   "time": "14:50"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "WhatsApp macht Slack und Microsoft Teams Konkurrenz im Business.",
+   "their_verdict": "falsch",
+   "time": "20:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Twitter und LinkedIn verlieren an Bedeutung.",
+   "their_verdict": "teilweise",
+   "time": "22:58"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Twitter halbiert sich im Wert.",
+   "their_verdict": "teilweise",
+   "time": "23:50"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "Tesla halbiert sich, weil Apple Car Tesla alt aussehen lässt.",
+   "their_verdict": "falsch",
+   "time": "24:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Spotify kauft Genius.",
+   "their_verdict": "falsch",
+   "time": "26:40"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Netflix tradet unter 200 Milliarden US-Dollar.",
+   "their_verdict": "falsch",
+   "time": "28:10"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Netflix erleidet bei einem Earnings-Release 20 Prozent Kursverlust.",
+   "their_verdict": "teilweise",
+   "time": "28:34"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2021,
+   "claim": "2021 wird ein Corona-freies Jahr.",
+   "their_verdict": "falsch",
+   "time": "29:02"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Bitcoin liegt zwischen 80.000 und 100.000 US-Dollar.",
+   "their_verdict": "falsch",
+   "time": "31:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Apple entwickelt sich deutlich besser als Facebook, wenn Apple Privacy durchdrückt.",
+   "their_verdict": "falsch",
+   "time": "32:40"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Apple kauft Jaguar, Volvo oder Cadillac und kooperiert bei Self-Driving mit Baidu oder Waymo.",
+   "their_verdict": "offen",
+   "time": "33:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "AR, VR und Voice sind totgeboren bzw. wachsen nur langsam.",
+   "their_verdict": "richtig",
+   "time": "35:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Swapfiets schafft eine Million Kunden in 2021.",
+   "their_verdict": "falsch",
+   "time": "36:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Shopify nennt sich binnen fünf Jahren um.",
+   "their_verdict": "offen",
+   "time": "36:40"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Apple ist auf dem Weg zur wichtigsten Payment Company der Welt.",
+   "their_verdict": "teilweise",
+   "time": "37:26"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Robinhood führt 24-Stunden-Trading ein und kauft jemanden dazu.",
+   "their_verdict": "falsch",
+   "time": "37:57"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Robinhood-IPO findet nicht statt.",
+   "their_verdict": "falsch",
+   "time": "38:20"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Es gibt einen signifikanten Universal-Basic-Income-Test.",
+   "their_verdict": "falsch",
+   "time": "38:40"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "TUI liegt Ende 2021 unter 7 Euro.",
+   "their_verdict": "richtig",
+   "time": "39:25"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Podcast-Studios werden 2021 größtenteils verkauft oder sind unverkäuflich.",
+   "their_verdict": "falsch",
+   "time": "40:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Spotify oder Shopify liegt bei Q2-Earnings 2022 unter 190 Milliarden US-Dollar.",
+   "their_verdict": "offen",
+   "time": "41:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Zoom halbiert sich, weil es von Konkurrenten zerrupft wird.",
+   "their_verdict": "richtig",
+   "time": "45:03"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Peloton halbiert sich, weil Apple es nicht kauft und Heimtrainer verstauben.",
+   "their_verdict": "richtig",
+   "time": "45:40"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Tesla halbiert sich.",
+   "their_verdict": "falsch",
+   "time": "48:40"
+  }
+ ],
+ "episode": {
+  "id": "2021-12-31",
+  "date": "2021-12-31T23:05:00+00:00",
+  "title": "#106 🔮 Predictions 2022"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:51:01.666085+00:00",
+  "prompt_tokens": 35071,
+  "completion_tokens": 21036,
+  "total_tokens": 56107,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16057
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 35071
+ }
+}

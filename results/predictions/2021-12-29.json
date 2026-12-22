@@ -1,0 +1,138 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Gast",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "E-Commerce-Unternehmen werden durch das Abflauen des Corona-Sondereffekts schwere Quartale vor sich haben.",
+   "quote": "E-Commerce hat durch das Abflauen der Sonderkonjunktur Corona schwere Quartale vor sich",
+   "time": "60:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Der Kurs von Allegro wird weiter etwas fallen.",
+   "quote": "würde ich vermuten, dass der Kurs weiter ein bisschen abfällt von Allegro",
+   "time": "51:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Jumia wird es im nächsten Jahr noch schwerer haben als alle anderen E-Commerce-Unternehmen.",
+   "quote": "Für die wird es, glaube ich, noch schwerer als für alle anderen im nächsten Jahr.",
+   "time": "63:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Coupang wird im nächsten Jahr ein schweres Jahr haben.",
+   "quote": "Ich glaube aber trotzdem, dass dies alle schwer haben werden. im nächsten Jahr.",
+   "time": "62:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Amazon wird im nächsten Jahr ebenfalls ein schweres Jahr haben, insbesondere im Retail-Business.",
+   "quote": "Nee, Amazon schon auch. Also ich glaube, bei Amazon, das könnte sich jetzt aussahen, dass sie sehr diversifiziert sind mit AWS",
+   "time": "65:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "GoDaddy könnte nächstes Jahr wieder von der Börse genommen werden.",
+   "quote": "werden sie nächstes Jahr wieder private? Das könnte auch sein",
+   "time": "73:00",
+   "confidence_speaker": "niedrig",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Shopify könnte GoDaddy kaufen.",
+   "quote": "Oder Shopify kauft sie einfach. Shopify?",
+   "time": "74:00",
+   "confidence_speaker": "niedrig",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Der Podcast wird bis Ende 2022 50.000 Hörer erreichen.",
+   "quote": "du meinst ja, wir kommen auf 50.000 Hörer zum Ende des 2022",
+   "time": "79:00",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Twitter und LinkedIn verlieren an Bedeutung.",
+   "their_verdict": "falsch",
+   "time": "79:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Twitter halbiert sich im Wert.",
+   "their_verdict": "falsch",
+   "time": "79:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Apple Auto gibt es immer noch nicht.",
+   "their_verdict": "richtig",
+   "time": "78:00"
+  }
+ ],
+ "episode": {
+  "id": "2021-12-29",
+  "date": "2021-12-29T06:20:12+00:00",
+  "title": "#105 Groß vs. klein | 🛍 e-Commerce Weltreise 🇷🇺 Ozon 🇵🇱 Allegro 🇰🇷 Coupang | Starboard + GoDaddy"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:44:17.651940+00:00",
+  "prompt_tokens": 21083,
+  "completion_tokens": 1220,
+  "total_tokens": 22303,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 21083
+ }
+}

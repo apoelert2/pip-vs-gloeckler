@@ -1,0 +1,84 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Pip",
+  "SPEAKER_03": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Es wird wahnsinnig viele kleinere Bootstrap-Exits geben, weil Software günstiger und einfacher zu bauen ist und kleine Teams Nischen besetzen.",
+   "quote": "ich glaube, dass wir in den kommenden Jahren wahnsinnig viele kleinere Exits sehen, also Bootstrap-Exits",
+   "time": "26:46",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Viele kleine Softwarefirmen werden von größeren VC- oder fremdkapitalfinanzierten Firmen aufgekauft.",
+   "quote": "dass halt mehr und mehr kleine Software zusammen gekauft wird",
+   "time": "27:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die Hosts werden nächstes Jahr bestimmt mit Lollipop zusammenarbeiten.",
+   "quote": "ich glaube, dass wir nächstes Jahr bestimmt zusammen arbeiten werden",
+   "time": "45:01",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Der Beef zwischen den beiden Finfluencern sollte nächstes Jahr aufhören.",
+   "quote": "Ich finde, der Beef zwischen den beiden Finfluencern sollte nächstes Jahr aufhören.",
+   "time": "71:33",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die Nachfrage nach Nachhaltigkeitsstrategien bei Firmen wird nicht weniger werden.",
+   "quote": "Aber ich glaube, es wird unwahrscheinlich, dass es weniger wird.",
+   "time": "62:44",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2022-12-23",
+  "date": "2022-12-23T23:05:00+00:00",
+  "title": "#208 🎄 SBF $250m 🎄 VC vs. Bootstrapped 🎄 Funding Fragen 🎄 Investorenmarke 🎄 Nachhaltige ETFs 🎄"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:44:50.710535+00:00",
+  "prompt_tokens": 20960,
+  "completion_tokens": 691,
+  "total_tokens": 21651,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 20960
+ }
+}

@@ -16,7 +16,8 @@ mkdir -p data && exec >>data/run.log 2>&1
 echo "=== run $(date -Is)"
 # keep the laptop awake; capped at 12h in case this script dies without cleanup
 distrobox-host-exec systemd-inhibit --what=sleep:idle --why="pip-vs-gloeckler" sleep 43200 & INH=$!
-trap 'kill $INH 2>/dev/null' EXIT
+# $INH is only the container-side wrapper; the inhibitor itself runs on the host (same PID namespace), so end that too
+trap 'kill $INH 2>/dev/null; pkill -f "^systemd-inhibit --what=sleep:idle --why=pip-vs-gloeckler"' EXIT
 
 [ -f results/episodes.json ] || py select
 for pass in 1 2 3; do  # retries transient failures; stops early when a pass changes nothing

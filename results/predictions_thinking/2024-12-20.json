@@ -1,0 +1,108 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "OpenAI wird über WhatsApp bzw. Telefon zusätzliche Nutzer erreichen.",
+   "quote": "Und vielleicht gelingt es tatsächlich so nochmal neue Leute zu erreichen.",
+   "time": "02:28",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Google wird in den nächsten drei Jahren eine der spannenderen Mag-7-Aktien sein.",
+   "quote": "Ich könnte mir vorstellen, dass Google eine der spannenderen Mac 7 Aktien der nächsten drei Jahre.",
+   "time": "15:04",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "In der Bildung werden Lernende nur noch von den besten Lehrenden lernen.",
+   "quote": "Was schlechte News ist für alle Unis und alle Professoren, Professorinnen, weil man wird nur noch von den Besten lernen.",
+   "time": "31:23",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Klarna wird 2025 der AI-Fail des Jahres.",
+   "quote": "Ich glaube, Klarna wird der AI-Fail des Jahres, nächstes Jahr.",
+   "time": "35:36",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Firmen mit System-of-Record-Unternehmenssoftware werden im KI-Zeitalter wertvoller.",
+   "quote": "im KI-Zeitalter werden diese Firmen noch wertvoller werden",
+   "time": "39:42",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Hims-&-Hers-Aktie wird wieder über 30 US-Dollar steigen.",
+   "quote": "Ich glaube, HIMSS geht wieder über 30.",
+   "time": "52:20",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Elon Musk wird sich noch deutlicher in die deutsche Politik einmischen.",
+   "quote": "Ich bin mir relativ sicher, dass er noch deutlicher sich in deutsche Politik versuchen wird, einzumischen.",
+   "time": "61:00",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2025-12-31"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2024-12-20",
+  "date": "2024-12-20T23:00:00+00:00",
+  "title": "OpenAI ♥️ WhatsApp | Schönwetter CEO Sundar Pichai wird Innovator | Google Sheets droht Pip | Soho House Übernahme #416 "
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:07:04.096751+00:00",
+  "prompt_tokens": 19245,
+  "completion_tokens": 8291,
+  "total_tokens": 27536,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7569
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 19245
+ }
+}

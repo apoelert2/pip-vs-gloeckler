@@ -1,0 +1,106 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip",
+  "SPEAKER_03": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "ESG-konforme Aktien werden den Markt im nächsten Jahr outperformen.",
+   "quote": "Ich glaube, dass ESG-konforme Aktien den Markt outperformen werden im nächsten Jahr.",
+   "time": "36:20",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Bis 2025 wird es keinen bemannten Flug eines Lilium-Jets mit voller Besetzung über mehr als fünf Minuten geben.",
+   "quote": "bis 2025 wird es kein bemannt, also mit keinem vollbesetzten Flug eines Lilium Jets über mehr als fünf Minuten geben",
+   "time": "70:05",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "sicher",
+   "deadline": "2025-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Lilium wird im nächsten Jahr keinen relevanten Umsatz machen.",
+   "quote": "ich glaube auch, dass kein relevanter Umsatz gemacht werden kann im nächsten Jahr",
+   "time": "70:05",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Plug Power wird Ende des Jahres unter 30 Dollar stehen.",
+   "quote": "die Wette ist, dass er Ende des Jahres unter 30 Dollar steht",
+   "time": "44:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2021-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2022,
+   "claim": "Zoom wird im nächsten Quartal stagnieren oder schrumpfen, mit Umsatz unter 1,05 Milliarden.",
+   "quote": "Ich würde sagen, es schrumpft oder ich würde sagen, es stagniert sogar mit dem Revenue jetzt nächstes Quartal.",
+   "time": "155:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2022-03-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Jumia ist eine schlechte Investition und wird nicht gut abschneiden.",
+   "their_verdict": "richtig",
+   "time": "39:24"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Plug Power ist überbewertet und wird fallen.",
+   "their_verdict": "richtig",
+   "time": "42:05"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2021,
+   "claim": "Zoom wird nicht mehr stark wachsen und ist überbewertet.",
+   "their_verdict": "richtig",
+   "time": "143:58"
+  }
+ ],
+ "episode": {
+  "id": "2022-01-03",
+  "date": "2022-01-03T04:00:00+00:00",
+  "title": "Bonusfolge: Ein paar Highlights aus 2️⃣0️⃣2️⃣1️⃣"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T01:44:41.803395+00:00",
+  "prompt_tokens": 44016,
+  "completion_tokens": 912,
+  "total_tokens": 44928,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 44016
+ }
+}

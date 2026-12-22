@@ -1,0 +1,239 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Glöckler",
+  "SPEAKER_01": "Pip",
+  "SPEAKER_02": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "E-Commerce wird in Q1/Q2 2023 desaströs und schlechter als 2022; Q3 2023 wird besser.",
+   "quote": "Aber ich glaube, Q1 und Q2 werden noch desaströs im E-Commerce. Und auch schlechter als letztes Jahr.",
+   "time": "35:33",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-09-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "In den nächsten 18 Monaten wird es kaum neue Budgettöpfe geben.",
+   "quote": "dass neue Budgettöpfe, die aufgemacht werden, wird es nicht viel geben in den nächsten 18 Monaten",
+   "time": "40:29",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2024-07-01"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Twitter wird 2023 keine Podcast-App einführen.",
+   "quote": "Elon Musk hört nicht viele Podcasts. Und da nur das Produkt baut, was er selber geil findet, werden wir das nicht sehen.",
+   "time": "54:45",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die Entlassungswelle im E-Commerce wird 2023 durch den Software-Sektor gehen.",
+   "quote": "eine Prediction ist, dass das, was im E-Commerce-Sektor letztes Jahr passiert ist, jetzt durch den Software-Sektor gehen wird",
+   "time": "71:38",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "sicher",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Erst ein Drittel bis die Hälfte der kommenden Tech-Entlassungen ist 2023 durchgeführt; weitere folgen.",
+   "quote": "dass ich glaube, dass eigentlich erst ein Drittel bis die Hälfte der Entlassungen, die wir sehen werden, überhaupt erst durchgeführt worden sind",
+   "time": "71:38",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "2023 wird ein sehr schweres Jahr für die Softwarebranche.",
+   "quote": "Ich gehe davon aus, dass es, so wie prognostiziert, eben ein unheimlich schweres Jahr für Software wird.",
+   "time": "71:38",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Salesforce-Layoffs sind ein Makrosignal; alle SaaS-Softwarefirmen werden getroffen.",
+   "quote": "es wird sie alle treffen",
+   "time": "71:38",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Im US-Softwaresektor verlangsamen sich 2023 die Wachstumsraten deutlich.",
+   "quote": "In den USA gehe ich aber davon aus, dass für den Softwaresektor so eine Rezession einsetzen wird.",
+   "time": "71:38",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Cybersecurity wird 2023 besser als der Rest von SaaS laufen, aber ebenfalls schwer haben.",
+   "quote": "Ich glaube, Cybersecurity besser als Rest of SaaS. Aber die Aussage, Cybersecurity-Markt wird es auch schwer haben, 2023 ist trotzdem richtig",
+   "time": "71:38",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Twilio muss 2023 deutlich mehr als 10% der Belegschaft entlassen.",
+   "quote": "Twilio muss eigentlich deutlich mehr als 10% der Leute entlassen.",
+   "time": "71:38",
+   "confidence_speaker": "hoch",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "2023 wird es einen sehr günstigen Kaufzeitpunkt für About You geben; die Erholung kann das Geld verdoppeln.",
+   "quote": "irgendwann in 2023 ein großartiger Zeitpunkt sein wird, About You sehr günstig zu kaufen und dann bei der Erholung sein Geld eventuell sogar zu verdoppeln",
+   "time": "83:47",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "vielleicht",
+   "deadline": "2023-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "About You meldet für fiskales Q3 2022/23 ca. 501 Mio. Euro Umsatz (-2,2% ggü. Vorjahr) und ein EBITDA um -70 Mio. Euro.",
+   "quote": "ich glaube, sie haben gekämpft, um die 500 Millionen zu halten und machen 501 Millionen Umsatz",
+   "time": "83:47",
+   "confidence_speaker": "hoch",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-01-10"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "About You-Aktie fällt 2023 nochmals unter 7 Euro, eventuell unter 6 Euro.",
+   "quote": "ich könnte mir vorstellen, dass die nochmal unter 6 Euro sind dann. Oder unter 7 Euro auf jeden Fall.",
+   "time": "83:47",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2023-09-30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2033,
+   "claim": "About You schlägt den DAX über einen 10-Jahres-Zeitraum.",
+   "quote": "würde ich definitiv About You nehmen",
+   "time": "83:47",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2033-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "2023 wird 'There is an AI for that' zum geflügelten Spruch/Phänomen.",
+   "quote": "Das wird wahrscheinlich jetzt dieses Jahr sein. There is an AI for that.",
+   "time": "100:42",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2023-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2023,
+   "claim": "Hörerzahlen entwickeln sich wie prognostiziert.",
+   "their_verdict": "teilweise",
+   "time": "00:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Tesla-Aktie fällt deutlich.",
+   "their_verdict": "teilweise",
+   "time": "00:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Die Softwarebranche hat eine schwere Zeit vor sich.",
+   "their_verdict": "teilweise",
+   "time": "00:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2022,
+   "claim": "Apple Headset kommt verspätet.",
+   "their_verdict": "richtig",
+   "time": "23:09"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Tesla-Nachfrage schwächelt bzw. Tesla-Aktie fällt.",
+   "their_verdict": "teilweise",
+   "time": "23:56"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2023,
+   "claim": "Google Podcasts/One-Box verschwindet.",
+   "their_verdict": "falsch",
+   "time": "43:21"
+  }
+ ],
+ "episode": {
+  "id": "2023-01-06",
+  "date": "2023-01-06T23:05:00+00:00",
+  "title": "#212 🏦 ESOPs 🤿 Apple Headset 🗓️ Shopify Meetings 🎧 Podcast CRM 🪙 Zinsen bei TR 🌧️ Layoffs 🛍️ About You Preview"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:17:14.811519+00:00",
+  "prompt_tokens": 27257,
+  "completion_tokens": 15035,
+  "total_tokens": 42292,
+  "prompt_tokens_details": {
+   "cached_tokens": 27008
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13144
+  },
+  "prompt_cache_hit_tokens": 27008,
+  "prompt_cache_miss_tokens": 249
+ }
+}

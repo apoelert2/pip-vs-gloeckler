@@ -1,0 +1,320 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "2026 wird es mehr M&A-Deals geben, bei denen unsicher ist, ob das übernommene Produkt noch Zukunft hat.",
+   "quote": "Eine Prediction für nächstes Jahr könnte sein, dass wir mehr und mehr so M&A-Deals jetzt sehen",
+   "time": "05:30",
+   "confidence_speaker": "hoch",
+   "topic": "Startups/VC",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Zielkonflikt zwischen Engagement und Modellverbesserung bzw. Wahrhaftigkeit wird 2026 ein großes Problem für KI-Firmen.",
+   "quote": "Aber der Zielkonflikt zwischen Engagement und Verbesserung der Modelle ... das wird ein Riesenproblem.",
+   "time": "09:45",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Kampf um Energie und Ressourcen im KI-Rennen verschärft sich 2026 weiter.",
+   "quote": "Und ich glaube, es wird sich einfach weiter verschärfen. Also ich würde es fast mit ins nächste Jahr nehmen.",
+   "time": "59:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Der Machtkampf zwischen libertärer Silicon-Valley-Rechter und Maga-Lager wird die Politik auch 2026 begleiten.",
+   "quote": "Ich glaube, dieser Machtkampf zwischen der libertären Silicon Valley Rechten und dem Magerlager, der wird uns auch nächstes Jahr noch verfolgen.",
+   "time": "92:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "OpenAI erreicht seinen Peak; Bewertung stagniert oder implodiert.",
+   "their_verdict": "falsch",
+   "time": "08:02"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Meta macht OpenAI über WhatsApp als Standard platt.",
+   "their_verdict": "falsch",
+   "time": "08:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "WhatsApp nimmt OpenAI die B2C-Konsumenten weg.",
+   "their_verdict": "falsch",
+   "time": "10:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "WhatsApp wird als Infrastruktur eingestuft und bekommt Antitrust-Probleme.",
+   "their_verdict": "richtig",
+   "time": "10:45"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "WhatsApp wird für Firmen teurer.",
+   "their_verdict": "richtig",
+   "time": "12:47"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Microsoft wird die schlechteste Mag7-Aktie.",
+   "their_verdict": "teilweise",
+   "time": "13:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "KI-Realität tritt ein: mehr Talk als Walk, Klarna-Aktie nach IPO schwach.",
+   "their_verdict": "richtig",
+   "time": "15:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Agentic Web wird eine Nullnummer wie Custom GPT.",
+   "their_verdict": "richtig",
+   "time": "17:24"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "KI macht das Internet kaputt und die Smartphone-Nutzung geht zurück.",
+   "their_verdict": "teilweise",
+   "time": "18:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "E-Ink-Reader wird das eigentliche KI-Zukunftsprodukt.",
+   "their_verdict": "falsch",
+   "time": "20:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Apple erlebt in China dasselbe wie die deutschen Autohersteller.",
+   "their_verdict": "falsch",
+   "time": "23:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Apple kauft Snap.",
+   "their_verdict": "falsch",
+   "time": "24:28"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Acast wächst deutlich schneller als Spotify.",
+   "their_verdict": "richtig",
+   "time": "25:21"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Es gibt mehr Podcast-Transaktionen in Europa.",
+   "their_verdict": "richtig",
+   "time": "28:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "DOGE funktioniert; der US-Haushalt 2025 ist niedriger als 2024.",
+   "their_verdict": "falsch",
+   "time": "29:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "PayPal-Mafia-Aktien outperformen den Nasdaq.",
+   "their_verdict": "teilweise",
+   "time": "31:30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "KI wird zur Chance für Europa, weil man mit KI alles bauen kann.",
+   "their_verdict": "teilweise",
+   "time": "35:53"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Die Arbeitslosenquote in Deutschland steigt wegen KI über 8 Prozent.",
+   "their_verdict": "falsch",
+   "time": "37:20"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "New Work wird neu definiert: Manager messen sich daran, wie viel sie durch KI ersetzen.",
+   "their_verdict": "teilweise",
+   "time": "39:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Olli Samwer kommt vom Tegernsee nach Berlin und räumt Deutschland auf.",
+   "their_verdict": "falsch",
+   "time": "40:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Glöckler überholt Pip bei den LinkedIn-Followern.",
+   "their_verdict": "falsch",
+   "time": "40:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Der Newsletter erreicht 25.000 Abonnenten.",
+   "their_verdict": "teilweise",
+   "time": "48:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "2025 wird das Jahr der Agenten und Roboter.",
+   "their_verdict": "teilweise",
+   "time": "51:43"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Es wird ein super IPO-Jahr mit viermal so viel Volumen wie im Vorjahr.",
+   "their_verdict": "teilweise",
+   "time": "55:08"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Shein schließt das Jahr unter dem IPO-Preis.",
+   "their_verdict": "teilweise",
+   "time": "57:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Temu verliert Momentum.",
+   "their_verdict": "richtig",
+   "time": "58:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Der Kampf um Energie und Ressourcen wird wichtiger als der Kampf um Chips.",
+   "their_verdict": "richtig",
+   "time": "59:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Inference verbraucht mehr Compute als Training.",
+   "their_verdict": "richtig",
+   "time": "60:30"
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2025,
+   "claim": "Meta wird im KI-Jahr stark abschneiden.",
+   "their_verdict": "falsch",
+   "time": "64:39"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Alphabet wird gut performen.",
+   "their_verdict": "richtig",
+   "time": "65:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Nvidia wird eher Market Perform bis leichte Outperformance zeigen.",
+   "their_verdict": "richtig",
+   "time": "66:30"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Microsoft wird kein einfaches Jahr haben.",
+   "their_verdict": "richtig",
+   "time": "67:00"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Trump wird die FED angreifen und sich deren Kontrolle holen.",
+   "their_verdict": "richtig",
+   "time": "70:00"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Die Schuldenbremse wird aufgeweicht.",
+   "their_verdict": "richtig",
+   "time": "91:01"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2025,
+   "claim": "Musk übernimmt die republikanische Partei.",
+   "their_verdict": "falsch",
+   "time": "92:00"
+  }
+ ],
+ "episode": {
+  "id": "2025-12-31",
+  "date": "2025-12-31T00:32:00+00:00",
+  "title": "Jahresrückblick 2025 #523"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:12:53.082059+00:00",
+  "prompt_tokens": 29779,
+  "completion_tokens": 14092,
+  "total_tokens": 43871,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12000
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 29779
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "OpenAI wird nicht pleitegehen; ein Scheitern hält Pip für sehr unwahrscheinlich.",
+   "quote": "wenn OpenAI scheitern sollte, was ich für sehr unwahrscheinlich halte",
+   "time": "09:50",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropic erreicht 2026 eine Bewertung von einer Billion US-Dollar.",
+   "quote": "eine meiner Predictions war, dass sie nächstes Jahr eine Billion wert ist",
+   "time": "09:50",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "OpenAI und Anthropic kündigen 2026 einen Börsengang an.",
+   "quote": "ein IPO ankündigen, habe ich auch noch gesagt",
+   "time": "09:50",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "SpaceX wird Elons wertvollste Firma und kauft xAI, vermutlich nicht 2026.",
+   "quote": "SpaceX wird die wertvollste Firma von Elon Musk sein. Damit wird er vielleicht XAI raus kaufen.",
+   "time": "29:08",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "vielleicht",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2031,
+   "claim": "Google TPUs und Amazon-Chips gewinnen über die nächsten fünf Jahre zweistellige Marktanteile im AI-Compute.",
+   "quote": "Google TPUs und Amazon Chips, die, glaube ich, schon zweistellig Marktanteile gewinnen werden über die nächsten fünf Jahre",
+   "time": "39:34",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2031-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Mistral geht 2026 nicht an die Börse.",
+   "quote": "31 Prozent glauben, dass Mistral dieses Jahr an die Börse geht, halte ich für höchst unwahrscheinlich.",
+   "time": "48:03",
+   "confidence_speaker": "hoch",
+   "topic": "Börse/Makro",
+   "hedging": "sicher",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2026,
+   "claim": "Die USA werden bei ESTA/Visum künftig auch Chatbot-Accounts verlangen.",
+   "quote": "deine Chatbot Accounts für deinen ESTA Visa in den USA abgeben musst",
+   "time": "67:26",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2031,
+   "claim": "In fünf Jahren gibt es ein großes Pickleball-Turnier zwischen Frank Thelen und Glöckler.",
+   "quote": "Wahrscheinlich in fünf Jahren gibt es das große Pickleball-Turnier. Frank Thielen gegen mich.",
+   "time": "47:06",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "Scherz",
+   "deadline": "2031-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Es wird keine große Klagewelle der IP-Industrie gegen KI geben; Hollywood und Musikindustrie wehren sich kaum.",
+   "quote": "Ich erwarte wenig Gegenwehr von Hollywood. Und that's it.",
+   "time": "82:32",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Prognose eines Markt-Crashs im Februar 2026 wegen CapEx-Ausblick; wurde in der letzten Sendung revidiert bzw. präzisiert.",
+   "their_verdict": "offen",
+   "time": "09:50"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropic erreicht 2026 eine Billion Bewertung; Fortschritt: bereits verdoppelt, Verdreifachung könnte knapp werden.",
+   "their_verdict": "offen",
+   "time": "09:50"
+  }
+ ],
+ "episode": {
+  "id": "2026-01-09",
+  "date": "2026-01-09T23:00:00+00:00",
+  "title": "Anthropic $350 Mrd. & OpenAI Health | Pips Purpose | Polymarket verweigert Auszahlung für Venezuela-Wette #526"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:15:48.399222+00:00",
+  "prompt_tokens": 25216,
+  "completion_tokens": 9809,
+  "total_tokens": 35025,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8745
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 25216
+ }
+}

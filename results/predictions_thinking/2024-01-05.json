@@ -1,0 +1,243 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "Pip",
+  "SPEAKER_01": "Glöckler"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Der Newsletter wächst auf eine fünfstellige Abonnentenzahl",
+   "quote": "Also fünfstellig sollte es wohl werden. Die Frage ist, wie.",
+   "time": "00:30",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Ohne Third-Party-Cookies verlagern Werbetreibende Budgets aus ineffizienteren Formaten hin zu Google Search und First-Party-Data-Anbietern",
+   "quote": "verschiebst Budget woanders hin und das würde im Zweifel zum Beispiel zu Search fließen",
+   "time": "16:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Die Privacy-Sandbox-Umstellung von Google führt zu neuen Wettbewerbsklagen der Regulatoren",
+   "quote": "würde es mich nicht wundern, wenn es neue Wettbewerbsklagen gibt dadurch",
+   "time": "19:45",
+   "confidence_speaker": "mittel",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Neue Answer-Engine-Startups wie Perplexity werden wahrscheinlich nicht erfolgreich sein",
+   "quote": "Ich halte es nicht für besonders wahrscheinlich, dass es klappen wird, ehrlich gesagt.",
+   "time": "25:30",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "In fünf Jahren ist das führende KI-Suchprodukt keines der 2024 besprochenen Startups – am ehesten weiterhin Google",
+   "quote": "in fünf Jahren das Top-AI-Produkt, was man zu typischen Suchzwecken nutzt, keins der ist, die wir heute besprochen haben",
+   "time": "37:40",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Es wird wieder mehr verschiedene Suchmaschinen als Alternative zu Google geben",
+   "quote": "Es wird mehr Optionen geben. Es wird mehr verschiedene Suchmaschinen geben wieder. Da bin ich mir relativ sicher.",
+   "time": "38:00",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Die Nummer 2 am Suchmaschinenmarkt hat keinen zweistelligen Marktanteil",
+   "quote": "Ich glaube, die Nummer 2 wird keine 10% Marktanteile haben. Hat sie ja aktuell auch noch nicht.",
+   "time": "38:05",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Bing ist nicht mehr die zweitgrößte Suchmaschine",
+   "quote": "das würde ich wiederum auch wetten, dass Bing nicht mehr die zweitgrößte Suchmaschine ist",
+   "time": "38:10",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Das klassische Modelbusiness (bis auf Supermodels) wird durch generative KI praktisch obsolet",
+   "quote": "Ich würde sagen, das Modelbusiness ist fertig.",
+   "time": "44:10",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2029,
+   "claim": "Zukunft des E-Commerce ist, dass der Nutzer online alles virtuell anprobiert (KI zeigt Kleidung am eigenen Körper)",
+   "quote": "Die Zukunft vom E-Commerce wird doch sein, dass du alles anhast, was du dir online anschaust.",
+   "time": "48:40",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2029,
+   "claim": "Die virtuelle Anprobe im E-Commerce wird zuerst aus China kommen",
+   "quote": "Das wird, China wird's bauen, glaube ich.",
+   "time": "49:50",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Influencer werden vollständig synthetisch (KI-generiert) werden",
+   "quote": "Aber Influencer werden halt auch komplett synthetisch werden.",
+   "time": "52:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Der Markt für menschliche Models schrumpft auf wenige Dutzend bis Hundert Menschen weltweit",
+   "quote": "das werden vielleicht ein paar Dutzend Menschen auf der Welt machen, dann ein paar Hundert, nicht mehr Zehntausende",
+   "time": "55:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2025,
+   "claim": "Semistaatliche VC-Fonds wie der HTGF performen im Schnitt schlechter als private Top-VCs (Nebenziele, Adverse Selection)",
+   "quote": "ich würde vermuten, dass sie prinzipiell einfach schlechter performen aus zwei Gründen, weil sie gewisse Nebenziele haben",
+   "time": "56:30",
+   "confidence_speaker": "mittel",
+   "topic": "Startups/VC",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "unklar",
+   "about_year": 2025,
+   "claim": "Die Zahl der Verkehrstoten in den USA steigt, weil mehr Leute Auto fahren",
+   "quote": "Ich glaube, es wird mehr, weil mehr Leute Auto fahren.",
+   "time": "78:00",
+   "confidence_speaker": "niedrig",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2030,
+   "claim": "Mit autonomen Fahrzeugen sinken die Verkehrstoten in den USA auf unter 10.000 pro Jahr",
+   "quote": "sollten die Verkehrstoten wahrscheinlich auf unter 10.000 in den USA runtergehen. Könnte ich mir gut vorstellen.",
+   "time": "92:30",
+   "confidence_speaker": "mittel",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Mindestens ein Drittel der Amazon-Prime-Kunden zahlt 2,99 Euro extra für werbefreies Prime Video",
+   "quote": "Ich gehe auch davon aus, dass mindestens ein Drittel der Amazon-Kunden das tun werden",
+   "time": "94:00",
+   "confidence_speaker": "mittel",
+   "topic": "E-Commerce",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "Amazon wird über Projekt Kuiper (3000 Satelliten) zum Internet Service Provider und gewinnt damit die nächsten 100 Mio. Kunden – neben Healthcare und Insurance",
+   "quote": "mein Amazon Bull Case ist ja, dass sie mit Projekt Kuiper einfach 3000 Satelliten ins All hauen, Kabelanschluss, Internet Service Provider, alles werden",
+   "time": "96:00",
+   "confidence_speaker": "mittel",
+   "topic": "Big Tech",
+   "hedging": "wahrscheinlich",
+   "deadline": null
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Newsletter-Abonnenten wachsen auf 3.000 (Ziel/Prognose aus der letzten Folge)",
+   "their_verdict": "richtig",
+   "time": "00:20"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Die 2024er-Vorhersagen von Scott Galloway wurden in der Vorwoche zusammengefasst – ohne ausreichend Kontext",
+   "their_verdict": "teilweise",
+   "time": "41:30"
+  }
+ ],
+ "episode": {
+  "id": "2024-01-05",
+  "date": "2024-01-05T23:00:00+00:00",
+  "title": "#316 Warum zerstört Google den Cookie? 🍪 | Perplexity AI $520M Bewertung für Google Konkurrent | VCs | Uber und Verkehrstote"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-22T02:05:43.919827+00:00",
+  "prompt_tokens": 25542,
+  "completion_tokens": 16528,
+  "total_tokens": 42070,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14085
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 25542
+ }
+}
