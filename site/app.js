@@ -147,6 +147,13 @@ function renderExpert(data) {
   );
 }
 
+// numeric target: "Ziel 25.000 Abonnenten, erreicht 22.000 (88 %)"; the percentage is computed here, not by the LLM
+function goal(r) {
+  if (typeof r.target !== "number" || typeof r.actual !== "number" || !r.target) return null;
+  const unit = r.unit ? ` ${r.unit}` : "";
+  return el("p", { class: "meta" }, `Ziel ${fmt(r.target)}${unit}, erreicht ${fmt(r.actual)} (${Math.round((100 * r.actual) / r.target)} %).`);
+}
+
 function renderList(data) {
   const f = Object.fromEntries(new FormData(document.getElementById("filters")));
   const rows = data.filter((r) => (!f.year || (f.year === "später" ? r.year > NOW : String(r.year) === f.year)) && (!f.speaker || r.speaker === f.speaker)
@@ -162,7 +169,7 @@ function renderList(data) {
       el("div", {}, el("div", { class: "status" }, `${SYMBOL[r.status] || "○"} ${r.status}${r.near_miss ? ", knapp" : ""}`),
         el("div", { class: "who" }, el("span", { class: `dot ${cls}`, "aria-hidden": "true" }), r.speaker)),
       el("div", {}, el("p", { class: "claim" }, r.claim), r.quote ? el("blockquote", {}, `„${r.quote}“`) : null,
-        r.reason ? el("p", { class: "meta" }, r.reason) : null, meta));
+        r.reason ? el("p", { class: "meta" }, r.reason) : null, goal(r), meta));
   }));
 }
 

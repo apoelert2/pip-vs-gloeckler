@@ -99,8 +99,11 @@ try:
     pipeline.urllib.request.urlopen = fake_answer('```json\n{"status": "falsch", "reason": "r", "source": "https://a.de/x#2"}\n```', ["https://a.de/x#1"])
     v, _ = pipeline.deepseek_verify("p", "k")
     assert v == {"status": "falsch", "near_miss": False, "reason": "r", "source": "https://a.de/x#2"}, v
-    pipeline.urllib.request.urlopen = fake_answer('{"status": "falsch", "near_miss": true, "reason": "22.000 von 25.000"}', [])
-    assert pipeline.deepseek_verify("p", "k")[0]["near_miss"] is True
+    pipeline.urllib.request.urlopen = fake_answer('{"status": "falsch", "near_miss": true, "target": 25000, "actual": 22000, "unit": "Abos", "reason": "r"}', [])
+    v = pipeline.deepseek_verify("p", "k")[0]
+    assert v["near_miss"] is True and (v["target"], v["actual"], v["unit"]) == (25000, 22000, "Abos"), v
+    pipeline.urllib.request.urlopen = fake_answer('{"status": "falsch", "target": "viel", "actual": 3, "reason": "r"}', [])
+    assert "target" not in pipeline.deepseek_verify("p", "k")[0]  # non-numeric values are dropped
     pipeline.urllib.request.urlopen = fake_answer('{"status": "eingetroffen", "near_miss": true, "reason": "r"}', [])
     assert pipeline.deepseek_verify("p", "k")[0]["near_miss"] is False  # near miss only qualifies a miss
     pipeline.urllib.request.urlopen = fake_answer('{"status": "vielleicht", "reason": "r", "source": "https://erfunden.de"}', ["https://a.de/x"])
