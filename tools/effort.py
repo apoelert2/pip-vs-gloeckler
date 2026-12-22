@@ -57,12 +57,14 @@ def is_intervention(r):
 def deepseek_usage():
     tokens_in = outs = 0
     cost = 0.0
-    for f in [*(ROOT / "results").glob("predictions/*.json"), *(ROOT / "results").glob("predictions_thinking/*.json")]:
-        u = json.loads(f.read_text()).get("usage", {})
+    for f in [*(ROOT / "results").glob("predictions/*.json"), *(ROOT / "results").glob("predictions_thinking/*.json"),
+              *(ROOT / "results").glob("verdicts/*.json")]:
+        d = json.loads(f.read_text())
+        u = d.get("usage", {})
         if u.get("model", "deepseek-chat") not in DEEPSEEK_MODELS:
             continue  # Claude fallback is counted with the Claude sessions
         at = datetime.fromisoformat(u["at"]) if "at" in u else datetime.fromtimestamp(f.stat().st_mtime, timezone.utc)
-        cost += deepseek_cost(u, at)
+        cost += d["cost_usd"] if "cost_usd" in d else deepseek_cost(u, at)  # verdicts: summed per call, many calls per file
         tokens_in += u.get("prompt_cache_hit_tokens", 0) + u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
         outs += u.get("completion_tokens", 0)
     return tokens_in, outs, cost

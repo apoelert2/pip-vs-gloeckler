@@ -28,6 +28,7 @@ for pass in 1 2 3; do  # retries transient failures; stops early when a pass cha
   LD_LIBRARY_PATH=$HOSTLIB py diarize                                  # torch brings its own CUDA 13
   py extract
   py extract_thinking  # optional second extraction with thinking, stops at its USD budget
+  py verify            # phase 4: judge predictions with web search, stops at its USD budget
   after=$(py pending)
   [ "$after" -eq 0 ] || [ "$after" -ge "$before" ] && break
 done

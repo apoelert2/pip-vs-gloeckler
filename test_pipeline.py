@@ -83,3 +83,25 @@ with tempfile.TemporaryDirectory() as tmp:
     assert len(calls) == 1 and pipeline.path("predictions_thinking", {"id": "a"}).exists()
     assert pipeline.deepseek_cost(pricey, pipeline.datetime(2026, 12, 26, 2, tzinfo=pipeline.timezone.utc)) == 15  # Saturday: half
 print("thinking budget ok")
+
+# --- verify: only URLs the search returned are kept as source; odd status falls back to "offen"
+import io  # noqa: E402
+
+
+def fake_answer(content, urls):
+    resp = {"choices": [{"message": {"content": content, "server_tool_calls": [
+        {"calls": [{"sources": [{"url": u} for u in urls]}]}]}}], "usage": {"completion_tokens": 1}}
+    return lambda *a, **k: io.BytesIO(json.dumps(resp).encode())
+
+
+real_urlopen = pipeline.urllib.request.urlopen
+try:
+    pipeline.urllib.request.urlopen = fake_answer('```json\n{"status": "falsch", "reason": "r", "source": "https://a.de/x#2"}\n```', ["https://a.de/x#1"])
+    v, _ = pipeline.deepseek_verify("p", "k")
+    assert v == {"status": "falsch", "reason": "r", "source": "https://a.de/x#2"}, v
+    pipeline.urllib.request.urlopen = fake_answer('{"status": "vielleicht", "reason": "r", "source": "https://erfunden.de"}', ["https://a.de/x"])
+    v, _ = pipeline.deepseek_verify("p", "k")
+    assert v["status"] == "offen" and v["source"] == "", v
+finally:
+    pipeline.urllib.request.urlopen = real_urlopen
+print("verify ok")

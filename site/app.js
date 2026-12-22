@@ -17,31 +17,32 @@ function el(tag, attrs = {}, ...children) {
 const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://") ? u : null);
 const judged = (rows) => rows.filter((r) => r.status in POINTS);
 const points = (rows) => judged(rows).reduce((s, r) => s + POINTS[r.status], 0);
-const pct = (rows) => (judged(rows).length ? Math.round((100 * points(rows)) / judged(rows).length) + " %" : "–");
+// main score is the hit rate: Pip makes ~3x as many predictions, so summed points would mostly measure talkativeness
+const rate = (rows) => (judged(rows).length ? points(rows) / judged(rows).length : null);
+const pct = (rows) => (rate(rows) === null ? "–" : Math.round(100 * rate(rows)) + " %");
 const fmt = (n) => n.toLocaleString("de-DE", { maximumFractionDigits: 1 });
 
 function renderScore(data) {
   const [p, g] = PEOPLE.map(([name]) => data.filter((r) => r.speaker === name));
-  document.getElementById("s-pip").textContent = fmt(points(p));
-  document.getElementById("s-gl").textContent = fmt(points(g));
-  document.querySelector(".board").classList.toggle("tie", points(p) === points(g));
+  document.getElementById("s-pip").textContent = pct(p);
+  document.getElementById("s-gl").textContent = pct(g);
+  document.querySelector(".board").classList.toggle("tie", pct(p) === pct(g));
   const open = data.filter((r) => r.status === "offen").length;
   document.getElementById("score-context").textContent =
-    `Trefferquote Pip ${pct(p)}, Glöckler ${pct(g)}. ${judged(data).length} Prognosen bewertet, ${open} noch offen.`;
+    `Trefferquote: Anteil der eingetroffenen Prognosen (teilweise = halb). Bewertet: Pip ${judged(p).length}, Glöckler ${judged(g).length}; ${open} noch offen. Punkte: Pip ${fmt(points(p))}, Glöckler ${fmt(points(g))}.`;
 }
 
 function renderLanes(data, years) {
-  const per = (name, y) => points(data.filter((r) => r.speaker === name && r.year === y));
-  const max = Math.max(1, ...PEOPLE.flatMap(([n]) => years.map((y) => per(n, y))));
+  const per = (name, y) => data.filter((r) => r.speaker === name && r.year === y);
   const box = document.getElementById("lanes");
   box.replaceChildren(el("div", { class: "lane years", "aria-hidden": "true" }, el("span"),
     el("div", { class: "track" }, ...years.map((y) => el("div", { class: "seg" }, String(y))))));
   for (const [name, cls] of PEOPLE) {
     const segs = years.map((y) => {
-      const v = per(name, y);
+      const rows = per(name, y);
       return el("div", { class: "seg" },
-        el("div", { class: "bar", style: `width:${(100 * v) / max}%` }),
-        el("small", {}, `${fmt(v)} Pkt.`));
+        el("div", { class: "bar", style: `width:${100 * (rate(rows) || 0)}%` }),
+        el("small", {}, `${pct(rows)} (n=${judged(rows).length})`));
     });
     box.append(el("div", { class: `lane ${cls}` }, el("span", { class: "lane-name" }, name), el("div", { class: "track" }, ...segs)));
   }
@@ -66,7 +67,6 @@ function svg(tag, attrs = {}, ...children) {
   for (const c of children) if (c != null) node.append(c);
   return node;
 }
-const rate = (rows) => (judged(rows).length ? points(rows) / judged(rows).length : null);
 
 // Heatmap topic x year per person: one hue light->dark, same 0-100 % scale for both (small multiples).
 function heatmap(data, name, cls, years, topics) {

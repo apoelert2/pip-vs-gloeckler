@@ -53,8 +53,10 @@ def build():
     rows, stats = [], {"verified": 0, "moved": 0, "unverified": 0, "reassigned": 0}
     for f in sorted(SOURCE.glob("*.json")):
         ep = episodes[f.stem]
+        if ep.get("number") is None:
+            continue  # specials (bonus 2022-01-03) are compilations of earlier clips: predictions would count twice
         verdicts_file = RESULTS / "verdicts" / f.name
-        verdicts = {v["index"]: v for v in json.loads(verdicts_file.read_text())} if verdicts_file.exists() else {}
+        verdicts = {v["index"]: v for v in json.loads(verdicts_file.read_text())["verdicts"]} if verdicts_file.exists() else {}
         transcript = ROOT / "data" / "transcript" / f.name
         segments = json.loads(transcript.read_text()) if transcript.exists() else []
         diar = ROOT / "data" / "diar" / f.name
@@ -75,7 +77,7 @@ def build():
             stats["unverified" if found is None else "verified"] += 1
             stats["moved"] += found is not None and abs(found - seconds(p.get("time"))) > 30
             rows.append({
-                "episode": ep["id"], "number": ep.get("number"), "title": ep["title"], "time": mmss(at), "time_checked": found is not None, "speaker": speaker, "year": p.get("about_year"),
+                "episode": ep["id"], "index": i, "number": ep.get("number"), "title": ep["title"], "time": mmss(at), "time_checked": found is not None, "speaker": speaker, "year": p.get("about_year"),
                 "claim": p.get("claim", ""), "quote": p.get("quote", ""), "topic": p.get("topic", "Sonstiges"),
                 "hedging": p.get("hedging", ""), "deadline": p.get("deadline"),
                 "audio": f"{ep['url']}#t={at}",  # media fragment: jumps to the moment
