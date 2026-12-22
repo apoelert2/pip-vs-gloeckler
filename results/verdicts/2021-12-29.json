@@ -1,0 +1,92 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Die Zahl der Geschäftsreisen stieg 2022 gegenüber 2021 um 39 % auf 30 Millionen, blieb aber 27 % unter dem Niveau von 2019. Das Reisen nahm also wieder zu, erreichte das Vor-Corona-Niveau jedoch nicht.",
+   "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/07/PD23_279_45.html"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Ozon wies im Q2 2025 erstmals einen Nettogewinn von 0,4 Mrd. RUB und ein positives E-Commerce-Adjusted-EBITDA von 24,5 Mrd. RUB aus; bis 2026 kamen weitere positive Quartale und die Prognose eines Jahresgewinns hinzu. Damit war die Profitabilität auf Unit-Economics-Basis rund fünf Jahre nach der Prognose absehbar bzw. erreicht.",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Die Allegro-Aktie fiel 2022 deutlich: Der Schlusskurs sank von 38,86 PLN Ende 2021 auf 25,13 PLN Ende 2022, ein Rückgang von rund 35 % (bzw. -37,1 % laut Renditedreieck). Die erwartete weitere Abwärtsbewegung ist damit klar eingetreten.",
+   "source": "https://www.boerse.de/renditedreieck/Allegro-Aktie/LU2237380790#1"
+  },
+  {
+   "index": 3,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die schwierigen Quartale traten ein (Q1 2022 adj. EBITDA -13,6 %, Q2 im Polengeschäft -1,5 %, Mall-Verluste), aber das Wachstum stockte nicht: 2022 GMV +15,9 %, Umsatz +24,1 %, adj. EBITDA +11,6 % und damit im Rahmen der Erwartungen.",
+   "source": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf#1"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: Coupang erzielte im Q1 2022 einen Umsatz von 5,117 Milliarden US-Dollar und im Q2 2022 von 5,038 Milliarden US-Dollar; Q2 lag damit unter Q1.",
+   "source": "https://www.financecharts.com/stocks/CPNG/income-statement/revenue-last-quarters#1"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Coupangs Umsatzwachstum fiel 2022 auf 12% (2021: 54%), unter anderem weil Verbraucher wieder verstärkt stationär einkauften und der Pandemie-Schub nachließ; das bestätigt die erwartete Abkühlung.",
+   "source": ""
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "reason": "Der deutsche Versand- und Interneteinzelhandel erzielte 2022 ein reales Umsatzminus von 8,1 % (nominal -3,2 %), nach einem realen Plus von 12,3 % im Corona-Jahr 2021 (Destatis-Mitteilung vom 6.1.2023). Das bestätigt die erwartete schwierige Phase nach dem Abflauen des Corona-Sondereffekts.",
+   "source": ""
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "Die drei in Folge #105 genannten E-Commerce-Werte hatten 2022 einen schweren Börsenjahrgang: Ozon verlor rund 61 %, Coupang rund 50 % und Allegro rund 37 % an Wert. Damit traf Pips Warnung vor einem schweren E-Commerce-Jahr 2022 klar ein.",
+   "source": ""
+  },
+  {
+   "index": 8,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Jumia hatte 2022 zwar ein sehr schweres Jahr (Aktie rund -72 %, Verlust auf 238,3 Mio. USD ausgeweitet), aber es traf andere E-Commerce-Firmen teils noch härter: Shopify lag zeitweise über 73 % im Minus, Farfetch verlor rund 85 % und ContextLogic/Wish rund 84 %. Die Aussage 'noch schwerer als für alle anderen' ist daher nicht eingetroffen.",
+   "source": "https://www.cmcmarkets.com/en-gb/opto/amazon-shopify-and-jumia-face-slowing-consumer-demand"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "2022 sanken Amazons First-Party-Onlineumsätze um 0,9% auf 220 Mrd. USD, während das geschätzte Gesamt-GMV nur leicht wuchs; das eigene Retail-Geschäft und das GMV enttäuschten damit klar.",
+   "source": ""
+  },
+  {
+   "index": 10,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "GoDaddy wurde 2022 nicht privatisiert: Das Unternehmen blieb börsennotiert und reichte für das Geschäftsjahr 2022 einen 10-K-Bericht als NYSE-notiertes Unternehmen (GDDY) ein.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1609711/000160971123000031/gddy-20221231.htm#1"
+  },
+  {
+   "index": 11,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "In der Jahresrückblick-Folge #210 vom 31.12.2022 heißt es, das Ziel von 50.000 Hörern pro Episode sei knapp verfehlt worden: „49… fast genau 50“ – also rund 49.000 statt 50.000.",
+   "target": 50000,
+   "actual": 49000,
+   "unit": "Hörer pro Episode",
+   "source": "https://doppelgaenger.ai/podcast/2022-12-31_210___Jahresr_c#2"
+  }
+ ],
+ "cost_usd": 0.14961,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:06:03.743244+00:00",
+  "prompt_cache_hit_tokens": 2932606,
+  "prompt_cache_miss_tokens": 360327,
+  "completion_tokens": 50428
+ }
+}

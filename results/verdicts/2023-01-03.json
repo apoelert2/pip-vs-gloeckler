@@ -1,0 +1,517 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Sheins Europageschäft wuchs 2023 um 68 % auf 7,684 Mrd. Euro; Deutschland zählt laut Konzernangaben zu den wichtigsten Märkten. Damit gewann Shein 2023 in Europa klar an Bedeutung.",
+   "source": "https://www.reuters.com/business/retail-consumer/sheins-european-entity-reports-68-sales-growth-2023-2024-11-04/?outputType=chromeless"
+  },
+  {
+   "index": 1,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die nächste Finanzierungsrunde im Mai 2023 bewertete Shein mit 66 Mrd. USD und damit deutlich niedriger als die zuvor rund 100 Mrd. USD; die erwartete Bewertung über 100 Mrd. USD wurde verfehlt.",
+   "target": 100,
+   "actual": 66,
+   "unit": "Milliarden US-Dollar",
+   "source": "https://stockanalysis.com/private/shein/valuation/"
+  },
+  {
+   "index": 2,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die Prognose ist nur teilweise eingetroffen: Die Bewertungen im privaten Markt wurden 2023 tatsächlich stark zurückgesetzt (Forge: Medianabschlag von 62 % zur letzten Finanzierungsrunde im September), aber von 128 2021 mit mindestens 1 Mrd. Dollar bewerteten Einhörnern verloren laut Bloomberg/Forge nur rund ein Drittel den Einhornstatus – nicht jedes zweite.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Ende 2023 lag die Zahl aktiver Unicorns laut CB Insights bei 1.233, nach 1.205 Ende 2022; die Zahl ist damit netto gestiegen, nicht gesunken.",
+   "source": "https://www.cbinsights.com/reports/CB-Insights_Venture-Report-2023.pdf?ip_et_ctx=23875269_31_9"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Die Zahl der beantragten Unternehmensinsolvenzen stieg 2023 laut Statistischem Bundesamt um 22,1 % auf 17.814 – deutlich mehr als 2022. Damit ist die Prognose eines kräftigen Anstiegs der Firmenpleiten klar eingetreten; auch Zombie-Unternehmen waren Teil des Insolvenzgeschehens.",
+   "source": ""
+  },
+  {
+   "index": 5,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Kick gewann 2023 zwar stark als Twitch-Konkurrent an Bedeutung, ist aber keine von großen Creatorn selbst gebaute Plattform: Trainwreck war laut TechCrunch nur „non-owner advisor“, und xQc sowie Amouranth wechselten lediglich per Deal dorthin. Eigene YouTube-/Twitch-Konkurrenzplattformen großer Creator entstanden 2023 nicht.",
+   "source": "https://techcrunch.com/2023/06/27/kick-lures-disenchanted-twitch-streamers-for-now/"
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "reason": "Discord erweiterte am 14. Februar 2023 seine Stage Channels um Video-Livestreaming, Screensharing und Text-Chat; The Verge bezeichnete dies als Discords ersten bedeutenden Schritt in die Livestreaming-Branche. Damit ist Discord 2023 wie prognostiziert in das Streaming-Segment eingestiegen.",
+   "source": "https://www.theverge.com/tech/2023/2/14/23597775/discord-stage-channels-live-streaming-twitch-youtube-gaming"
+  },
+  {
+   "index": 7,
+   "status": "offen",
+   "reason": "Die Frist bis 31.12.2027 ist noch nicht abgelaufen. Die OECD-Studie von Dezember 2026 zeigt zwar eine zunehmende KI-Nutzung, aber bislang keine flächendeckende Vollveränderung der Arbeitswelt: Nur 11 % der KI-anwendenden Unternehmen haben im Vorjahr Personal abgebaut, und KI ist bisher kein maßgeblicher Treiber von Jobverlusten.",
+   "source": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html#1"
+  },
+  {
+   "index": 8,
+   "status": "eingetroffen",
+   "reason": "OpenAI veröffentlichte GPT-4 am 14. März 2023 und machte die vierte Version damit noch im Jahr 2023 über ChatGPT zugänglich. Die Prognose ist somit innerhalb der Frist eingetroffen.",
+   "source": "https://openai.com/zh-Hans-CN/index/gpt-4-research/?1feb02fa_page=24#1"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "OpenAI stellte am 1. März 2023 die ChatGPT-API bereit; erste Produkte wie Snapchats „My AI“, Quizlets „Q-Chat“ sowie Integrationen von Instacart und Shopify basierten darauf. Damit erschienen bereits wenige Monate nach der Prognose Produkte auf Basis der OpenAI-API.",
+   "source": ""
+  },
+  {
+   "index": 10,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Ende 2023 erschienene Produktion mit der KI-Darstellerin Kikka Ai war laut Berichten nur ein KI-Gesicht auf einem echten Körper, also kein vollständig AI-generierter Pornofilm. Einen ersten vollständig mit KI erzeugten Pornofilm beansprucht ein niederländisches Unternehmen erst 2026 für sich, also nach Ablauf der Frist Ende 2023.",
+   "source": "https://www.bnr.nl/nieuws/tech-innovatie/10611042/nederlands-bedrijf-claimt-eerste-complete-ai-pornofilm-gemaakt-te-hebben"
+  },
+  {
+   "index": 11,
+   "status": "offen",
+   "reason": "Die Frist läuft erst bis zum 31.12.2028; laut „The Economist“ (März 2026) erwirtschaftet die Erwachsenenunterhaltung weltweit weiterhin fast 100 Mrd. USD pro Jahr, doppelt so viel wie die AI-Branche. Von einem „weitgehend toten“ Markt ist sie damit 2026 noch weit entfernt, die Endabrechnung steht aber erst 2028 an.",
+   "source": ""
+  },
+  {
+   "index": 12,
+   "status": "offen",
+   "reason": "Die Prognose wurde am 3. Januar 2023 für „in zehn Jahren“ abgegeben und bezieht sich damit auf 2033; am 22. Dezember 2026 ist die Frist 2033-12-31 noch nicht erreicht. Für 2026 liegt keine belastbare unabhängige Statistik vor, die bereits einen Anteil von 80–90 % AI-generiertem Porn belegt.",
+   "source": "https://doppelgaenger.ai/podcast/2023-01-03_211___Predictio#2"
+  },
+  {
+   "index": 13,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "No-Code wurde 2023 in Großkonzernen nachweislich ausgeweitet (z. B. Deutsche Bahn: seit 2023 rund 250.000 Beschäftigte mit Low-Code/No-Code-Werkzeugen), aber ein No-Code-MVP hat das Pitch Deck 2023 nicht als neuen Standard abgelöst; Pitch Decks blieben weiterhin üblich.",
+   "source": "https://www.dbsystel.de/dbsystel/Digital-Stories/power-platform-13090234#1"
+  },
+  {
+   "index": 14,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Beide Teile der Prognose wurden 2023 deutlich verfehlt: Webflow blieb bei 4 Mrd. Dollar (letzte Series C im März 2022), und Bubble lag 2023 Schätzungen zufolge bei rund 0,52 Mrd. Dollar. Damit wurden weder 10 Mrd. noch 5 Mrd. Dollar erreicht.",
+   "source": "https://getlatka.com/companies/bubble/vs/collectivehealth.com#1"
+  },
+  {
+   "index": 15,
+   "status": "eingetroffen",
+   "reason": "Der MSCI China fiel 2023 um 11,16 %, während der MSCI ACWI um 22,26 % zulegte. Damit hatten chinesische Aktien ein schwaches Jahr und performten klar schlechter als der breite Markt.",
+   "source": "https://www.msci.com/documents/10199/ca99c5d0-8112-5b4b-8be8-a1b98233b56c#1"
+  },
+  {
+   "index": 16,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "Der 10xDNA-Fonds (WKN DNA10X) erreichte 2023 ein Tief von 11,29 EUR und schloss bei 14,84 EUR; er fiel damit nie unter 10 EUR.",
+   "target": 10,
+   "actual": 11.29,
+   "unit": "EUR",
+   "source": "https://www.boerse.de/historische-kurse/TEQ-Disruptive-Technologies-R/DE000DNA10X3#1"
+  },
+  {
+   "index": 17,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Growth-Aktien litten 2023 nicht, sondern erholten sich stark: Der Russell 1000 Growth legte 42,68 % und der S&P 500 Growth 30,03 % zu. Die Prognose eines erneuten Leidens war damit klar falsch.",
+   "source": "https://www.lseg.com/en/insights/ftse-russell/why-us-large-cap-growths-banner-year-didnt-look-the-same-across-index-providers#1"
+  },
+  {
+   "index": 18,
+   "status": "eingetroffen",
+   "reason": "Die Prognose traf im Kern ein: 2022 erlebte der E-Commerce einen Einbruch mit Stellenabbau und Wachstumsverlust (Shopify kündigte im Juli 2022 rund 10 % Stellen an, der deutsche Onlinehandel schrumpfte real um 4,5 %), und 2023 fiel das SaaS-Wachstum laut BVP Cloud Index auf ein Allzeit-Tief, während Salesforce im Januar 2023 rund 10 % der Belegschaft abbaute.",
+   "source": ""
+  },
+  {
+   "index": 19,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "Salesforce wuchs im Geschäftsjahr 2024 (Februar 2023 bis Januar 2024) um 11 % auf 34,86 Mrd. USD; damit blieb das Wachstum zweistellig und lag nur knapp über der Einstelligkeits-Obergrenze von 10 %.",
+   "target": 10,
+   "actual": 11,
+   "unit": "%",
+   "source": "https://investor.salesforce.com/news/news-details/2024/Salesforce-Announces-Strong-Fourth-Quarter-Fiscal-2024-Results/default.aspx"
+  },
+  {
+   "index": 20,
+   "status": "eingetroffen",
+   "reason": "2023 erzielte der WisdomTree Cloud Computing ETF (WCLD) 39,35%, während der Nasdaq 100 (QQQ) 54,86% zulegte. Damit underperformte WCLD den Nasdaq 100 im Jahr 2023 deutlich.",
+   "source": "https://portfolioslab.com/tools/stock-comparison/WCLD/QQQ#1"
+  },
+  {
+   "index": 21,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple stellte Vision Pro zwar am 5. Juni 2023 vor, brachte sie aber erst am 2. Februar 2024 in den USA auf den Markt; die für 2023 gesetzte Frist wurde daher verfehlt, und ein Kauf im Jahr 2023 war nicht möglich.",
+   "source": ""
+  },
+  {
+   "index": 22,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple hat Snap weder 2023 noch danach übernommen; Snap blieb ein eigenständiges börsennotiertes Unternehmen, ein entsprechender Deal kam nie zustande.",
+   "source": "https://doppelgaenger-orakel.com/p/2025-12-31_Jahresr_ckblick--11#1"
+  },
+  {
+   "index": 23,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Jeff Bezos kehrte 2023 nicht als CEO zu Amazon zurück: Andy Jassy blieb President und CEO, Bezos blieb Executive Chair. Die Prognose war damit bis zum 31.12.2023 nicht eingetreten.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm"
+  },
+  {
+   "index": 24,
+   "status": "eingetroffen",
+   "reason": "Fynn Kliemann war nach seinem Rückzug im Sommer 2022 spätestens im Sommer 2023 zurück: Seit Anfang April 2023 war er wieder Geschäftsführer des Kliemannslands, und laut einem Artikel vom 22. August 2023 tauchte er wieder in Videos auf und war öffentlich zurück.",
+   "source": ""
+  },
+  {
+   "index": 25,
+   "status": "eingetroffen",
+   "reason": "Meta startete Threads im Juli 2023 als neue Konkurrenz im Twitter-/LinkedIn-Umfeld; seit Mitte Dezember 2023 war die App auch in Deutschland verfügbar. Beide Hosts waren dort präsent, womit die 2023er-Frist eingehalten wurde.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/#1"
+  },
+  {
+   "index": 26,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Microsoft meldete für LinkedIn 2023 durchgehend Rekord-Engagement und zweistelliges Session-Wachstum (18 % im Januar, 15 % im April, je 12 % im Juli und Oktober); zudem überschritt die Plattform 2023 die Marke von einer Milliarde Mitgliedern. Damit traf die Prognose eines Durchbruchjahrs mit starkem Engagement-Wachstum zu.",
+   "source": "https://www.socialmediatoday.com/news/linkedin-sees-record-levels-of-engagement-once-again/714388/"
+  },
+  {
+   "index": 27,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "2023 etablierte sich kein neues berufliches Netzwerk mit breiter Nutzung neben LinkedIn; LinkedIn erreichte rund 1 Mrd. Mitglieder, während neue Ansätze wie Peerlist nur rund 20.000 Nutzer hatten. Auch eine Wiederbelebung von Xing blieb aus.",
+   "source": ""
+  },
+  {
+   "index": 28,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Spotify hat tonies im Jahr 2023 nicht übernommen; tonies blieb eigenständig, eine Übernahme durch Spotify hat nicht stattgefunden.",
+   "source": "https://doppelgaenger-orakel.com/p/2022-12-09_204___Sono_Moto--6#1"
+  },
+  {
+   "index": 29,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Netflix hat 2023 kein Tonies-ähnliches Hardware-Produkt für Bewegtbild (Figur/Box, die Videoinhalte freischaltet) auf den Markt gebracht; die Kinder-Offensive beschränkte sich auf Software-Features wie die 'Kids Mystery Box' für Android. Die Berührung mit Tonies lief 2023 umgekehrt: Tonies veröffentlichte Netflix-IP-Figuren (z. B. Gabby's Dollhouse).",
+   "source": "https://telanganatoday.com/netflix-brings-kids-mystery-box-feature-to-android-devices"
+  },
+  {
+   "index": 30,
+   "status": "eingetroffen",
+   "reason": "Tonies blieb 2023 eigenständig börsennotiert; die Aktionärsliste zum 31.12.2023 enthält keinen der drei Unternehmen als beherrschenden oder wesentlichen Anteilseigner. Eine Übernahme durch Spotify, Disney oder Netflix ist damit nicht eingetreten.",
+   "source": "https://ir.tonies.com/media/document/59bdb280-282a-4b67-aadf-cc14cbef21ff/assets/LU2333563281-JA-2023-EQ-D-00.pdf?disposition=inline"
+  },
+  {
+   "index": 31,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Spotify hat 2023 kein eigenes Gerät fürs Kinderzimmer vorgestellt oder gebaut; der Car Thing war das erste und einzige Hardwaregerät des Unternehmens und wurde bereits 2022 nicht mehr produziert.",
+   "source": "https://timesofindia.indiatimes.com/technology/tech-news/spotify-is-killing-the-only-thing-it-ever-made/articleshow/110388603.cms"
+  },
+  {
+   "index": 32,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis Ende 2023 hat Bestseller weder About You noch Asos oder Zalando übernommen oder von der Börse genommen: About You wurde erst 2024/25 von Zalando übernommen, Asos und Zalando blieben börsennotiert.",
+   "source": "https://doppelgaenger-orakel.com/p/2023-08-25_278__Rolex__ber--0#1"
+  },
+  {
+   "index": 33,
+   "status": "eingetroffen",
+   "reason": "Die Frist 2023-12-31 ist abgelaufen; Bestseller hat 2023 nicht alle drei Firmen übernommen. Zalando kaufte About You erst 2025 (91,45 %), ASOS und Zalando blieben börsennotiert, und Bestseller war nicht der Käufer.",
+   "source": "https://doppelgaenger-orakel.com/p/2023-08-25_278__Rolex__ber--0#1"
+  },
+  {
+   "index": 34,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bolt hat bis Ende 2023 weder Tier noch Freenow übernommen: Die Bolt-Tier-Gespräche scheiterten, Tier fusionierte 2024 mit Dott, und Freenow wurde 2025 von Lyft gekauft. Damit wurde Bolt auch nicht zum „europäischen Uber“.",
+   "source": "https://www.welt.de/wirtschaft/article249452026/Tier-uebernimmt-Dott-Der-Naechste-verschwindet-das-sind-die-Folgen-des-juengsten-E-Roller-Deals.html#1"
+  },
+  {
+   "index": 35,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis zum 31.12.2023 kam es zu keinem der beiden Verkäufe: Picnic blieb bei Edeka, das im Oktober 2023 seine Beteiligung auf über 25 % (250 Mio. Euro) ausbaute, und Rewe übernahm Flink nicht, sondern investierte im Sommer 2023 50 Mio. Euro und hielt 12 % der Anteile.",
+   "source": "https://www.businessinsider.de/gruenderszene/food/partnerschaften-uebernahmen-neue-geschaeftsmodelle-so-siehts-auf-dem-schwaechelnden-delivery-markt-aus/"
+  },
+  {
+   "index": 36,
+   "status": "eingetroffen",
+   "reason": "2023 blieb Picnic bei Edeka (35 %), und an Flink hielt Rewe nach der Notfinanzierung im Sommer 2023 nur 12 % (50 Mio. Euro) – eine Übernahme eines der beiden Unternehmen durch Rewe fand nicht statt.",
+   "source": ""
+  },
+  {
+   "index": 37,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Amazon Fresh war 2023 kein großer Gewinner: Der Dienst blieb auf Hamburg, Berlin und München begrenzt, das Sortiment schrumpfte von rund 300.000 auf 9.000 Artikel, und es gab Stellenabbau statt Expansion. Damit war Amazon Fresh nicht der größte Profiteur von Flink und Gorillas.",
+   "source": ""
+  },
+  {
+   "index": 38,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die als Trend gemeinte Prognose bestätigte sich: Indoor-Golf erlebte im Winter 2023/24 einen Boom mit neuen Anlagen und stark steigenden, teilweise ausgebuchten Besucherzahlen.",
+   "source": "https://steiermark.orf.at/stories/3239285/"
+  },
+  {
+   "index": 39,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist nicht eingetreten: Oatly wurde 2023 nicht von einer großen Marke übernommen, sondern verkaufte am 1. März 2023 lediglich Anlagen für rund 102,6 Mio. USD an den Auftragsfertiger Ya YA Foods; Beyond Meat und Rent the Runway blieben 2023 ebenfalls eigenständig.",
+   "source": "https://investors.oatly.com/node/8936/xbrl-viewer#26"
+  },
+  {
+   "index": 40,
+   "status": "eingetroffen",
+   "reason": "Am 24. Januar 2023 wurde ein neuer Twitter-Whistleblower bekannt, der drei Monate nach Musks Übernahme über fortgesetzte Sicherheits- und Datenschutzverstöße unter dem neuen Eigentümer berichtete und damit die aktuelle Lage nach der Übernahme betraf.",
+   "source": ""
+  },
+  {
+   "index": 41,
+   "status": "eingetroffen",
+   "reason": "Twitter wurde im Juli 2023 in X umbenannt, der Dienst war aber Ende 2023 weiterhin aktiv: Reuters meldete am 21.12.2023 eine globale Störung von X (vormals Twitter), die behoben wurde. Damit existierte die Plattform zur Frist am 31.12.2023 noch.",
+   "source": "https://www.reuters.com/5f374b32b07b/technology/social-media-platform-x-down-users-globally-downdetector-2023-12-21/#1"
+  },
+  {
+   "index": 42,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Linda Yaccarino wurde am 12. Mai 2023 als neue Twitter-Chefin angekündigt und übernahm am 5. Juni 2023 – also noch im ersten Halbjahr – den CEO-Posten; die Ansage „kein neuer CEO“ ist damit falsch. Dass Musk als Eigentümer und Executive Chairman weiterhin Produkt und Technik kontrollierte und Yaccarino öffentlich als Marionette kritisiert wurde, stützt die Fallback-Aussage, sodass die Prognose insgesamt nur teilweise zutrifft.",
+   "source": "https://amp.cnn.com/cnn/2023/06/05/tech/linda-yaccarino-twitter-ceo-elon-musk/index.html"
+  },
+  {
+   "index": 43,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Tesla stand am 21.12.2023 bei 252 USD und schloss 2023 bei 248,48 USD, also weit über dem 100-Dollar-Ziel; zudem legte die Aktie 2023 um mehr als 100 % zu, während der S&P 500 nur 24 % und der MSCI World 18 % gewannen. Die prognostizierte Underperformance blieb damit aus.",
+   "target": 100,
+   "actual": 248.48,
+   "unit": "USD",
+   "source": "https://www.doppelgaenger.io/predictions-2023/"
+  },
+  {
+   "index": 44,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die erwartete Margin-Call-Kaskade blieb aus: Tesla fiel Anfang Januar 2023 nur kurz auf rund 101 USD, schloss 2023 aber bei 248,48 USD und legte rund 101,7 % zu; ein anhaltender Kursdruck durch Margin Calls ist nicht belegt.",
+   "source": ""
+  },
+  {
+   "index": 45,
+   "status": "eingetroffen",
+   "reason": "Microsoft erzielte 2023 in EUR 53,1 %, während der MSCI World 19,6 % und der S&P 500 21,4 % zurücklegten; Microsoft outperfomte damit beide Indizes klar.",
+   "source": "https://www.davy.ie/binaries/content/assets/davy/insights/davy-digest/6714292---103_2210535_davy-digest-market-data-update-for-2026.pdf#1"
+  },
+  {
+   "index": 46,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Microsoft erzielte 2023 in EUR +53,1 %, der MSCI World +19,6 %; Microsoft outperformte den Index damit deutlich, die Underperformance-Prognose ist falsch.",
+   "source": "https://www.davy.ie/binaries/content/assets/davy/insights/davy-digest/6714292---103_2210535_davy-digest-market-data-update-for-2026.pdf#1"
+  },
+  {
+   "index": 47,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Große Tech-Konzerne entwickelten 2023 tatsächlich eigene KI-Chips (Google TPU, Amazon Trainium/Inferentia, Microsoft Maia, Meta MTIA); Northern Data profitierte zwar mit Kurs +335 % und Taiga-Cloud-Umsatz von 14,3 Mio. € (Vorjahr 1,4 Mio. €), aber der Konzernumsatz fiel von 193,3 auf 77,5 Mio. € und das bereinigte EBITDA lag bei -5,5 Mio. € – von einer Rettung des Gesamtgeschäfts keine Rede.",
+   "source": "https://lp.northerndata.de/hubfs/Investor%20Relations/Financial%20Reports/NDG_Annual_Report_2023_DE.pdf?hsLang=de#3"
+  },
+  {
+   "index": 48,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die Marktprognose war falsch: Apple legte 2023 rund 48,2 % zu, der S&P 500 nur 24,2 %. Der Vision Pro war mit 3.499 US-Dollar tatsächlich zu teuer und floppte: Nach dem Start im Februar 2024 wurden bis 2026 nur rund 600.000 Einheiten abgesetzt.",
+   "source": "https://www.investors.com/news/technology/apple-stock-downgraded-on-growth-concerns/#1"
+  },
+  {
+   "index": 50,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Alphabet/Google hat 2023 mit rund 58,8 % Total Return deutlich besser abgeschnitten als der MSCI World mit 23,79 %; die erwartete Underperformance trat nicht ein.",
+   "source": "https://portfolioslab.com/tools/stock-comparison/GOOG/SWDA.L#1"
+  },
+  {
+   "index": 51,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Meta erreichte 2023 nie 100 USD oder weniger; der tiefste Intraday-Kurs lag bei 122,28 USD und selbst der niedrigste Schlusskurs bei 124,74 USD. Zudem war META mit rund +194 % einer der stärksten S&P-500-Werte (Index etwa +26 %), also klar kein Underperformer.",
+   "target": 100,
+   "actual": 122.28,
+   "unit": "USD",
+   "source": "https://www.nasdaq.com/articles/its-official:-these-were-the-2-best-performing-sp-500-stocks-in-2023"
+  },
+  {
+   "index": 52,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Gemessen an der Frist 2023 investierte Meta laut SEC-Geschäftsbericht nur 18,02 Mrd. US-Dollar in Reality Labs/Metaverse; das Ziel von 100 Mrd. US-Dollar wurde damit klar verfehlt.",
+   "target": 100,
+   "actual": 18.02,
+   "unit": "Milliarden US-Dollar",
+   "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm"
+  },
+  {
+   "index": 53,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Adobe legte 2023 laut Prognose-Tracking 77 % zu, während der MSCI World +18 % erreichte. Damit war Adobe klar ein Outperformer und nicht der prognostizierte Underperformer.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/#1"
+  },
+  {
+   "index": 54,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "HP underperformte 2023 tatsächlich: Laut der Prognose-Übersicht lag HP mit +13 % hinter dem MSCI World (+18 %). Die Drucker-Behauptung ist jedoch falsch: Im Q3 2023 wurden weltweit 19,53 Mio. Drucker verkauft, davon rund 6,5 Mio. von HP – von „kaum jemand kauft noch Drucker“ kann keine Rede sein.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/#1"
+  },
+  {
+   "index": 55,
+   "status": "eingetroffen",
+   "reason": "Die Erholung ist klar eingetreten: Bitcoin stieg 2023 von rund 16.500 auf über 42.000 US-Dollar, und Ethereum legte um rund 90 Prozent zu. Die Richtung stimmt, auch wenn die Erholung stärker ausfiel als mit „ein bisschen“ gemeint.",
+   "source": "https://live.deutsche-boerse.com/nachrichten/kryptowaehrungen-hin-zum-mainstream-ein-ausblick"
+  },
+  {
+   "index": 56,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose lautete, LVMH werde 2023 gegen den MSCI World outperformen. Tatsächlich legte LVMH 2023 nur rund 7–8 % zu, während der MSCI World etwa 18 % gewann; LVMH hat damit klar underperformt.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/"
+  },
+  {
+   "index": 57,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Zoom erzielte 2023 einen Total Return von rund +6,2 %, während der S&P 500 rund +26,2 % zulegte. Damit hat Zoom den Markt klar unterperformt.",
+   "source": "https://smarterdividends.com/stocks/ZM/total-return#1"
+  },
+  {
+   "index": 58,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die Prognose ist teilweise eingetreten: C3.ai (+168 %), Affirm (+422 %) und Opendoor (+261 %) übertrafen den MSCI World (+18 %) 2023 deutlich, während Rock Tech Lithium (-43 %), Atai (-51 %), Plug Power (-64 %) und Chrysalis (-3,5 %) klar underperformten.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/#1"
+  },
+  {
+   "index": 59,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist klar eingetroffen: Laut der eigenen Auswertung des Podcasts lag On Running 2023 mit +69% YTD deutlich vor Figs mit +7% YTD, womit On Running das bessere D2C-Modell bzw. die bessere Aktienentwicklung zeigte.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/#1"
+  },
+  {
+   "index": 60,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "ZipRecruiter verlor 2023 rund 15 % (ZIP −15,3 %), während der S&P 500 um etwa 24 % stieg; damit war die Aktie ein klarer Underperformer und die Long-Prognose nicht eingetroffen.",
+   "source": "https://www.financecharts.com/stocks/ZIP/performance"
+  },
+  {
+   "index": 61,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Zum 21.12.2023 erreichte der Nasdaq-100 +53,83 %, während Fortinet mit +21 % klar darunter blieb; SentinelOne (+86 %), Zscaler (+96 %), CrowdStrike (+147 %) und Palo Alto Networks (+116 %) übertrafen den Index dagegen deutlich. Die Prognose für die fünf genannten Titel ist damit nur teilweise eingetroffen.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/#1"
+  },
+  {
+   "index": 62,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose war falsch: About You fiel von 6,46 € im Juli 2023 auf 4,35 € im Dezember 2023, Zalando von rund 17,16 $ Ende Juli auf 11,85 $ Ende Dezember; beide standen damit im Dezember schlechter als im Juli.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/"
+  },
+  {
+   "index": 63,
+   "status": "eingetroffen",
+   "reason": "Datadog lag 2023 mit einem Plus von rund 69 % (Stand 21.12.2023) deutlich vor dem MSCI World (+18 %) und war damit klar ein Outperformer.",
+   "source": "https://www.doppelgaenger.io/predictions-2023/#1"
+  },
+  {
+   "index": 64,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Snap legte 2023 rund 89 % zu, Meta Platforms rund 194 %. Damit lief Snap klar schlechter als Meta; die Prognose ist falsch.",
+   "source": ""
+  },
+  {
+   "index": 65,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "2023 hat der S&P 500 Growth Index den S&P 500 Value Index um 7,82 Prozentpunkte inklusive Dividenden outperformed; Value hat also nicht besser als Growth abgeschnitten.",
+   "source": ""
+  },
+  {
+   "index": 66,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Ende 2023 wurde weiterhin über BeReal berichtet: Im Dezember 2023 kündigte die App neue Funktionen an, und laut Pew nutzten 13 % der US-Teenager BeReal – die Aussage „niemand mehr“ war damit klar widerlegt.",
+   "source": "https://techcrunch.com/2023/12/12/bereal-adds-private-groups-and-live-photo-like-features-pew-estimates-13-of-us-teens-use-app/"
+  },
+  {
+   "index": 67,
+   "status": "eingetroffen",
+   "reason": "Der Vanderbilt Unity Index zeigt für 2023 einen anhaltenden Trend zu größerer Polarisierung: Er fiel bis Q4 2023 um fast drei Punkte; der Anteil stark liberaler bzw. stark konservativer Amerikaner stieg von 24 % (Q1) auf 28 % (Q4), und der 118. Kongress war polarisierter als der vorige.",
+   "source": "https://news.vanderbilt.edu/2024/02/14/latest-vanderbilt-unity-index-shows-the-u-s-continuing-its-trend-toward-increased-political-polarization/?utm_source=www.theravennareport.com&utm_medium=newsletter&utm_campaign=ravenna-report#1"
+  },
+  {
+   "index": 68,
+   "status": "eingetroffen",
+   "reason": "Krypto machte 2023 einen weiteren Rücksetzer (Bitcoin fiel im März auf rund 19.500 USD) und schloss das Jahr deutlich höher: BTC beendete 2023 bei rund 42.265 USD gegenüber rund 16.680 USD am 3. Januar.",
+   "source": "https://coinmarketcap.com/academy/de/article/a-visual-look-back-on-bitcoin-in-2023#1"
+  },
+  {
+   "index": 69,
+   "status": "eingetroffen",
+   "reason": "Jay Ritter zählte 2023 in den USA nur neun Tech-IPOs (2022: sechs, 2021: 121). Damit blieben die relevanten Tech-Börsengänge klar unter zehn.",
+   "source": ""
+  },
+  {
+   "index": 70,
+   "status": "eingetroffen",
+   "reason": "Die Inflationsrate lag 2023 in Deutschland im Jahresdurchschnitt bei 5,9 % (knapp 6 %) und damit unter dem Vorjahreswert von 6,9 %; das entspricht der gemeinten Größenordnung von etwa 6–7 % und der Erwartung eines besseren Ausgangs.",
+   "source": ""
+  },
+  {
+   "index": 71,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "Das prognostizierte Niveau von mehr als 20 % unter 78 US-Dollar entspricht einer Obergrenze von 62,40 US-Dollar; WTI beendete 2023 jedoch bei 71,65 US-Dollar. Das Ziel wurde damit verfehlt, lag aber nur rund 14,8 % über der Obergrenze (Near Miss).",
+   "target": 62.4,
+   "actual": 71.65,
+   "unit": "US-Dollar pro Barrel",
+   "source": "https://www.reuters.com/5f374b32b07b/markets/commodities/oil-prices-end-year-10-lower-demand-concerns-snap-winning-streak-2023-12-29/"
+  },
+  {
+   "index": 72,
+   "status": "eingetroffen",
+   "reason": "Die WHO beendete am 5. Mai 2023 den globalen Gesundheitsnotstand, COVID-19 zirkulierte aber weiter; China meldete nach der Öffnung bis 12. Januar 2023 offiziell 59.938 COVID-Tote und hatte überlastete Krankenhäuser bzw. Intensivstationen.",
+   "source": "https://www.tandfonline.com/doi/full/10.1080/16549716.2024.2345968"
+  },
+  {
+   "index": 73,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose, der Krieg sei bis Ende 2023 befriedet, ist nicht eingetroffen: Am 31.12.2023 meldete der ukrainische Generalstab weiterhin „Day 676“ des russischen Angriffskriegs und 42 Kampfhandlungen an diesem Tag; ein Waffenstillstand bestand nicht.",
+   "source": "https://www.kmu.gov.ua/en/news/operatyvna-informatsiia-heneralnoho-shtabu-zbroinykh-syl-ukrainy-stanom-na-1800-31122023-shchodo-rosiiskoho-vtorhnennia?=print"
+  }
+ ],
+ "cost_usd": 0.82845,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:15:15.251773+00:00",
+  "prompt_cache_hit_tokens": 14295424,
+  "prompt_cache_miss_tokens": 1761759,
+  "completion_tokens": 297820
+ }
+}

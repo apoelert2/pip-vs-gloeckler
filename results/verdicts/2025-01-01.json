@@ -1,0 +1,24 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Das Lilium-Konsortium Mobile Uplift Corporation (200 Mio. Euro, Kaufvertrag vom 24.12.2024) hat Volocopter nicht gekauft; Volocopter ging stattdessen im März 2025 für rund 10 Mio. Euro an den chinesischen Wanfeng-Konzern bzw. dessen Tochter Diamond Aircraft (Abschluss am 20.03.2025).",
+   "source": "https://www.airliners.de/chinesischer-konzern-volocopter-millionen-euro-uebernehmen/79681"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Im Q3 2025 übertraf Amazon Walmart beim Quartalsumsatz: Amazon meldete 180,2 Mrd. USD, Walmart 179,5 Mrd. USD. Damit ist die für 2025 gestellte Prognose eingetroffen.",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-vs-walmart-revenue-192415136.html"
+  }
+ ],
+ "cost_usd": 0.00717,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:26:47.773841+00:00",
+  "prompt_cache_hit_tokens": 108672,
+  "prompt_cache_miss_tokens": 27045,
+  "completion_tokens": 4651
+ }
+}

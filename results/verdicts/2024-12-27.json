@@ -1,0 +1,43 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Lilium ist endgültig gescheitert: Das Flugtaxi hob nie ab, und 2026 wurden die Patente aus der Insolvenzmasse an Archer Aviation verkauft. Damit kann die Gesamtprognose „beides bis 2030“ nicht mehr eintreten, auch wenn der OpenAI-AGI-Zeitpunkt noch offen ist.",
+   "source": "https://www.tag24.de/muenchen/muenchen-wirtschaft/lilium-patente-an-us-konkurrenz-verkauft-3429231"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Das neue Konsortium Mobile Uplift Corporation sagte 200 Millionen Euro zu, doch die Finanzierung kam nicht zustande; am 21. Februar 2025 meldete Lilium zum zweiten Mal Insolvenz an und stellte den Betrieb ein.",
+   "source": "https://www.tagesschau.de/wirtschaft/unternehmen/lilium-flugtaxi-insolvenz-102.html"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Lilium musste 2025 Insolvenz anmelden und stellte das Programm ein; der geplante bemannte Erstflug in Spanien fand nie statt. Damit absolvierte Lilium 2025 auch keinen bemannten Testflug über mehr als 100 Kilometer.",
+   "source": "https://www.munich-startup.de/en/news/so-what-happened-to-lilium#1"
+  },
+  {
+   "index": 3,
+   "status": "offen",
+   "reason": "Die Frist läuft noch bis 31.12.2026. Zwar hat OpenAI mit GPT-6 Astra im September die „AGI-Ära“ ausgerufen, doch CEO Altman sagte am 14.12.2026, OpenAI sei „not quite yet“ dort und erwarte ein internes AGI-System erst bis Jahresende; damit ist die Prognose noch nicht endgültig entschieden.",
+   "source": "https://timesofindia.indiatimes.com/technology/tech-news/sam-altman-defends-his-agi-timeline-after-admitting-he-got-ais-speed-wrong-openai-ceo-blames-society-again-says-i-dont-think-i-was-/affcmtoi_articleshow/133568701.cms"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Im Juni 2025 eskalierte der Streit öffentlich: Trump drohte, Musks staatliche Subventionen und Verträge zu beenden, und die Regierung leitete eine Überprüfung der SpaceX-Verträge ein. Das war ein bewusstes Vorgehen gegen Musk und demonstrierte die Machthierarchie.",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.03448,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:26:28.736880+00:00",
+  "prompt_cache_hit_tokens": 392576,
+  "prompt_cache_miss_tokens": 99927,
+  "completion_tokens": 21712
+ }
+}

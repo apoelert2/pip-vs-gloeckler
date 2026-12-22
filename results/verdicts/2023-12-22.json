@@ -1,0 +1,43 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Lime hat den Konsolidierungsprozess überlebt: Während Bird Insolvenzschutz beantragte und Tier mit Dott fusionierte, steigerte Lime seinen Umsatz 2024 auf 686,6 Mio. USD und senkte den Verlust auf 33,9 Mio. USD.",
+   "source": "https://techcrunch.com/2026/07/01/lime-begins-life-as-a-public-company-after-years-of-uncertainty/"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Bolt war 2024 weiterhin im E-Scooter-Geschäft aktiv: Im Oktober 2024 stellte das Unternehmen ein neues, selbst entwickeltes Scooter-Modell vor und kündigte den Start in 45 weiteren Städten an. Lokale Rückzüge ändern nichts daran, dass Bolt das Geschäft insgesamt fortführte.",
+   "source": "https://bolt.eu/en/blog/bolt-launches-new-custom-built-scooter-model/#1"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Enpal erzielte 2023 laut offiziellen Geschäftszahlen einen Umsatz von ca. 900 Mio. Euro nach 415 Mio. Euro im Vorjahr, was einem Wachstum von rund 117 % entspricht und damit klar im prognostizierten Bereich von 80 bis 120 % liegt.",
+   "source": "https://www.corporate.enpal.com/pressemitteilungen/enpal-verdoppelt-umsatz-im-geschaeftsjahr-2023#1"
+  },
+  {
+   "index": 3,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple hat sein Elektroauto-Projekt „Project Titan“ am 27. Februar 2024 eingestellt; damit wurde Apple 2024 nicht Teslas größter Feind bzw. Konkurrent. Die größte EV-Konkurrenz kam weiterhin von Herstellern wie BYD, nicht von Apple.",
+   "source": ""
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Die Frist ist abgelaufen; bis Ende 2024 ist Musks Macht deutlich gewachsen: Forbes bezifferte sein Vermögen am 22.11.2024 auf rekordhohe 334 Mrd. Dollar und nannte ihn „arguably the most powerful“, zudem hatte er Trump mit 119 Mio. Dollar unterstützt und wurde von ihm zum Co-Chef der DOGE gemacht.",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.02617,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:17:53.107273+00:00",
+  "prompt_cache_hit_tokens": 476288,
+  "prompt_cache_miss_tokens": 71744,
+  "completion_tokens": 11361
+ }
+}

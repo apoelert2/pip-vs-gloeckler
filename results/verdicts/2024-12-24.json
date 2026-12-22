@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: OpenAI, ein führendes Unternehmen mit generativen KI-Modellen, hatte 2025 laut Berichten nur eine adjustierte Bruttomarge von 33 % (2024: 40 %), weil die Inferenzkosten um das Vierfache stiegen – deutlich unter 80 %.",
+   "source": "https://news.cgtn.com/news/2026-02-21/OpenAI-sees-600-billion-in-compute-spending-through-2030-Reuters-1KWAar1MJLW/index.html"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "OpenAI verbuchte 2025 laut geprüften Finanzunterlagen 19,18 Mrd. USD als R&D – darunter 10,59 Mrd. USD an Microsoft, wohl für Training – und 7,5 Mrd. USD als Cost of Revenue, die überwiegend der Inferenz dienten. Damit wurde die prognostizierte Aufteilung Training = R&D, Inferenz = Cost of Revenue 2025 tatsächlich umgesetzt.",
+   "source": "https://finance.yahoo.com/technology/ai/articles/openai-spending-hits-34-billion-122919093.html#1"
+  },
+  {
+   "index": 2,
+   "status": "offen",
+   "reason": "Die Frist bis 2044-12-31 ist am 2026-12-22 noch nicht abgelaufen; ob Palantir bis dahin den zur Bewertung nötigen Cashflow erwirtschaftet, ist daher noch nicht entschieden. Aktuell (18.12.2026) liegt der Free Cash Flow der letzten 12 Monate bei 4,05 Mrd. USD bei 492,16 Mrd. USD Marktkapitalisierung.",
+   "source": "https://stockanalysis.com/stocks/pltr/statistics/?trk=article-ssr-frontend-pulse_little-text-block"
+  }
+ ],
+ "cost_usd": 0.01401,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:25:44.907999+00:00",
+  "prompt_cache_hit_tokens": 318208,
+  "prompt_cache_miss_tokens": 51337,
+  "completion_tokens": 8931
+ }
+}

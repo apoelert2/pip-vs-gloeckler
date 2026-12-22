@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Project Mariner war 2025 in der Beta-Phase nachweislich fehleranfällig: Der PCMag-Test vom 17. Juni 2025 nannte ihn einen „buggy, inefficient prototype“; er scheiterte an Instacart-Aufgaben, klickte versehentlich auf Anzeigen und erforderte Korrekturen im Warenkorb. Das bestätigt die prognostizierten Fehler und Fehlkauf-Risiken.",
+   "source": "https://uk.pcmag.com/ai/158516/i-tried-googles-project-mariner-ai-assistant-and-it-wasted-my-precious-time"
+  },
+  {
+   "index": 1,
+   "status": "offen",
+   "reason": "Bis Dezember 2026 ist keine Übernahme Grönlands durch die USA erfolgt; das Sicherheitsabkommen von September 2026 lässt die dänische Souveränität ausdrücklich unberührt, und Dänemark sowie Grönland widersprechen Trumps Aussage „wir haben Grönland“. Da die Frist erst am 20. Januar 2029 endet, ist die Prognose noch nicht entschieden.",
+   "source": "https://news.cgtn.com/news/2026-11-28/-Trump-hasn-t-got-Greenland-Denmark-slaps-down-US-president-1SryOpK0dIA/share_amp.html"
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis Ende 2025 kam es nicht zu einer Übernahme der GOP durch das Silicon Valley: Die Tech-MAGA-Allianz gewann zunächst an Einfluss, zerbrach aber im Juni 2025 öffentlich am Streit zwischen Trump und Musk; die Republikanische Partei blieb weiterhin von Trump/MAGA geprägt.",
+   "source": "https://blogs.lse.ac.uk/usappblog/2025/06/25/what-the-inevitable-end-of-the-trump-musk-partnership-says-about-the-shifting-influences-within-the-white-house/"
+  }
+ ],
+ "cost_usd": 0.08103,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:29:20.767497+00:00",
+  "prompt_cache_hit_tokens": 550912,
+  "prompt_cache_miss_tokens": 78710,
+  "completion_tokens": 16224
+ }
+}

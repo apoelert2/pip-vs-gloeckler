@@ -1,0 +1,83 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die KI-Blase ist 2026 geplatzt; die neue Groq LLC wurde nach dem Nvidia-Deal im August 2026 mit 3,5 Mrd. US-Dollar bewertet. Damit lag die Bewertung unter dem Ziel von 5 Mrd. US-Dollar.",
+   "target": 5,
+   "actual": 3.5,
+   "unit": "Milliarden US-Dollar",
+   "source": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud"
+  },
+  {
+   "index": 1,
+   "status": "offen",
+   "reason": "Bis 22.12.2026 sind laut Berichten erste Tranchen geflossen (7,6 Mrd. USD im Februar 2026), während die Schlusszahlung erst für Ende 2026 vorgesehen ist; ob der Secondary-Dealer die Erlöse vollständig und fristgerecht weiterleitet, ist öffentlich nicht belegt und die Frist noch nicht abgelaufen.",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Die 17 Mrd. USD Lizenzzahlungen an die Investoren waren laut WSJ nicht an Performance-Meilensteine geknüpft (85 % sofort, 10 % Mitte 2026, 5 % bis Ende 2026); der separate 3-Mrd.-USD-Nvidia-Aktienpool ging an die zu Nvidia gewechselten Führungskräfte/Mitarbeiter, nicht an die Investoren.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "Google hat 2026 TPU-Systeme an externe Kunden verkauft und den Vertrieb über Dritte geöffnet: Oracle und die mit Blackstone gegründete Crux AI sollen TPU-Kapazität vermarkten bzw. vermieten (geplant 500 MW).",
+   "source": "https://cio.economictimes.indiatimes.com/news/data-center/google-dismisses-ai-chip-sales-impact-on-competitor-status-emphasizes-research-focus/136354770"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Nvidia lizenzierte am 24.12.2025 Groq-Technologie für rund 20 Mrd. USD und holte das Groq-Leadership um Jonathan Ross; auf der GTC am 16.3.2026 wurde mit Groq 3 LPU/LPX ein eigenes Inferenzprodukt vorgestellt, das laut Nvidia 10-mal mehr Inferenz-Durchsatz pro Watt und ein Zehntel der Kosten pro Token gegenüber Blackwell liefert. Die LPX-Racks mit 256 LPUs gingen am 24.8.2026 in Serienproduktion.",
+   "source": "https://storagereview.com/news/nvidia-gtc-2026-rubin-gpus-groq-lpus-vera-cpus-and-what-nvidia-is-building-for-trillion-parameter-inference"
+  },
+  {
+   "index": 5,
+   "status": "offen",
+   "reason": "Die Frist endet erst am 31.12.2026. Nvidia hat 2026 mit d-Matrix, SambaNova und Rebellions zwar Kooperationen bzw. Investitionen angekündigt, aber bislang keinen vollständigen Kauf aller ernstzunehmenden KI-Chip-Konkurrenten abgeschlossen; ob das bis Jahresende noch geschieht, ist offen.",
+   "source": "https://www.eweek.com/de/news/nvidia-rebellions-ai-chip-potential-deal-apac-south-korea/#1"
+  },
+  {
+   "index": 6,
+   "status": "offen",
+   "reason": "OpenAI ist bis zum 22.12.2026 nicht kollabiert und hält rund 130 Mrd. USD Cash; eine Pleite bis Ende 2027 wird nur mit etwa 7–8,5 % gehandelt. Damit ist das für die Prognose entscheidende Szenario nicht eingetreten, und die Frist bis zum 31.12.2026 läuft noch.",
+   "source": "https://paper.hket.com/article/4244622/?mtc=40001&srkw=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD"
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "US-Robotaxi-App-Daten für Januar–Juni 2026 zeigen Tesla bei den monatlich aktiven Nutzern bei rund 6 % (Waymo 69 %, Zoox 25 %), klar unter 20 %. Pips Prognose ist damit eingetroffen.",
+   "source": "https://cleantechnica.com/2026/07/08/this-robotaxi-company-is-growing-its-share-of-us-market-not-waymo-not-tesla/"
+  },
+  {
+   "index": 8,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Tesla betreibt rein kamerabasierte Robotaxis inzwischen als bezahlten, fahrerlosen Service in acht US-Städten und hatte in Texas zeitweise mehr registrierte Robotaxis als Waymo. Damit funktioniert der Kamera-only-Ansatz in den USA, auch wenn Waymo national bei Fahrten und Meilen weiter vorn liegt.",
+   "source": "https://www.ainvest.com/news/tesla-won-the-robotaxi-argument-the-math-is-still-open-2612/#1"
+  },
+  {
+   "index": 9,
+   "status": "offen",
+   "reason": "Die Frist (2030) ist noch nicht abgelaufen; aktuelle Daten zeigen zwar, dass xAI derzeit nicht über so viel Compute verfügt wie alle anderen zusammen, doch Musks Ziel ist das Gegenteil, und die endgültige Entwicklung ist noch nicht entschieden.",
+   "source": "https://doppelgaenger-orakel.com/p/2025-12-26_Pips_Weihnachts--4"
+  },
+  {
+   "index": 11,
+   "status": "offen",
+   "reason": "Die Frist für die Jahresprognose endet erst am 31.12.2026; bis zum 22.12.2026 ist in den öffentlich auffindbaren Transkripten der 2026er-Folgen keine Mehrfachwiederholung der KI-Predigt belegt, der Jahrgang aber noch nicht abgeschlossen.",
+   "source": "https://doppelgaenger.ai/podcast/2025-12-26_Pips_Weihnachts#1"
+  }
+ ],
+ "cost_usd": 0.15876,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:31:31.523256+00:00",
+  "prompt_cache_hit_tokens": 3154048,
+  "prompt_cache_miss_tokens": 378207,
+  "completion_tokens": 78012
+ }
+}

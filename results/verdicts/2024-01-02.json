@@ -1,0 +1,82 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "OpenAI schloss am 2. Oktober 2024 eine Finanzierungsrunde über 6,6 Mrd. USD bei einer Post-Money-Bewertung von 157 Mrd. USD ab und lag damit bereits vor Jahresende 2024 deutlich über 100 Mrd. USD.",
+   "source": ""
+  },
+  {
+   "index": 1,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die annualisierte Umsatz-Run-Rate erreichte im Dezember 2024 rund 5,5 Mrd. US-Dollar und übertraf damit das 5-Mrd.-Ziel; der API-/Ökosystem-Beitrag lag aber nur bei etwa 1–1,5 Mrd. statt 3 Mrd. US-Dollar, während Abos rund 4 Mrd. beisteuerten.",
+   "target": 5,
+   "actual": 5.5,
+   "unit": "Mrd. US-Dollar annualisierter Umsatz",
+   "source": "https://sa.marketscreener.com/quote/stock/MICROSOFT-CORPORATION-4835/news/OpenAI-s-annualized-revenue-hits-10-billion-up-from-5-5-billion-in-December-2024-50194039/"
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist insgesamt nicht eingetroffen: Palantir stieg 2024 um rund 340 % und C3.ai um rund 20 %, statt zu fallen; nur UiPath fiel um rund 49 %.",
+   "source": "https://doppelgaenger-orakel.com/p/2024-01-02_315_Magnificent--3#1"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Apple hatte 2024 ein schwaches operatives Jahr: Der Umsatz wuchs nur um 2 %, die iPhone-Verkäufe stagnierten, und Produktwetten wie Vision Pro und Apple Intelligence enttäuschten; zudem belasteten Antitrust-Verfahren und eine EU-Strafe das Jahr.",
+   "source": "https://www.businessinsider.de/wirtschaft/apple-hat-tim-cook-sich-verzockt-schwerer-stand-fuer-den-ceo/"
+  },
+  {
+   "index": 4,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Der Suchdeal mit Apple ist 2024 nicht geplatzt und wurde auch nicht untersagt: Das Urteil vom 5. August 2024 stellte zwar Googles illegale Monopolpraktiken fest, überließ die konkreten Remedies aber einem späteren Verfahren; die Vereinbarung mit Apple lief laut AP zunächst bis 2026 weiter.",
+   "source": "https://apnews.com/article/google-antitrust-decision-justice-department-microsoft-apple-3e479f6c35096a0d6776b4715757cae7"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Tesla lieferte 2024 mit 1,79 Mio. Fahrzeugen erstmals weniger als im Vorjahr (1,81 Mio.), und das Autogeschäft erlebte sein schlechtestes Jahr; dennoch stieg die Tesla-Aktie 2024 um 63 %. Damit traf die Prognose eines schweren Jahres ohne zwingenden Kursverfall zu.",
+   "source": "https://www.livemint.com/companies/teslas-car-business-isn-t-really-in-the-driver-s-seat-11735900947830.html"
+  },
+  {
+   "index": 6,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Im Kontext der US-Tech-Aktien ist die Fed gemeint: Sie hielt den Leitzins bis Ende Juli 2024 bei 5,25–5,50 % und senkte ihn erst am 18. September 2024 auf 4,75–5,00 %. Die erhoffte Zinssenkung gegen Mitte des Jahres blieb damit aus.",
+   "source": "https://www.federalreserve.gov/aboutthefed/fedexplained/accessible-version.htm#1"
+  },
+  {
+   "index": 7,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "Die Kaspi-Aktie (KSPI) erreichte 2024 nur einen Höchststand von 143,72 USD am 18.07.2024 und damit nicht die 145 USD; das entspricht aber 99,1 % des Ziels.",
+   "target": 145,
+   "actual": 143.72,
+   "unit": "USD",
+   "source": "https://www.cnbc.com/quotes/KSPI"
+  },
+  {
+   "index": 8,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "Kaspi steigerte den Umsatz 2024 nur um 32 % und verfehlte damit das angepeilte Wachstum von etwa 40 %; die Aktienrendite blieb mit rund 9 % ebenfalls weit unter 30 %. Das 40-%-Wachstumsziel wurde aber zu 80 % erreicht, daher near_miss.",
+   "target": 40,
+   "actual": 32,
+   "unit": "% Umsatzwachstum 2024",
+   "source": "https://ir.kaspi.kz/media/4Q__FY_2024_Results.pdf"
+  }
+ ],
+ "cost_usd": 0.12498,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:21:43.268536+00:00",
+  "prompt_cache_hit_tokens": 1717632,
+  "prompt_cache_miss_tokens": 196219,
+  "completion_tokens": 46195
+ }
+}

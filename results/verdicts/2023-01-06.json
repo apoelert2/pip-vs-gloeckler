@@ -1,0 +1,113 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Q1 2023 (-15%) und Q2 2023 (-12,2%) waren schlechter als 2022, aber Q3 2023 (-13,9%) war nicht besser, sondern ebenfalls schlechter.",
+   "source": "https://bevh.org/detail/onlinehandel-ohne-positive-impulse"
+  },
+  {
+   "index": 1,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Aussage ist qualitativ und nicht eindeutig messbar: „kaum“ und „Budgettöpfe“ sind undefiniert, und die Datenlage für 2023/2024 ist gemischt (gestiegene IT-/Softwarebudgets insgesamt, aber deutlicher Kostendruck im E-Commerce-SaaS). Damit lässt sich die Prognose nicht belastbar als eingetroffen oder falsch einordnen.",
+   "source": "https://doppelgaenger.ai/podcast/2023-01-06_212___ESOPs___A#4"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Twitter/X hat 2023 keine eigenständige Podcast-App eingeführt; Podcasts wurden lediglich in den Spaces-Tab der bestehenden Twitter-App integriert, wie die X-Hilfeseite vom 20.09.2023 zeigt.",
+   "source": "https://help.x.com/de/using-x/spaces-tab-podcasts"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "2023 überstiegen die Tech-Entlassungen bereits im September mit 224.503 die des Vorjahres; Software-Engineers waren laut Revelio Labs überproportional betroffen (fast 20 % der Kürzungen bei 14 % der Beschäftigten). Damit traf die vorhergesagte Welle den Software-Sektor klar.",
+   "source": ""
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: Laut Layoffs.fyi wurden 2023 260.509 Tech-Beschäftigte entlassen, 57,8 % mehr als 2022 (164.969). Es folgten also deutlich mehr Entlassungen als die bis Anfang 2023 bereits durchgeführte Welle, die rund 39 % des Zweijahresvolumens 2022/23 ausmachte.",
+   "source": "https://www.news18.com/business/layoffs-in-2023-were-58-higher-than-in-2022-experts-say-trend-to-continue-8714169.html"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "2023 war für die Softwarebranche ein sehr schweres Jahr: Über 260.000 Stellen wurden in der IT-Branche gestrichen, zahlreiche Startups mussten aufgeben und der SaaS-Umsatz sank erstmals. Die Prognose hat sich damit bestätigt.",
+   "source": "https://www.heise.de/news/Entlassungswelle-im-Tech-Sektor-auf-hoechstem-Punkt-seit-dem-Dotcom-Crash-9657136.html"
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Salesforce kündigte im Januar 2023 rund 10 % der Belegschaft bzw. etwa 8.000 Stellen an; im Jahresverlauf folgten branchenweit massive Stellenkürzungen bei SaaS- und Softwarefirmen, unter anderem Twilio, Workday, HubSpot und Okta. Die Salesforce-Layoffs erwiesen sich damit tatsächlich als Makrosignal für eine breite SaaS-Abwärtswelle.",
+   "source": "https://www.seattletimes.com/business/software-companies-finally-had-to-care-about-profit-in-2023/"
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "Die Prognose war vom Sprecher selbst präzisiert worden: keine schrumpfenden Umsätze, sondern deutlich langsamere Wachstumsraten. Laut McKinsey fiel die Umsatzwachstumsrate nordamerikanischer Softwarefirmen von rund 35 % im Q2 2021 auf etwa 11 % im Q4 2023; auch das SaaS-Wachstum ging 2023 auf 18 % nach 21 % im Vorjahr zurück.",
+   "source": ""
+  },
+  {
+   "index": 8,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: Der Cybersecurity-Index WTCBRN stieg 2023 um fast 70 %, während der SaaS-Referenzindex EMCLOUDN/WCLD bei etwa 40 % lag; zugleich war der Cybersecurity-Markt 2023 von einem Funding-Einbruch von rund 38 %, weniger M&A und Layoffs geprägt.",
+   "source": "https://www.wisdomtree.eu/en-ch/blog/2024-06-12/software-investing-riding-the-rollercoaster"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "Twilio kündigte im Februar 2023 den Abbau von rund 17% der Belegschaft an und im Dezember 2023 zusätzlich rund 5%, womit die 10%-Marke 2023 deutlich überschritten wurde.",
+   "source": ""
+  },
+  {
+   "index": 10,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "2023 gab es einen günstigen Kaufzeitpunkt (Tiefstkurs 3,85 € am 31.10.2023), aber der Kurs verdoppelte sich nicht (Höchstkurs 7,63 € am 06.01.2023).",
+   "source": "https://www.easybank.at/markets/wertpapiere/aktie/tts-221553522/ABOUT-YOU-HOLDING-SE/factsheet#1"
+  },
+  {
+   "index": 11,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "About You meldete für Q3 2022/23 554,9 Mio. Euro Umsatz (+8,3 % ggü. Vorjahr) und ein bereinigtes EBITDA von -43,1 Mio. Euro. Die Prognose von ca. 501 Mio. Euro Umsatz und rund -70 Mio. Euro EBITDA wurde damit klar verfehlt.",
+   "target": 501,
+   "actual": 554.9,
+   "unit": "Mio. Euro Umsatz",
+   "source": "https://corporate.aboutyou.de/de/newsroom/pressemitteilungen/about-you-mit-solidem-wachstum-in-q3-2022-2023-trotz-anhaltend-schwierigem-marktumfeld#1"
+  },
+  {
+   "index": 12,
+   "status": "eingetroffen",
+   "reason": "Die About-You-Aktie fiel bereits im Januar 2023 unter 7 Euro; im Mai 2023 lag das bisherige Tief bei 4,27 Euro und damit klar unter 6 Euro – also vor Ablauf der Frist am 30.09.2023.",
+   "source": "https://www.finanzen.net/nachricht/aktien/positive-ueberraschung-about-you-aktie-legt-um-rund-36-zu-auch-zalando-aktie-gefragt-about-you-schafft-es-operativ-in-die-schwarzen-zahlen-12625729"
+  },
+  {
+   "index": 13,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Aussage bezieht sich auf einen 10-Jahres-Zeitraum ab 2023; die Frist bis 2033 ist am 22.12.2026 noch nicht abgelaufen, daher ist die Prognose noch nicht entschieden.",
+   "source": "https://doppelgaenger.ai/podcast/2023-01-06_212___ESOPs___A#7"
+  },
+  {
+   "index": 14,
+   "status": "eingetroffen",
+   "reason": "Die Formulierung 'There's an AI for That' wurde 2023 nachweislich als Abwandlung von 'There's an App for That' verwendet; die gleichnamige Website war zudem ein virales 2023er Phänomen mit laut eigenen Angaben über 2 Mio. monatlichen Nutzern.",
+   "source": "https://www.linkedin.com/posts/rachaeledu_theres-an-ai-for-that-discover-the-newest-activity-7141891100910260224-hl5y#1"
+  }
+ ],
+ "cost_usd": 0.17655,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:16:22.430915+00:00",
+  "prompt_cache_hit_tokens": 3310208,
+  "prompt_cache_miss_tokens": 385196,
+  "completion_tokens": 79005
+ }
+}

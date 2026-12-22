@@ -1,0 +1,300 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die weltweite Verbreitung digitaler Assets lag im September 2026 bei 7,6 % (rund 620 Mio. Menschen) und damit unter der 10-Prozent-Schwelle; die tatsächliche Web3-Nutzung ist noch geringer.",
+   "target": 10,
+   "actual": 7.6,
+   "unit": "%",
+   "source": "https://www.wisdomtree.com/lu/insights/blog/its-the-early-adopter-phase"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Visa und Mastercard verloren 2022 nur rund 3–4 %, während der S&P 500 rund 19 % fiel; beide performten den Markt damit klar aus.",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple brachte mit der Vision Pro erst am 2. Februar 2024 ein Mixed-Reality-Headset in den USA auf den Markt; 2022 erschien kein solches Gerät. Die Prognose war damit falsch.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist für die Prognose läuft erst am 31.12.2031 ab. Apple hat Project Titan zwar im Februar 2024 offiziell eingestellt und bis heute kein Apple-Auto vorgestellt, doch damit ist die Aussage vor Fristablauf weder eingetroffen noch endgültig widerlegt.",
+   "source": ""
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Prognose war qualitativ und traf zu: Metaverse und VR waren 2022 breit in der öffentlichen Debatte. So befasste sich der Digitalausschuss des Bundestags im Dezember 2022 ausführlich mit dem Metaverse und dessen VR-/AR-Zugang.",
+   "source": "https://www.bundestag.de/presse/hib/kurzmeldungen-926830#1"
+  },
+  {
+   "index": 5,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Berichte über einen Rücktritt Zuckerbergs als Meta-CEO im November 2022 wurden vom Unternehmen als falsch zurückgewiesen; Zuckerberg blieb CEO von Meta.",
+   "source": "https://timesofindia.indiatimes.com/gadgets-news/mark-zuckerberg-is-not-stepping-down-as-meta-ceo-this-is-what-the-company-has-to-say/articleshow/95711260.cms#1"
+  },
+  {
+   "index": 6,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Joe Biden ist im Jahr 2022 nicht zurückgetreten und blieb bis zum Ende seiner Amtszeit US-Präsident; Kamala Harris wurde daher 2022 nicht Präsidentin.",
+   "source": "https://staging.politifact.com/factchecks/2022/jun/09/facebook-posts/no-biden-didnt-resign-and-trump-didnt-replace-him/"
+  },
+  {
+   "index": 7,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Der durchschnittliche Unternehmenswert der vier großen Quick-Commerce-Player (Gorillas, Flink, Getir, Zapp) ist 2022 nicht gesunken, sondern gestiegen: Getir legte von 7,5 Mrd. $ auf 11,8 Mrd. $ zu, Flink von 2,85 Mrd. $ auf 5,2 Mrd. $, während Gorillas von 3,0 Mrd. $ auf 1,2 Mrd. $ fiel. Der Durchschnitt stieg damit deutlich, die Prognose ist falsch.",
+   "source": ""
+  },
+  {
+   "index": 8,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Getir zog sich 2022 nicht aus Ländern zurück und war im Dezember noch in neun Märkten aktiv; Gorillas musste dagegen eine Downround hinnehmen (Übernahme für 1,2 Mrd. USD nach zuvor 2,1–3,1 Mrd. USD Bewertung), während Flink im Mai 2022 höher bewertet wurde. GoPuff blieb 2022 privat und ging nicht an die Börse.",
+   "source": ""
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Der NFT-Markt verlor 2022 laut DappRadar 59,6 % an Marktkapitalisierung, während der MSCI World netto in USD nur rund 18 % nachgab; damit underperformte der NFT-Sektor den MSCI World deutlich.",
+   "source": "https://dappradar.com/blog/report-the-decline-of-ethereum-nft-collection-market-caps?utm_source=onsite&utm_medium=notifications&utm_campaign=nft-report-february"
+  },
+  {
+   "index": 10,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Jahresrückblick-Folge vom 31.12.2022 bestätigt, dass der andere Host die Wette gewonnen hat, weil er 2022 tatsächlich ein NFT gekauft hat.",
+   "source": "https://doppelgaenger.ai/podcast/2022-12-31_210___Jahresr_c#2"
+  },
+  {
+   "index": 11,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Breitenprognose traf im Kern ein: 2022 starteten Teams, Ligen und Athleten aus vielen Sportarten NFT-Projekte, darunter 13 NFL-Teams, die Rechte an Socios abgaben. Die Wendung „in jedem Sportclub“ war erkennbar zugespitzt und keine ernsthafte Allaussage.",
+   "source": "https://ministryofsport.com/crypto-and-nft-partnerships-dominate-metaverse-despite-crash/"
+  },
+  {
+   "index": 12,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Prognose traf vollständig ein: 2022 kollabierte der SPAC-Markt mit sehr schlechter deSPAC-Performance, die Redemptions lagen bei Merger-Votes bei 97 %, und es gab rekordhohe Liquidierungen – viele SPACs kamen nicht zum Zug.",
+   "source": "https://www.boardroomalpha.com/research/spac-market-review-december-2022"
+  },
+  {
+   "index": 13,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "2022 gab es kein umfassendes US-Verbot von TikTok, und TikTok verließ die USA nicht. Ende 2022 beschränkte sich die gesetzliche Regelung lediglich auf die Nutzung von TikTok auf Geräten der US-Bundesregierung.",
+   "source": "https://www.congress.gov/crs_external_products/R/HTML/R46543.web.html#2"
+  },
+  {
+   "index": 14,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple hat Snapchat bzw. Snap Inc. im Jahr 2022 nicht gekauft; Snap blieb ein unabhängiges Unternehmen. Die Prognose ist damit nicht eingetroffen.",
+   "source": "https://doppelgaenger-orakel.com/p/2021-12-31_106___Predictio--4#1"
+  },
+  {
+   "index": 15,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Twitter wurde im Oktober 2022 für 44 Mrd. USD von Elon Musk übernommen, nicht von Salesforce oder Square (Block). Die Frist 2022-12-31 verstrich ohne einen solchen Kauf.",
+   "source": "https://tass.com/economy/1529419"
+  },
+  {
+   "index": 16,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Spotify hat Acast im Jahr 2022 nicht gekauft; Acast blieb unabhängig und weiter an der Nasdaq Stockholm gelistet.",
+   "source": "https://doppelgaenger-orakel.com/p/2021-12-31_106___Predictio--6#1"
+  },
+  {
+   "index": 17,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Cordae (im Transkript „Corday“) hat keinen Grammy gewonnen; bei den 65. Grammys 2023 ging Best Rap Album an Kendrick Lamar, und Cordaes 2022er Album „From a Birds Eye View“ war nicht nominiert. Auch bei den 64. Grammys 2022 gewann nicht er.",
+   "source": "https://www.grammy.com/awards/categories/best-rap-album/2023/"
+  },
+  {
+   "index": 18,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Hosts starteten 2022 mit „Doppelgänger & Friends“ ein neues Twitch-Format und streamten ab Juli mehrfach; im Jahresrückblick bestätigte der Host zudem, dass Twitch ausprobiert wurde. Damit ist die qualitative Prognose einer ausgeweiteten Twitch-Nutzung erfüllt.",
+   "source": "https://doppelgaenger.ai/podcast/2022-07-09_160_About_You_Z#1"
+  },
+  {
+   "index": 19,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Frist 31.12.2022 ist abgelaufen; keines der fünf genannten Unternehmen ging 2022 an die Börse. Airtable, Discord, Notion und Stripe blieben privat, und Swapfiets ist ebenfalls nicht börsennotiert.",
+   "source": "https://doppelgaenger-orakel.com/p/2021-12-31_106___Predictio--8#1"
+  },
+  {
+   "index": 20,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Zahl der Podcasts überschritt 2022 die Vier-Millionen-Marke deutlich (Spotify: 5.290.396 im August 2022), und auch die Creator Economy wuchs weiter (Marktvolumen 2022 rund 104 Mrd. USD).",
+   "target": 4000000,
+   "actual": 5290396,
+   "unit": "Podcasts",
+   "source": ""
+  },
+  {
+   "index": 21,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Der ProShares Online Retail ETF verlor 2022 50,06 %, nach einem Plus von 111,37 % im Jahr 2020. Das belegt ein sehr schweres Jahr für E-Commerce-Aktien, wie von Pip prognostiziert.",
+   "source": "https://content-archive.fast-edgar.com/20260407/ARBKP22CZ22CS282222C22Z2QQRPZZ223282/R158.htm#1"
+  },
+  {
+   "index": 22,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Prognose ist eingetroffen: 2022 trat mit Influencer Capital ein auf Media-for-Equity-Deals mit Influencern spezialisierter Anbieter auf, und der globale Media-for-Equity-Markt erreichte 2022 mit über 152 Mio. US-Dollar ein Rekord-Fundingvolumen.",
+   "source": "https://en.wikipedia.org/wiki/Media_for_equity"
+  },
+  {
+   "index": 23,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis Ende 2022 stellten keine zwei der größten VC-Fonds auf ein Sequoia-artiges Evergreen-Modell um; es folgten nur kleinere Anbieter wie Homebrew und Redalpine (beide März 2022). Sequoias Evergreen-Struktur blieb bei großen LPs unbeliebt und wurde später zurückgebaut.",
+   "target": 2,
+   "actual": 0,
+   "unit": "größte VC-Fonds",
+   "source": ""
+  },
+  {
+   "index": 24,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "2022 wurden weltweit nur 258 neue Unicorns gezählt (CB Insights; 2021: 539). Damit lag die Zahl klar unter der im Vergleich genannten 560er-Marke.",
+   "target": 560,
+   "actual": 258,
+   "unit": "neue Unicorns",
+   "source": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=1039449&type=N&insttCode=A260117&categoryId=109&language=A020101&pageIndex=1&gov=#1"
+  },
+  {
+   "index": 25,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Nach dem Rekordjahr 2021 (49,8 %) fielen die VC-Renditen 2022 auf -20,8 % und 2023 auf -2,1 %; 2024 blieben sie mit 5,4 % schwach. Der 2025er-Rebound auf 21,4 % lag ebenfalls deutlich unter 2021, sodass die Renditen über die Frist bis Ende 2025 per Saldo schlechter waren.",
+   "source": "https://www.msci.com/downloads/web/msci-com/discover-msci/events/event-assets/2026/june/private-capital-in-focus/Private%20Capital%20in%20Focus%20USEurope%20-%20Q3%20June%202026.pdf#2"
+  },
+  {
+   "index": 26,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist falsch: Bereits am 2. Juni 2022 erteilte die CPUC Cruise die erste Genehmigung für einen fahrerlosen Robotaxi-Passagierdienst in San Francisco; Cruise durfte 30 Fahrzeuge ohne Sicherheitsfahrer einsetzen und Fahrgäste befördern.",
+   "source": "https://webproda.cpuc.ca.gov/news-and-updates/all-news/cpuc-issues-first-driverless-autonomous-vehicle-passenger-service-deployment-permit"
+  },
+  {
+   "index": 27,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Im Jahresrückblick des Podcasts vom 31.12.2022 wird die Prognose bestätigt: Der Lilium-Jet schaffte zwar den Vorwärtsflugschwenk, aber die 20-Kilometer-Marke war 2022 noch nicht ausgeflogen.",
+   "source": "https://doppelgaenger.ai/podcast/2022-12-31_210___Jahresr_c#3"
+  },
+  {
+   "index": 28,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Peloton-Aktie fiel von 35,76 USD Ende 2021 auf 7,94 USD Ende 2022 (rund -77,8 %) und halbierte sich damit 2022 mehr als erneut; die Prognose ist eingetroffen.",
+   "source": "https://www.digrin.com/stocks/detail/PTON/price#1"
+  },
+  {
+   "index": 29,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Tesla verlor 2022 rund 65,0 % und Meta rund 64,2 % an Börsenwert; beide Aktien erlebten einen schweren Einbruch, womit die Prognose eines schwierigen Jahres eingetroffen ist.",
+   "source": ""
+  },
+  {
+   "index": 30,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die acht genannten Short-Kandidaten (Veganz, Exasol, UiPath, C3 AI, Social Chain, Northern Data, Plug Power, Beyond Meat) fielen 2022 tatsächlich deutlich; Resolve ging 2022 jedoch nicht an die Börse, sodass die Bedingung „nach IPO negativ“ im Prognosezeitraum nicht eintrat.",
+   "source": "https://doppelgaenger.ai/podcast/2021-12-31_106___Predictio#8"
+  },
+  {
+   "index": 31,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple erreichte 2022 nur einen Höchststand von rund 3 Billionen US-Dollar und beendete das Jahr bei etwa 2,07 Billionen US-Dollar; die prognostizierten 4 Billionen wurden nicht erreicht.",
+   "target": 4,
+   "actual": 3,
+   "unit": "Billionen US-Dollar",
+   "source": ""
+  },
+  {
+   "index": 32,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Gemeint war offenbar Braze (NASDAQ: BRZE): Die Aktie verlor 2022 vom 31.12.2021 bis 30.12.2022 64,6 % (aus 10.000 $ wurden 3.535,51 $). Damit war Braze kein erfolgreicher Long-Kandidat für 2022.",
+   "source": "https://totalrealreturns.com/n/BRZE?start=2021-12-31&end=2022-12-30"
+  },
+  {
+   "index": 33,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Samsara-Aktie (IOT) verlor 2022 rund 55,8 % und schloss das Jahr bei 12,43 US-Dollar; damit war sie kein erfolgreicher Long-Kandidat für 2022.",
+   "source": "https://www.macrotrends.net/stocks/charts/IOT/samsara/stock-price-history#1"
+  },
+  {
+   "index": 34,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Beide Coins entwickelten sich 2022 stark negativ: Ethereum verlor rund 68 %, MobileCoin rund 91 %. Die als Long-Kandidaten genannten Werte stiegen also nicht, sondern fielen deutlich.",
+   "source": "https://doppelgaenger.ai/podcast/2022-12-31_210___Jahresr_c#3"
+  },
+  {
+   "index": 35,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Acast war 2022 kein Long-Kandidat: Die Aktie schloss 2021 bei 23,06 SEK und Ende 2022 bei 6,56 SEK, ein Rückgang von rund 71,6 % (Marktkapitalisierung -71,18 %).",
+   "source": "https://stockanalysis.com/quote/sto/ACAST/financials/ratios/"
+  },
+  {
+   "index": 36,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Pips beide Long-Ideen für 2022 verloren deutlich: ZipRecruiter rund 34 % und HeadHunter 69,89 % (Jahresschluss 15,03 US-Dollar; Nasdaq-Handel ab 28.02.2022 ausgesetzt). Damit trat keine der beiden positiven Erwartungen ein.",
+   "source": "https://www.macrotrends.net/stocks/charts/HHR/headhunter-group/stock-price-history"
+  },
+  {
+   "index": 37,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Alle fünf genannten Aktien verloren 2022 massiv an Wert: Okta ca. -67 %, CrowdStrike ca. -47 %, Zscaler ca. -60 %, SentinelOne ca. -70 % und Datadog ca. -56 %. Als Long-Kandidaten für 2022 haben sie damit nicht überzeugt.",
+   "source": "https://www.vcbacked.co/blog/down-rounds-vs-public-market-crash-2022#1"
+  },
+  {
+   "index": 38,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Ethereum und CRO waren 2022 keine erfolgreichen Long-Kandidaten: ETH verlor rund 68 %, CRO rund 90 % im Jahresvergleich.",
+   "source": "https://www.htx.com/feed/community/602312"
+  }
+ ],
+ "cost_usd": 0.27211,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:40:36.282653+00:00",
+  "prompt_cache_hit_tokens": 8329856,
+  "prompt_cache_miss_tokens": 949522,
+  "completion_tokens": 174481
+ }
+}

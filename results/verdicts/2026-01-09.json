@@ -1,0 +1,62 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "offen",
+   "reason": "Bis zum 22.12.2026 ist OpenAI nicht insolvent; laut Bericht vom 20.12.2026 hat das Unternehmen gerade 11 Mrd. Dollar zu einer Bewertung von 1,25 Billionen Dollar eingesammelt, und die Insolvenzwahrscheinlichkeit bis Ende 2027 wird mit 7% veranschlagt. Die Frist der Prognose endet jedoch erst am 31.12.2026.",
+   "source": "https://www.163.com/dy/article/LEKAJK2J05198NMR.html?clickfrom=w_tech"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Anthropic ging am 19.11.2026 mit rund 1,1 Billionen US-Dollar Bewertung an die Börse und erreichte am 18.12.2026 eine Marktkapitalisierung von etwa 2,1 Billionen US-Dollar – die 1-Billionen-Marke wurde 2026 also klar überschritten.",
+   "source": "https://www.morningstar.com/news/marketwatch/20261218392/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion#1"
+  },
+  {
+   "index": 2,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Anthropic hat 2026 einen Börsengang angekündigt und durchgeführt (IPO im November 2026), während OpenAI-CEO Sam Altman im September 2026 ausdrücklich sagte, dass OpenAI 2026 nicht an die Börse gehen werde; OpenAI bekräftigte lediglich allgemeine Pläne für einen späteren Börsengang.",
+   "source": "https://m.sohu.com/coo/zmtq/1103606121_260616?_trans_=000020_zgzx#1"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "SpaceX ist mit 1,79 Billionen Dollar Bewertung (4.12.2026) mehr wert als Tesla (1,62 Billionen Dollar) und hat xAI im Februar 2026 übernommen.",
+   "source": "https://www.investing.com/news/stock-market-news/factboxtesla-spacex-end-merger-talks-mapping-musks-vast-business-empire-5071283"
+  },
+  {
+   "index": 4,
+   "status": "offen",
+   "reason": "Die Frist bis zum 31.12.2031 ist noch nicht abgelaufen, daher ist die Prognose noch nicht entschieden. Aktuelle Daten vom 19.12.2026 zeigen Google TPU bei 25 % und Amazon Trainium bei 5 %, also noch keine vollständige Zielerreichung.",
+   "source": "https://www.amcompute.com/blog/ai-chip-market-share-2026"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Mistral AI ist laut PitchBook (Stand 8. Dezember 2026) weiterhin ein privates Unternehmen; ein Börsengang wurde 2026 nicht vollzogen.",
+   "source": ""
+  },
+  {
+   "index": 6,
+   "status": "offen",
+   "reason": "Stand 22.12.2026 ist die Social-Media-Abfrage bei ESTA weiterhin optional; die Ende 2025 vorgeschlagene Pflicht ist nicht finalisiert, und eine Pflicht zur Angabe von Chatbot-Accounts gibt es weder bei ESTA noch beim Visum. Da die Frist erst am 31.12.2026 endet und die Regelung nicht abgeschlossen ist, ist die Prognose noch offen.",
+   "source": "https://www.visaverge.com/visa/cbp-proposes-mobile-only-esta-applications-mandatory-social/"
+  },
+  {
+   "index": 8,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist widerlegt: Im Juli 2026 reichte Sony eine neue Klage gegen Udio ein, und die LA Times beschreibt einen „widening Hollywood fight over AI“, in dem Studios gegen Musik- und Medien-Startups klagen. Musikindustrie und Hollywood wehrten sich damit deutlich stärker als vorhergesagt.",
+   "source": "https://www.latimes.com/entertainment-arts/business/story/2026-07-21/sony-music-entertainment-files-new-lawsuit-against-ai-startup-udio"
+  }
+ ],
+ "cost_usd": 0.07057,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:37:45.657620+00:00",
+  "prompt_cache_hit_tokens": 466944,
+  "prompt_cache_miss_tokens": 138796,
+  "completion_tokens": 37726
+ }
+}

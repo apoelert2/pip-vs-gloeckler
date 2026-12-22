@@ -1,0 +1,49 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Shein ist 2026 mit rund 27 Mrd. US-Dollar bewertet, deutlich unter 100 Mrd., und die Prognose ist damit bereits jetzt erfüllt.",
+   "source": "https://de.statista.com/infografik/36562/bewertung-von-shein/"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "2025 verzeichnete der SaaS-M&A-Markt mit 2.698 Deals einen Rekord (+28 %), wobei die Mehrheit der kleinen Bootstrapped-Produkte von Solo-Gründern kam; übliche Bewertungen lagen bei 3,8–4,8x ARR bzw. 3,7–3,9x Nettoertrag. Damit ist die breite Tendenz zu vielen kleineren Bootstrap-Exits zu moderaten Bewertungen klar bestätigt.",
+   "source": "https://devbio.me/blogs/sell-saas-side-project"
+  },
+  {
+   "index": 2,
+   "status": "offen",
+   "reason": "Die Prognose bezieht sich auf eine mögliche Zusammenarbeit zwischen Lollipod und Passionfroot im Jahr 2023. Es gibt keine öffentlichen Ankündigungen oder Belege für eine solche Zusammenarbeit, daher ist die Aussage nicht überprüfbar.",
+   "source": "https://doppelgaenger.ai/podcast/2022-12-23_208___SBF__250m#4"
+  },
+  {
+   "index": 3,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Palantirs Umsatz ist 2023 nicht weggebrochen, sondern von 1,906 Mrd. USD (2022) auf 2,225 Mrd. USD gestiegen (+16,7 %). Die Prognose eines zusätzlichen Umsatzrückgangs wegen insolventer SPACs hat sich damit nicht bestätigt.",
+   "source": "https://investors.palantir.com/files/2024%20FY%20PLTR%2010-K.pdf#30"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Tesla steigerte 2023 den Umsatz zwar auf 96,8 Mrd. USD (2022: 81,5 Mrd.), doch der operative Gewinn fiel von 13,7 auf 8,9 Mrd. USD und die operative Marge von 16,8% auf 9,2%; der bereinigte Nettogewinn sank um 23%. Die Rabatte verbesserten die Ertragslage damit nicht, sondern belasteten sie deutlich.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Glöckler bestätigte in der Folge #275 vom 15. August 2023, dass sein SUV verkauft ist („Der SUV ist verkauft, Pip“). Damit hat sich die im Dezember 2022 geäußerte Prognose, er werde sein Auto irgendwann verkaufen, vor der Frist Ende 2025 erfüllt.",
+   "source": "https://doppelgaenger.ai/podcast/2023-08-15_275___Auto_Verk#1"
+  }
+ ],
+ "cost_usd": 0.04193,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:09:36.655624+00:00",
+  "prompt_cache_hit_tokens": 1015040,
+  "prompt_cache_miss_tokens": 133491,
+  "completion_tokens": 29130
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Der gefälschte Instagram-Account existierte laut Podcast-Transkript vom 26. Februar 2022 weiterhin; Pip sagte dort, dem Doppelgänger gehe es gut. Damit hat der Account den Januar 2022 überlebt.",
+   "source": "https://doppelgaenger.ai/podcast/2022-02-26_122________COGS#2"
+  },
+  {
+   "index": 1,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Elizabeth Holmes wurde am 18. November 2022 zu 135 Monaten (11 Jahre und 3 Monate) Haft verurteilt. Die Prognose von drei bis vier Jahren wurde damit deutlich verfehlt.",
+   "target": 4,
+   "actual": 11.25,
+   "unit": "Jahre",
+   "source": "https://www.justice.gov/usao-ndca/pr/elizabeth-holmes-sentenced-more-11-years-defrauding-theranos-investors-hundreds"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "PayPal verlor 2022 rund 63 % Börsenwert; das Umsatzwachstum sank auf 8 % und die aktiven Konten wuchsen nur um 2 %, während das Unternehmen selbst von nachlassendem E-Commerce-Wachstum sprach.",
+   "source": "https://www.morningstar.com/stocks/lts/0-r9-u/performance#1"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "PayPals Umsatz stieg 2020–2022 von 21,45 Mrd. auf 27,52 Mrd. USD, was einer Zwei-Jahres-Wachstumsrate (CAGR) von rund 13,2 % entspricht; 2019–2021 lag sie mit 17,77 Mrd. auf 25,37 Mrd. USD noch bei rund 19,5 %. Die Zwei-Jahres-Wachstumsrate ist 2022 also tatsächlich weiter gesunken.",
+   "source": "https://stockanalysis.com/stocks/pypl/revenue/#1"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "PayPal meldete für 2023 nur 8% Umsatzwachstum, 1% weniger Transaktionsmargendollar und 2% weniger aktive Konten (426 Mio.); die Q1-2024-Prognose lag nur noch bei rund 6,5–7% Wachstum.",
+   "source": "https://content-archive.fast-edgar.com/20240207/AP22622CZ22252Z2222F22YZRDIMN8828262/q423paypalearningsreleas.htm#1"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "PayPals Kurs-Umsatz-Verhältnis fiel Anfang Februar 2022 auf 5,79 (Marktkapitalisierung 146,884 Mrd. USD bei TTM-Umsatz 25,371 Mrd. USD) und erreichte damit die prognostizierte Spanne von fünf bis sieben Mal Umsatz; Ende 2021 lag es noch bei 8,73.",
+   "source": "https://www.financecharts.com/stocks/PYPL/value/ps-ratio-averages"
+  },
+  {
+   "index": 6,
+   "status": "offen",
+   "reason": "Die Frist bis 31.12.2027 ist am 22.12.2026 noch nicht abgelaufen; die im Januar 2022 gemachte Aussage („mindestens fünf Jahre, wahrscheinlich eine Dekade“) ist daher noch nicht abschließend überprüfbar. Zwar deuten die Umsatzzahlen 2025 (Visa 40,0 Mrd. USD, Mastercard 32,8 Mrd. USD) auf anhaltendes Wachstum hin, doch ein abschließendes Urteil ist erst nach 2027 möglich.",
+   "source": "https://doppelgaenger.ai/podcast/2022-01-04_107_Zinsen_vs__#4"
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "PayPal-Aktie verlor 2022 rund 62 % und damit fast zwei Drittel ihres Werts; es war das schlechteste Jahr seit der Abspaltung von eBay 2015. Das bestätigt die Prognose eines schweren Jahres klar.",
+   "source": "https://www.marketwatch.com/story/after-its-worst-year-yet-paypal-stock-is-now-a-buy-says-analyst-11672770594?guid=%7B20C06575-04D4-B545-7174-7C488A464708%7D&rss=1&siteid=rss#1"
+  },
+  {
+   "index": 8,
+   "status": "eingetroffen",
+   "reason": "PayPal fiel 2022 um 62,2 %, während der S&P 500 nur um 18,2 % nachgab – PayPal blieb damit klar hinter dem Gesamtmarkt zurück.",
+   "source": "https://portfolioslab.com/tools/stock-comparison/PYPL/SPY#1"
+  },
+  {
+   "index": 9,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "Zum 31.12.2022 erreichte Dynatrace ein Adjusted ARR-Wachstum von 29 % (constant currency 28 %; Umsatz constant currency 29 % im Schlussquartal) und lag damit unter der Prognose von über 30 %.",
+   "target": 30,
+   "actual": 29,
+   "unit": "%",
+   "source": "https://ir.dynatrace.com/news-events/press-releases/detail/279/dynatrace-reports-third-quarter-of-fiscal-year-2023-financial-results#1"
+  },
+  {
+   "index": 10,
+   "status": "eingetroffen",
+   "reason": "Dynatrace' ARR-Wachstum sank im Kalenderjahr 2022 von 37% im Q1 auf 29% im Q3 und Q4, das Wachstum ist also wie prognostiziert etwas eingeknickt.",
+   "source": "https://ir.dynatrace.com/sec-filings/all-sec-filings/content/0001773383-22-000121/0001773383-22-000121.pdf#6"
+  }
+ ],
+ "cost_usd": 0.0586,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:08:06.295285+00:00",
+  "prompt_cache_hit_tokens": 403968,
+  "prompt_cache_miss_tokens": 144385,
+  "completion_tokens": 30503
+ }
+}

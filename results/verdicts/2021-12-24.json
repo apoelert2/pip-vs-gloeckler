@@ -1,0 +1,87 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Zwischen dem 24.12.2021 (BTC-Schlusskurs rund 50.822 USD) und dem 31.12.2021 (rund 46.306 USD) fiel Bitcoin um etwa 8,9 %; ein Jahresend-Anstieg blieb aus. Damit ist die erhoffte kleine Krypto-Jahresend-Rallye nicht eingetreten.",
+   "source": "https://www.coinglass.com/de/currencies/BTC/historical-data/2021#1"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Das Venture Digital Blast/Streamblast mit Knossi und prominenten Investoren erhielt im Dezember 2021 eine siebenstellige Seed-Finanzierung und produzierte 2022 mehrere Shows auf Twitch, darunter die zweite Staffel von ShowYourTalent mit Community-Voting.",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis zum 31.12.2023 gab es kein US-weites TikTok-Verbot; TikTok blieb für normale Nutzer in den USA verfügbar. Zwar wurde 2023 ein bundesstaatliches Verbot für Regierungsgeräte erlassen und Montana verbot TikTok, doch das Montana-Gesetz wurde im November 2023 vor Inkrafttreten gerichtlich blockiert.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "Indiens nominales BIP lag 2022 laut Weltbank bei rund 3,353 Billionen US-Dollar und damit vor dem Vereinigten Königreich mit rund 3,089 Billionen US-Dollar; Indien war 2022 die fünftgrößte Volkswirtschaft.",
+   "source": "https://databank.worldbank.org/embed/gdp/id/1cfe7472#1"
+  },
+  {
+   "index": 4,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Laut IWF-Daten vom April 2026 lag Indien 2025 mit rund 3,92 Billionen US-Dollar auf Rang 6, hinter Japan (4,44 Billionen) und Deutschland (4,7 Billionen). Indien wurde damit nicht drittgrößte Volkswirtschaft und überholte auch Deutschland und Japan nicht.",
+   "source": "https://www.businessworld.in/article/a-falling-rupee-nudges-india-down-in-imf-s-global-gdp-list-602530"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Shopee zog sich 2022 aus Indien, Frankreich, Spanien und Argentinien komplett zurück und stellte in Mexiko, Kolumbien und Chile die lokalen Betriebe ein; nur Brasilien und Polen blieben als lokale Expansionsmärkte. Damit blieben von neun Expansionsmärkten noch fünf zumindest im Cross-Border-Modell aktiv – etwa die Hälfte – und der Rückzug aus einigen Ländern war klar eingetreten.",
+   "source": "https://marketing4ecommerce.net/que-es-shopee-espana/"
+  },
+  {
+   "index": 6,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Dorsey war 2022 klar auf Bitcoin fokussiert und verteidigte Bitcoin unter anderem beim Mining. Web3 lehnte er jedoch als VC-dominiert ab und startete im Juni 2022 mit Web5 stattdessen eine Bitcoin-basierte Gegenalternative.",
+   "source": "https://gizmodo.com/jack-dorsey-Web3-Web5-bitcoin-crypto-twitter-1849047553#1"
+  },
+  {
+   "index": 7,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Similarweb erreichte in den drei Quartalen 2022 nicht die Rule-of-40-Schwelle: Selbst im besten Quartal Q3 2022 lag der Wert mit 41 % Umsatzwachstum und -27 % Non-GAAP-Operativmarge bei rund 14 Punkten und damit deutlich unter 40.",
+   "target": 40,
+   "actual": 14,
+   "unit": "Rule-of-40-Punkte",
+   "source": "https://ir.similarweb.com/news-events/press-releases/detail/68/similarweb-announces-strong-third-quarter-2022-results"
+  },
+  {
+   "index": 8,
+   "status": "eingetroffen",
+   "reason": "Similarweb und Semrush haben das Geschäftsjahr 2025 operativ abgeschlossen (Similarweb 282,6 Mio. USD, Semrush 443,6 Mio. USD Umsatz); Semrushs Adobe-Übernahme war erst für das erste Halbjahr 2026 vorgesehen.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1831840/000162828026013251/semrush8-kexhibit991q42025.htm"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "Getir verbuchte laut Jahresabschluss für 2022 einen Verlust von 1,1 Milliarden Euro und erfüllt damit die Alternative „weiter massiv Geld verbrennen“ klar. Der spätere Rückzug aus US/UK/Europa im Jahr 2024 ist für die Frist Ende 2022 nicht entscheidend.",
+   "source": "https://www.nrc.nl/nieuws/2024/10/07/de-flitsbezorgers-van-getir-verbrandden-11-miljard-euro-binnen-een-jaar-hoe-doe-je-dat-a4868410"
+  },
+  {
+   "index": 10,
+   "status": "eingetroffen",
+   "reason": "GoPuffs Europa-Expansion basierte auf den Übernahmen von Dija und Fancy, nicht auf organischem Wachstum; in Spanien, wo GoPuff im Februar 2022 startete, kündigte es im August 2022 den Rückzug an (rund 180 Mitarbeiter, fünf Dark Stores).",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.1424,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:04:53.651676+00:00",
+  "prompt_cache_hit_tokens": 3100800,
+  "prompt_cache_miss_tokens": 340977,
+  "completion_tokens": 66156
+ }
+}

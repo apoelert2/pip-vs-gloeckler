@@ -1,0 +1,40 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Webflow hat im April 2025 eine Venture-Runde abgeschlossen (laut Crustdata 400.000 US-Dollar) und damit die auf 2024/2025 gerichtete Prognose innerhalb der Frist erfüllt.",
+   "source": "https://profiles.crustdata.com/company/webflow"
+  },
+  {
+   "index": 1,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Spotify hat die Kommentarfunktion am 9. Juli 2024 global ausgerollt und Ende 2024 offiziell einen 88%-Anstieg bei Video-Podcast-Nutzern sowie über 300.000 Video-Podcasts gemeldet; Kommentare würden die Creator-Fan-Bindung befeuern. Das Feature wurde damit 2024 klar stärker promotet.",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis Ende 2024 ist keines der genannten Ereignisse eingetreten: Beyond Meat und Oatly blieben eigenständig börsennotiert; ein Artikel vom 5.12.2025 führt beide weiterhin als eigenständige Unternehmen (Beyond Meat 1,25 USD, Oatly 12,34 USD) und beschreibt Insolvenz oder Übernahme nur als künftiges Szenario.",
+   "source": "https://www.cash.ch/news/top-news/vom-hype-zum-hartetest-haben-vegane-aktien-noch-turnaround-potenzial-887945"
+  },
+  {
+   "index": 3,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Temu belastete 2024 vor allem Dollar General: Die Aktie fiel um 29 %, die Jahresprognose wurde gesenkt und Temu als Belastungsfaktor genannt. Die deutschen Beispiele hielten dagegen weitgehend stand – NKD steigerte den Umsatz 2024 um 5 % auf 850 Mio. Euro.",
+   "source": "https://www.theglobeandmail.com/business/international-business/article-dollar-general-shares-fall-as-retailer-cuts-annual-forecasts-on-weaker/#1"
+  }
+ ],
+ "cost_usd": 0.10099,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:18:59.833514+00:00",
+  "prompt_cache_hit_tokens": 1876352,
+  "prompt_cache_miss_tokens": 148224,
+  "completion_tokens": 31271
+ }
+}

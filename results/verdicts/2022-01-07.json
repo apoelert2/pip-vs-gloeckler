@@ -1,0 +1,106 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Die Börsenkorrektur 2022 blieb deutlich milder als die Dotcom-Blase: Der S&P 500 verlor im Jahr 2022 rund 19,4 % und die Nasdaq rund 33,1 %, während im Dotcom-Crash der S&P 500 etwa 49 % und die Nasdaq etwa 78 % einbüßten.",
+   "source": ""
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Der tech-lastige Nasdaq fiel 2022 um 33,1 % und verzeichnete damit den größten Jahresverlust seit 2008; auch große Tech-Werte brachen deutlich ein, etwa Apple, Microsoft und Nvidia um 28–66 %. Ein ausschließlich auf Tech-Aktien ausgerichtetes Portfolio erlebte 2022 somit klar ein schweres Börsenjahr.",
+   "source": "https://www.reuters.com/5f374b32b07b/markets/us/futures-slip-last-trading-day-torrid-year-2022-12-30/"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Pip sagte am 7.1.2022, in den nächsten fünf Jahren werde es ein bis zwei schwere Börsenjahre geben. 2022 war mit einem S&P-500-Jahresverlust von 19,4 % klar ein schweres Börsenjahr; 2023 (+24,2 %), 2024 (+23,3 %), 2025 (+16,4 %) und 2026 (per 21.12.2026 rund +7,4 %) blieben dagegen positiv, sodass es genau ein schweres Jahr war – innerhalb der genannten Spanne von ein bis zwei.",
+   "source": "https://www.macrotrends.net/2526/sp-500-historical-annual-returns"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "dLocal meldete für Q1 2022 einen Umsatz von 87,5 Mio. US-Dollar, ein Plus von 117 % gegenüber 40,3 Mio. US-Dollar im Vorjahresquartal. Damit lag das Wachstum im nächsten Quartal klar über 100 %.",
+   "source": "https://investor.dlocal.com/news-releases/news-release-details/dlocal-limited-reports-2022-first-quarter-financial-results#1"
+  },
+  {
+   "index": 4,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Gemeint war OpenSeas Handelsvolumen: prognostiziert waren etwa 30 Milliarden US-Dollar für 2022, DappRadar beziffert das tatsächliche Volumen jedoch auf 18,7 Milliarden US-Dollar. Damit wurde das Ziel deutlich um mehr als 20 % verfehlt.",
+   "target": 30,
+   "actual": 18.7,
+   "unit": "Milliarden US-Dollar",
+   "source": "https://www.blocktempo.com/dapp-industry-report-2022-by-dappradar/#1"
+  },
+  {
+   "index": 5,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "OpenSea behielt 2022 die Transaktions-Take-Rate von 2,5%; der Jahresumsatz von 528 Mio. USD bei rund 21 Mrd. USD Handelsvolumen entspricht etwa 2,5% und lag damit klar unter der Richtung 10%.",
+   "target": 10,
+   "actual": 2.5,
+   "unit": "Prozent",
+   "source": "https://research.binance.com/static/pdf/A-Guide-to-Fundamental-Analysis-in-Crypto.pdf#2"
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Im Kontext der Folge ging es um Teslas Robotaxi-Versprechen, nicht um Robotaxis insgesamt: Tesla hatte bis zum 7.1.2024 keine behördliche Lizenz für fahrerlose Robotaxis, während Waymo und Cruise in den USA bereits Genehmigungen hatten. Die konkrete Tesla-Prognose traf damit ein.",
+   "source": "https://www.focus.de/auto/elektroauto/news/keiner-hat-sie-erkannt-teslas-robotaxi-faehrt-wohl-schon-seit-jahresanfang_id_260432382.html"
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: Tesla verlor 2022 rund 65–70 % an Börsenwert, doch die privaten Tesla-Fans kauften laut Vanda Research auf Rekordniveau weiter (in sechs Monaten mehr als in den 60 Monaten zuvor), während institutionelle Investoren und große Fonds ihre Bestände abbauten.",
+   "source": "https://www.fortune.com/2022/12/29/tesla-elon-musk-wall-street-sellers-paradise-retail-investors-ignore-bearish-signals-and-pile-into-stock-at-record-pace/"
+  },
+  {
+   "index": 8,
+   "status": "eingetroffen",
+   "reason": "Affirm setzte den Abwärtstrend 2022 fort: Die Aktie lag am 8.11.2022 bereits 84 % im Jahresminus (rund 90 % in zwölf Monaten), und das Unternehmen verfehlte an diesem Tag die EPS-Erwartung (0,86 USD Verlust je Aktie statt 0,82 USD).",
+   "source": "https://apnews.com/article/earnings-9a7f2acb8d6ac770659d63bcb1d8673c"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "Klarna ging bis zum 31.03.2022 nicht an die Börse; der für 2022 erwartete IPO wurde verschoben, und CEO Siemiatkowski sagte im Mai 2022 sogar, es gebe für dieses Jahr keine Börsenpläne.",
+   "source": "https://uk.finance.yahoo.com/news/klarna-talks-investors-raise-more-142151750.html"
+  },
+  {
+   "index": 10,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist falsch: Der Google-Apple-Suchdeal bestand am Stichtag 7. Januar 2024 weiterhin. Die 2016 geschlossene ISA wurde 2021 bis 2026 verlängert und macht Google auf Apple-Geräten zur Standardsuche in Safari.",
+   "source": "https://decisions.ct-tc.gc.ca/ct-tc/cdo/fr/item/521580/index.do?alternatelocale=fr&iframe=true#3"
+  },
+  {
+   "index": 11,
+   "status": "eingetroffen",
+   "reason": "Das Bundeskartellamt hat Meta/Facebook bereits am 2. Mai 2022, Amazon am 5. Juli 2022 und Apple am 3. April 2023 als Unternehmen mit überragender marktübergreifender Bedeutung für den Wettbewerb eingestuft – alle drei also fristgerecht bis Ende 2023.",
+   "source": "https://www.bundeskartellamt.de/SharedDocs/Publikation/DE/Downloads/Liste_Verfahren_Digitalkonzerne.pdf?__blob=publicationFile&v=9"
+  },
+  {
+   "index": 12,
+   "status": "eingetroffen",
+   "reason": "Apple hat 2022 tatsächlich verstärkt nach Search-Entwicklern gesucht: Im Februar 2022 wurde eine Stelle als 'Software Engineer [Search]' ausgeschrieben, im Mai 2022 folgte ein LinkedIn-Post für einen 'Senior Search Applied Research Engineer', und im August 2022 berichtete Hindustan Times, dass Apple Stellenangebote für Suchingenieure veröffentlicht hat.",
+   "source": "https://tech.hindustantimes.com/tech/news/apple-may-soon-take-on-google-with-its-own-search-engine-71598675246636.html"
+  },
+  {
+   "index": 13,
+   "status": "offen",
+   "reason": "Die Prognose wird am Zehnjahreswert im Januar 2032 gemessen; diese Frist ist am 22.12.2026 noch nicht abgelaufen. Zwar hat sich die Cloudflare-Aktie vom Niveau um 107 USD Anfang 2022 auf rund 398 USD mehr als verdreifacht, doch der endgültige Wert für 2032 steht noch aus.",
+   "source": "https://doppelgaenger-orakel.com/p/2022-01-07_108_SEA___Dloca--8#1"
+  }
+ ],
+ "cost_usd": 0.1249,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:08:58.976488+00:00",
+  "prompt_cache_hit_tokens": 2217216,
+  "prompt_cache_miss_tokens": 316855,
+  "completion_tokens": 51917
+ }
+}

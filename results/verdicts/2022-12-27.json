@@ -1,0 +1,38 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Twitter wurde im Juli 2023 lediglich in X umbenannt; die Plattform existierte Ende 2023 weiterhin und war aktiv. Die Prognose, dass es Ende 2023 kein Twitter mehr gebe, ist damit nicht eingetroffen.",
+   "source": ""
+  },
+  {
+   "index": 1,
+   "status": "offen",
+   "reason": "Die Prognose bezieht sich auf 2030 (Frist 2032) und ist am 22.12.2026 noch nicht entschieden. HP lag 2025 mit 20,45 Mrd. USD Börsenwert unter Ende 2022 (26,39 Mrd. USD), erreichte bis November 2026 aber wieder 27,65 Mrd. USD, weshalb die Entwicklung bis 2030/2032 offenbleibt.",
+   "source": "https://stockanalysis.com/stocks/hpq/market-cap/"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Rheinmetall fiel 2025 selbst auf dem Jahrestief von 593,20 € nicht auf das alte Niveau zurück; Ende 2025 stand die Aktie bei 1.553,50 €, verglichen mit 83,60 € Tief 2022 bzw. 76,28 € Tief 2021. Die Prognose ist damit klar eingetreten.",
+   "source": "https://tradersunion.com/currencies/price-history/rhm-eur/#1"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "2023 wurde Twitter/X laut GLAAD als einzige Plattform schlechter bewertet und mit 33 % gegenüber 61 % bei Facebook als gefährlichste Plattform für LGBTQ-Nutzer eingestuft. Damit war Twitter/X in diesem zentralen Sicherheitsmaß schlechter als Facebook.",
+   "source": "https://glaad.org/releases/glaads-third-annual-social-media-safety-index-shows-all-five-major-social-media-platforms-fail-on-lgbtq-safety/page/158/"
+  }
+ ],
+ "cost_usd": 0.03514,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:10:31.405893+00:00",
+  "prompt_cache_hit_tokens": 671360,
+  "prompt_cache_miss_tokens": 80948,
+  "completion_tokens": 16524
+ }
+}

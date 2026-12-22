@@ -1,0 +1,51 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist bis 31.12.2026 läuft noch; bislang ist kein Trump-geführter Versuch belegt, den US-TikTok-Zwangsverkauf in zwei bis drei westlichen Ländern durchzusetzen. Deutschland und Österreich verfolgen zwar einen ähnlichen Ansatz, aber auf eigene Initiative.",
+   "source": ""
+  },
+  {
+   "index": 1,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "TikTok verlor 2026 in den USA an Reichweite und Nutzungszeit (US-Ad-Reach -2,1 % Ende 2025–Ende 2026; 52→50 Min./Tag), aber die Nutzerbasis blieb laut Pew mit 37 % der US-Erwachsenen flach; eine Abwanderung zu UpScrolled/RedNote war nur begrenzt und temporär. Ein klarer Marktanteilsverlust ist damit nicht durchgehend belegt.",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "offen",
+   "reason": "Die Frist für die Aussage über 2027 endet erst am 31.12.2027 und ist daher noch nicht entschieden. Für 2026 stützen Q3-Zahlen die Tendenz: Uber meldete 10,8 Mio. monatlich aktive Fahrer, ein Plus von 14,9 % gegenüber 9,4 Mio. im Vorjahr.",
+   "source": "https://de.investing.com/news/transcripts/uber-auf-morgan-stanleykonferenz-wachstum-avoffensive-und-kapitaldisziplin-93CH-3774515"
+  },
+  {
+   "index": 3,
+   "status": "offen",
+   "reason": "Die Frist endet erst am 31.12.2030; aktuell (2026) machen autonome Fahrten bei Uber weniger als 0,5 % des Tripvolumens aus, und CEO Khosrowshahi erwartet eine Mehrheit autonomer Fahrten erst in 15–20 Jahren. Der Kipppunkt bis 2030 ist damit weder eingetreten noch widerlegt.",
+   "source": "https://au.finance.yahoo.com/news/uber-uber-economic-moat-survive-211144999.html"
+  },
+  {
+   "index": 4,
+   "status": "offen",
+   "reason": "Bis 2026 zeigen Berichte, dass Big-Tech-Unternehmen wie Meta ihre 2030-Netto-Null-Ziele wegen des KI-Ausbaus überdenken und die Emissionen stark gestiegen sind, aber die Frist für die 2035-Ziele ist noch nicht abgelaufen und keine Firma hat offiziell bestätigt, dass sie die 2035-Ziele verfehlen wird.",
+   "source": "https://www.afp.com/en/meta-says-reevaluating-2030-net-zero-target-amid-ai-buildout"
+  },
+  {
+   "index": 5,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Patriot Games 2026 fanden vom 9. bis 11. August 2026 an der SPIRE Academy in Geneva, Ohio, statt und wurden auf ESPN sowie ABC (Disney) übertragen – nicht im UFC-/Paramount-/Ellison-Umfeld.",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.14144,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:30:23.443037+00:00",
+  "prompt_cache_hit_tokens": 1961984,
+  "prompt_cache_miss_tokens": 208196,
+  "completion_tokens": 28868
+ }
+}

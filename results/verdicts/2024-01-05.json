@@ -1,0 +1,132 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Zu Beginn 2024 lag der Newsletter bei rund 5.500 Abonnent:innen; am 8. Juli 2024 nannte der Newsletter selbst bereits 15.040 Abonnent:innen, und Anfang Januar 2025 waren es rund 16.500–16.600. Die fünfstellige Marke wurde damit klar im Jahr 2024 erreicht.",
+   "source": "https://doppelgaenger.beehiiv.com/p/kw28"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Laut IAB/PwC stieg der US-Search-Werbeumsatz 2025 um 11 % auf 114,2 Mrd. USD und blieb größter Digitalwerbekanal; das first-party-data-getriebene Commerce-Media-Segment wuchs um 18 % auf 63,4 Mrd. USD. Das stützt die prognostizierte Verlagerung zu Search und First-Party-Data-Anbietern.",
+   "source": "https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/"
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Google kündigte im April 2025 das Ende der Privacy-Sandbox-Umstellung an; die CMA beendete ihren seit 2021 laufenden Privacy-Sandbox-Fall am 17. Oktober 2025 durch Aufhebung der Commitments. Neue Wettbewerbsklagen von Regulatoren wegen der Privacy Sandbox gab es 2025 nicht.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "offen",
+   "reason": "Die Frist (Ende 2029) ist noch nicht abgelaufen. Perplexity ist 2026 allerdings weiterhin stark gewachsen (35 Mrd. USD Bewertung, über 1 Mrd. USD annualisierter Umsatz), sodass die Prognose derzeit eher nicht zutrifft; endgültig entschieden ist sie erst 2029.",
+   "source": "https://techfundingnews.com/perplexity-closes-round-at-35b-valuation-with-nvidia-backing-as-ai-search-turns-to-enterprise-agents/"
+  },
+  {
+   "index": 4,
+   "status": "offen",
+   "reason": "Die Prognose bezieht sich auf das Jahr 2029; die Frist ist noch nicht abgelaufen. Zwar ist Google weiterhin stark, aber ob 2029 ein Startup oder Google führt, ist noch nicht entschieden.",
+   "source": "https://doppelgaenger.ai/podcast/2024-01-05_316_Warum_zerst#3"
+  },
+  {
+   "index": 5,
+   "status": "offen",
+   "reason": "Die Prognose hat eine Frist bis Ende 2029; da heute erst der 22.12.2026 ist, läuft der Zeitraum noch und die langfristige Entwicklung ist nicht abschließend entschieden, auch wenn es 2026 bereits viele alternative Suchmaschinen gibt.",
+   "source": "https://doppelgaenger.ai/podcast/2024-01-05_316_Warum_zerst#3"
+  },
+  {
+   "index": 6,
+   "status": "offen",
+   "reason": "Die Frist endet erst Ende 2029 und ist damit noch nicht abgelaufen; aktuell liegt der Zweitplatzierte Bing im September 2026 laut StatCounter bei 5,29 % und damit unter 10 %, die Prognose ist aber noch nicht endgültig entschieden.",
+   "source": ""
+  },
+  {
+   "index": 7,
+   "status": "offen",
+   "reason": "Die Frist endet erst am 31.12.2029 und ist am 22.12.2026 noch nicht abgelaufen. Aktuell (September 2026) ist Bing mit 5,29 % weltweit weiterhin die Nummer zwei hinter Google (89,94 %), die Prognose ist daher noch offen.",
+   "source": "https://exposureninja.com/blog/search-engine-market-share/"
+  },
+  {
+   "index": 8,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis Ende 2025 war das klassische Modelbusiness nicht praktisch obsolet: Der globale Modelmarkt wurde 2025 auf 13,3 Mrd. USD geschätzt, und Wilhelmina International meldete für Q1 2025 ein Umsatzplus von 10,9 % auf 4,63 Mio. USD. Generative KI verdrängt zwar Teile der E-Commerce-Fotografie, ersetzt menschliche Models aber nicht flächendeckend.",
+   "source": "https://dcf-model.com/es/products/whlm-pestel-analysis?pr_prod_strat=e5_desc&pr_rec_id=22878069e&pr_rec_pid=8292020977813&pr_ref_pid=8291804250261&pr_seq=uniform#1"
+  },
+  {
+   "index": 9,
+   "status": "offen",
+   "reason": "Die Frist Ende 2029 ist am 22.12.2026 noch nicht abgelaufen; aktuell gibt es KI-gestützte virtuelle Anproben bei einzelnen Händlern, aber noch nicht flächendeckend für das gesamte Online-Sortiment.",
+   "source": "https://www.euroshop.de/de/media-news/euroshopmag/retail-technology/visuelle-ki-handel-personalisierung-strategien#1"
+  },
+  {
+   "index": 10,
+   "status": "eingetroffen",
+   "reason": "Chinesische Plattformen wie Dewu (AR-Try-on 2020) und Alibaba (AI-Try-on-App „Lookie“, Aug. 2025) führten virtuelle Anproben deutlich früher ein als westliche Anbieter wie Zara (Dez. 2025), womit China zuerst kam.",
+   "source": "https://jingdaily.com/posts/how-china-is-building-the-future-of-ai-powered-retail?POSTS%5Bpage%5D=1#1"
+  },
+  {
+   "index": 11,
+   "status": "offen",
+   "reason": "Die Frist läuft erst bis Ende 2029, ist also am 22.12.2026 noch nicht abgelaufen. Zudem zeigt eine internationale Studie vom 30.06.2026, dass von 228 untersuchten Influencern erst 15 % synthetische KI-Charaktere waren und 85 % echte Personen – die vollständige Synthetisierung ist damit bislang nicht eingetreten, aber noch nicht endgültig entschieden.",
+   "source": "https://www.dsca.gob.es/en/comunicacion/notas-prensa/analisis-internacional-detecta-que-cuatro-cada-cinco-influencers-no#show-block-menusecundario#1"
+  },
+  {
+   "index": 12,
+   "status": "offen",
+   "reason": "Die Prognose gilt erst für Ende 2029; am 22.12.2026 ist diese Frist noch nicht erreicht. Branchenberichte von 2026 zeigen zwar sinkende Buchungen und wachsenden KI-Einsatz, belegen aber noch kein Schrumpfen auf wenige Dutzend bis Hundert Menschen weltweit.",
+   "source": ""
+  },
+  {
+   "index": 13,
+   "status": "eingetroffen",
+   "reason": "Eine 2025 veröffentlichte Studie mit über 20.000 europäischen VC-Deals (2000–2018) findet, dass öffentliche VC-Investoren konsistent schlechter performen als rein private. Das stützt die Prognose einer im Schnitt schlechteren Performance semistaatlicher Fonds gegenüber privaten Top-VCs.",
+   "source": "https://www.sciencedirect.com/science/article/abs/pii/S004873332500099X"
+  },
+  {
+   "index": 14,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist falsch: Laut NHTSA sanken die Verkehrstoten in den USA 2025 auf 36.640 – ein Rückgang von 6,7 % gegenüber 2024 –, obwohl die Fahrleistung um etwa 0,9 % zunahm.",
+   "source": "https://www.nhtsa.gov/press-releases/traffic-deaths-2025-early-estimates-2024-annual"
+  },
+  {
+   "index": 15,
+   "status": "offen",
+   "reason": "Die Frist (Ende 2030) ist noch nicht erreicht; 2025 wurden in den USA laut NHTSA schätzungsweise 36.640 Verkehrstote registriert, weit über 10.000. Damit ist die Prognose derzeit weder eingetroffen noch endgültig widerlegt.",
+   "source": "https://www.nhtsa.gov/press-releases/traffic-deaths-2025-early-estimates-2024-annual"
+  },
+  {
+   "index": 16,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Laut Digital i waren Ende Q4 2024 88 % der Prime-Video-Abonnenten im werbefinanzierten Tarif und damit nur rund 12 % werbefrei. Das Ziel von mindestens einem Drittel (33,33 %) wurde klar verfehlt.",
+   "target": 33.33,
+   "actual": 12,
+   "unit": "%",
+   "source": ""
+  },
+  {
+   "index": 17,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist (Ende 2029) ist noch nicht abgelaufen; Stand Dezember 2026 hat Amazon Leo (früher Kuiper) noch keine kommerziellen Kunden und der Dienst ist noch nicht gestartet, daher ist die Prognose noch offen.",
+   "target": 100000000,
+   "actual": 0,
+   "unit": "Kunden",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.17791,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:23:05.676221+00:00",
+  "prompt_cache_hit_tokens": 2873856,
+  "prompt_cache_miss_tokens": 415157,
+  "completion_tokens": 71013
+ }
+}

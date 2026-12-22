@@ -1,0 +1,300 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "falsch",
+   "near_miss": true,
+   "reason": "Pip sagte für Ende 2025 25.000 Newsletter-Abonnenten voraus; im Jahresrückblick vom 31.12.2025 sagte er selbst, es seien nur 22.000 geworden. Damit wurde das konkrete Ziel verfehlt, aber 88 % erreicht.",
+   "target": 25000,
+   "actual": 22000,
+   "unit": "Abonnenten",
+   "source": "https://doppelgaenger.ai/podcast/2025-12-31_Jahresr_ckblick#4"
+  },
+  {
+   "index": 1,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "OpenAI schloss am 31.03.2025 eine 40-Mrd.-USD-Runde bei 300 Mrd. USD post-money ab und lag damit weit über der prognostizierten Obergrenze von 150/160 Mrd. USD; im Oktober 2025 folgte sogar ein Aktienverkauf bei 500 Mrd. USD.",
+   "target": 160,
+   "actual": 300,
+   "unit": "Mrd. USD",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist nicht eingetreten: ChatGPT hatte im Oktober 2025 mehr als 700 Mio. wöchentliche Nutzer und über 50 Mio. Nutzer auf WhatsApp; Meta AI entzog OpenAI also nicht massiv B2C-Nutzer, sondern Meta kündigte an, konkurrierende KI-Chatbots ab 15.01.2026 von WhatsApp auszuschließen.",
+   "source": "https://tech.yahoo.com/ai/chatgpt/articles/50m-people-chatgpt-whatsapp-heres-102809791.html#1"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "Ab 1. Juli 2025 rechnet Meta bei der WhatsApp Business Platform pro zugestellter Nachricht ab; in Indien kostet jede Marketingnachricht 0,78 Rupien statt eines Pauschalbetrags für ein 24-Stunden-Gespräch, was laut Experten zu deutlich höheren Monatsrechnungen führt.",
+   "source": ""
+  },
+  {
+   "index": 4,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Microsoft war 2025 mit +15,7 % nicht die schlechteste Mag-7-Aktie: Amazon (+6,0 %) und Apple (+8,2 %) schnitten schlechter ab. Die Prognose eines schlechtesten Mag-7-Werts traf damit nicht ein.",
+   "source": "https://www.doppelgaenger.io/predictions-2025/#1"
+  },
+  {
+   "index": 5,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Microsofts Microsoft-365-Commercial-Cloud-Umsatz wuchs im Geschäftsjahr 2025 um 15 % (Produkte und Cloud zusammen um 14 %); auch die Quartalsraten 2025 lagen mit 12–18 % klar zweistellig. Ein erstmalig einstelliges Wachstum ist damit nicht eingetreten.",
+   "source": "https://www.microsoft.com/investor/reports/ar25/index.html#4"
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "reason": "Klarna ging im September 2025 zu 40 USD an die Börse, machte 2025 einen Verlust von 273 Mio. USD und die Aktie notierte sechs Monate später rund 67 % unter dem Ausgabepreis; auch die KI-Effizienzversprechen zahlten sich für Anleger nicht wie dargestellt aus.",
+   "source": "https://www.cityam.com/buy-now-sell-off-later-where-did-klarnas-ipo-go-wrong/"
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "Die offizielle Predictions-2025-Bilanz des Podcasts markiert die Aussage als „✓ Eingetreten“ und nennt sie „den größten Head Fake des Jahres“; der Jahresrückblick #523 vom 31.12.2025 spricht vom „weitgehend ausgebliebenen Agentic Web“. Objektiv stützt dies, dass laut Deloitte (10.12.2025) nur 11 % der Organisationen agentische Systeme in Produktion hatten und Gartner (25.06.2025) über 40 % der Agentic-AI-Projekte von Abbruch bedroht sah.",
+   "source": "https://www.doppelgaenger.io/predictions-2025/#1"
+  },
+  {
+   "index": 8,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die Bildschirmnutzung ist 2025 zurückgegangen (z. B. tägliche Smartphone-Nutzung in Österreich von 221 auf 190 Minuten), aber die Smartphone-Verkäufe in der westlichen Welt sind nicht eindeutig zurückgegangen: Europa verzeichnete ein Minus von 1 %, während die USA ein leichtes Plus zeigten.",
+   "source": "https://www.afp.com/en/infos/omdia-apple-and-honor-claim-record-market-shares-europes-smartphone-shipment-dips-1-2025#1"
+  },
+  {
+   "index": 9,
+   "status": "offen",
+   "reason": "Die Frist läuft noch bis zum 31.12.2029; im ersten Halbjahr 2026 sanken die Verkäufe von Onyx-E-Ink-Geräten um 4,7 %, und 79 % der Erwachsenen in China lasen 2025 auf Smartphones – ein iPhone-Moment oder ein etabliertes E-Ink-Statusprodukt ist bislang nicht belegt.",
+   "source": ""
+  },
+  {
+   "index": 10,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist nicht eingetreten: Apple verzeichnete 2025 in China kein Einbruchsszenario wie die deutschen Autobauer, sondern ein starkes Q4 2025 mit 16 Mio. verkauften iPhones, einem Umsatzplus von 38 % und Platz 1 in diesem Quartal. Für das Gesamtjahr lag Apple mit 16,2 % Marktanteil nur knapp hinter Huawei (16,4 %).",
+   "source": "https://news.cgtn.com/news/2026-01-30/Apple-reports-its-strongest-iPhone-quarter-on-record-in-China-1Kms96Oquju/p.html#1"
+  },
+  {
+   "index": 11,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bis zur Frist am 31.12.2025 kam es zu keiner Apple-Übernahme von Snap; Snap blieb eigenständig, und Evan Spiegel wird im 10-K für das Geschäftsjahr 2025 weiterhin als Co-Founder, CEO und Director geführt.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/snap-20251231.htm#23"
+  },
+  {
+   "index": 12,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: Acast legte 2025 rund 120 % zu (mehr als Verdopplung), während Spotify bei etwa 31 % lag; auch operativ wuchs Acast mit +29 % Umsatz deutlich schneller als Spotify (10–15 %).",
+   "source": "https://share.snipd.com/chapter/c06f2427-53a4-405a-b626-84a015142443#1"
+  },
+  {
+   "index": 13,
+   "status": "eingetroffen",
+   "reason": "2025 gab es mehrere einschlägige Deals in Europa: ProSiebenSat.1 übernahm im Mai 65 % an Studio Bummens, Global kaufte im Oktober The Fellas Studios, und Acast erwarb im Dezember Wake Word Studios samt 50 Titeln. Damit wurden Studios und Shows wie prognostiziert gekauft.",
+   "source": "https://advertise.acast.com/sv/press-room/acast-acquires-wake-word-studios-launches-acast-creative-studios-in-germany"
+  },
+  {
+   "index": 14,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Zusammenarbeit scheiterte: Musk verließ die Regierung im Mai 2025 nach einem öffentlichen Zerwürfnis mit Trump, und DOGE wurde bis November 2025 aufgelöst. Zudem stiegen die US-Bundesausgaben im Fiskaljahr 2025 um 4,1 % bzw. 275,1 Mrd. Dollar auf 7.010 Mrd. Dollar, statt weniger als 2024 auszugeben.",
+   "source": ""
+  },
+  {
+   "index": 15,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die Prognose war nur teilweise richtig: Palantir legte 2025 rund 144 % zu und schlug den Nasdaq deutlich, während Tesla mit etwa 14 % unter dem Nasdaq (~21 %) blieb und Affirm mit rund 24 % eher auf Marktniveau lag.",
+   "source": "https://www.doppelgaenger.io/predictions-2025/#1"
+  },
+  {
+   "index": 16,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist nicht eingetroffen, da Europa 2025 weiterhin stark von US-Investitionen abhängig war: Die EU erhielt nur 7 % der globalen KI-VC-Investitionen, während die USA 81 % dominierten.",
+   "source": "https://vivatech.com/news/europe-s-ai-funding-gap-risk-to-avoid-or-room-to-scale?ca=CRMICB1G1MARCH&utm_campaign=ic&t=oUNTSzfpF7eu5-coZo-rcAcoZo-rcA"
+  },
+  {
+   "index": 17,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die jahresdurchschnittliche Arbeitslosenquote in Deutschland lag 2025 laut Bundesagentur für Arbeit bei 6,3 Prozent und damit deutlich unter der Prognose von über 8 Prozent; auch die 80-Prozent-Schwelle von 6,4 Prozent wurde knapp verfehlt.",
+   "target": 8,
+   "actual": 6.3,
+   "unit": "Prozent",
+   "source": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Service/English-Site/Generische-Publikationen/German-labour-market.pdf"
+  },
+  {
+   "index": 18,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "Die Tendenz bestätigte sich 2025: Amazon kündigte an, die Belegschaft durch KI-Effizienz zu verkleinern, und die Oktober-Layoffs trafen ausdrücklich auch mittlere Managementebenen; Salesforce reduzierte den Support von 9.000 auf rund 5.000 Stellen. Zugleich wurde der Einstieg in gut bezahlte Software- und Tech-Arbeit messbar schwerer, unter anderem durch sinkende Einstellungs- und Nachwuchszahlen.",
+   "source": ""
+  },
+  {
+   "index": 21,
+   "status": "eingetroffen",
+   "reason": "Der DAX legte 2025 laut Deutsche Börse bis Ende Dezember um gut 22 Prozent zu, während der S&P 500 im selben Zeitraum um 18 Prozent stieg. Damit outperformte der DAX den S&P 500 im Jahr 2025 klar.",
+   "source": "https://live.deutsche-boerse.com/nachrichten/aktien-2025-das-dritte-starke-Jahr-in-Folge#1"
+  },
+  {
+   "index": 22,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Im Jahresrückblick 2025 (Folge #523, 31.12.2025) wurde die Prognose als nicht eingetreten bewertet: Bei Robotik gab es zwar Fortschritte, im Alltag kam sie aber nicht an, und das Agentic Web blieb eine Nullnummer.",
+   "source": "https://www.doppelgaenger.io/predictions-2025/#1"
+  },
+  {
+   "index": 23,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Amazon ist börsennotiert und meldete 2025, dass mehr als 250 Mio. Kunden Rufus genutzt haben, einen KI-Einkaufsassistenten mit agentischen Funktionen. Damit gab es sehr wohl eine börsennotierte Firma mit über einer Million Kunden, die ihren Agenten nutzten.",
+   "target": 1000000,
+   "actual": 250000000,
+   "unit": "Kunden",
+   "source": ""
+  },
+  {
+   "index": 24,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Das globale IPO-Volumen lag 2025 bei 184,12 Mrd. USD und damit nur rund 46,6 % über 2024, also etwa beim 1,47-Fachen statt bei einer Vervierfachung.",
+   "target": 4,
+   "actual": 1.47,
+   "unit": "Vielfaches des Vorjahresvolumens",
+   "source": "https://pages.marketintelligence.spglobal.com/rs/565-BDO-100/images/MAEquityOfferings_Q42025_D3%20%281%29.pdf?version=0#3"
+  },
+  {
+   "index": 25,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Klarna ging am 10. September 2025 an die NYSE; Shein blieb 2025 privat und debütierte erst am 1. September 2026 in Hongkong.",
+   "source": "https://app.standard.co.uk/business/business-news/shein-spacex-hong-kong-new-york-london-b1294405.html#1"
+  },
+  {
+   "index": 26,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Keines der drei Unternehmen ging 2025 an die Börse; GetYourGuide, Personio und Celonis sind laut Dealroom (Stand September 2026) weiterhin privat. Damit wurden 0 statt mindestens 2 Börsengänge erreicht.",
+   "target": 2,
+   "actual": 0,
+   "unit": "Börsengänge",
+   "source": "https://dealroom.co/unicorns/germany/#1"
+  },
+  {
+   "index": 27,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Shein ging 2025 nicht an die Börse, daher existierte kein IPO-Preis und die Prognose konnte nicht eintreten. Der Podcast selbst stellte im Jahresrückblick fest, die Aussage sei „wortwörtlich nicht so eingetreten“.",
+   "source": "https://doppelgaenger.ai/podcast/2025-12-31_Jahresr_ckblick#5"
+  },
+  {
+   "index": 28,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "PDD legte 2025 per Total Return um 16,9 % zu und verlor damit nicht an Wert; gegenüber dem S&P 500 (+17,7 %) lag die Aktie aber um 0,8 Prozentpunkte zurück. Damit ist nur die Underperformance-Prognose knapp eingetreten, die Wertverlust-Prognose nicht.",
+   "source": "https://www.exent.ai/stocks/pdd#benchmark"
+  },
+  {
+   "index": 29,
+   "status": "eingetroffen",
+   "reason": "Die IEA bilanzierte für 2025, dass der Strombedarf von Rechenzentren trotz zunehmender Netz- und Genehmigungsengpässe stark stieg; Tech-Konzerne zeichneten rund 40 % aller 2025 vergebenen Corporate-PPAs für Erneuerbare und weiteten die bedingten SMR-Abnahmeverträge von 25 GW Ende 2024 auf 45 GW aus. Damit verschärfte sich der Kampf um Energie und Netzzugang 2025 deutlich.",
+   "source": "https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions"
+  },
+  {
+   "index": 30,
+   "status": "eingetroffen",
+   "reason": "Deloittes TMT-Prognose von November 2025 beziffert den Inferenzanteil an der gesamten KI-Rechenleistung für 2025 auf etwa die Hälfte (2023: rund ein Drittel), während das Wachstum der Trainings-Compute nachließ. Damit wuchs Inferenz-Compute 2025 schneller als Training-Compute.",
+   "source": ""
+  },
+  {
+   "index": 31,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "2025 war nicht Tesla, sondern Amazon die schwächste Mag-7-Aktie: Amazon legte nur etwa 5,2 % zu, Tesla dagegen rund 11,4 %. Die Prognose ist damit nicht eingetroffen.",
+   "source": "https://www.investing.com/analysis/which-magnificent-7-stock-had-the-best-year-in-2025-200672716#1"
+  },
+  {
+   "index": 32,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Apple blieb 2025 als Aktie schwach und hinter dem S&P 500 zurück (zeitweise über 20 % im Minus), doch der gut angenommene iPhone-17-Zyklus belebte das Geschäft: Im Fiskaljahr 2025 stieg der Umsatz um rund 6 % auf etwa 416 Mrd. Dollar, das EPS um 23 %. Damit ist die Prognose nur für die Aktienentwicklung zutreffend, nicht für die Behauptung, es gebe keinen Grund für neue Smartphones.",
+   "source": ""
+  },
+  {
+   "index": 33,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Meta war 2025 mit rund 12,7 % Rendite nicht die beste Magnificent-Seven-Aktie; Alphabet führte mit rund 64,8 % deutlich vor Nvidia und Meta.",
+   "source": "https://www.investing.com/analysis/which-magnificent-7-stock-had-the-best-year-in-2025-200672716"
+  },
+  {
+   "index": 34,
+   "status": "eingetroffen",
+   "reason": "Alphabet (Google) stieg 2025 um rund 65 %, während der Nasdaq 100 nur um 20,17 % zulegte. Google hat den Index damit deutlich outperfornt.",
+   "source": "https://news.futunn.com/post/66849610/us-stock-market-close-2025-year-end-wrap-up-major?futusource=news_expressnews_list&lang=zh-cn&level=2&data_ticket=1789432836501803#1"
+  },
+  {
+   "index": 35,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Amazon legte 2025 nur etwa 5,2 % zu, während der Nasdaq Composite rund 20,4 % (Nasdaq-100 20,17 %) stieg. Damit hat Amazon den Nasdaq klar underperformt und nicht leicht outperformed.",
+   "source": ""
+  },
+  {
+   "index": 36,
+   "status": "eingetroffen",
+   "reason": "2025 lag Microsoft mit rund +15% unter dem Mag-7-Durchschnitt von etwa 27,5% und auch unter dem S&P 500 mit ungefähr 16%. Damit hat Microsoft die Prognose eines eher schwächeren Abschneidens klar erfüllt.",
+   "source": ""
+  },
+  {
+   "index": 37,
+   "status": "eingetroffen",
+   "reason": "Der Bundestag beschloss am 18. März 2025 mit 512 Stimmen die Grundgesetzänderung, der Bundesrat stimmte am 21. März 2025 zu. Damit wurde die Schuldenbremse 2025 teilweise gelockert, unter anderem für Verteidigungsausgaben und ein Sondervermögen von 500 Milliarden Euro.",
+   "source": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/25/1052/34.html?view=main%5BDrucken%5D#1"
+  },
+  {
+   "index": 38,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist falsch: Musk übernahm 2025 nicht die Republikanische Partei, sondern gründete im Juli 2025 die konkurrierende America Party, die sich gegen Republikaner richtete; die Podcast-Auswertung führt die Prognose ebenfalls als „Daneben“.",
+   "source": "https://www.reuters.com/world/us/musk-faces-daunting-path-challenging-us-two-party-system-2025-07-08/?utm_source=Sailthru&utm_medium=Newsletter&utm_campaign=ESG-Finance&utm_term=070925&lctg=6846a924b00631dbd00198f6#1"
+  },
+  {
+   "index": 39,
+   "status": "offen",
+   "reason": "Der Digital News Report 2026 verzeichnet mit 37 % den niedrigsten Wert des Nachrichtenvertrauens seit 2015 und eine Verschiebung zu Social Media und Video – der Trend stützt die Aussage, doch die rückblickende Einordnung der 2020er Jahre ist erst nach Ablauf der Frist 2035 abschließend beurteilbar.",
+   "source": ""
+  },
+  {
+   "index": 40,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bitcoin schloss 2025 bei 87.508,80 USD und lag damit deutlich unter dem Ziel von über 160.000 USD; auch die 80-%-Schwelle für einen Near Miss wurde klar verfehlt.",
+   "target": 160000,
+   "actual": 87508.8,
+   "unit": "USD",
+   "source": ""
+  },
+  {
+   "index": 41,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Der US-Verkauf wurde Ende Dezember 2025 zwar vertraglich vereinbart, aber erst am 22. Januar 2026 offiziell vollzogen; damit war er nicht mehr im Jahr 2025 abgeschlossen. TikTok blieb in Europa verfügbar.",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.49397,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:28:44.594118+00:00",
+  "prompt_cache_hit_tokens": 5429504,
+  "prompt_cache_miss_tokens": 817574,
+  "completion_tokens": 138068
+ }
+}

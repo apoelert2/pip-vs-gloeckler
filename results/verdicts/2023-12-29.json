@@ -1,0 +1,252 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Microsoft blieb 2024 mit rund 13 % zwar tatsächlich Schlusslicht der Magnificent Seven, aber Nvidia legte rund 171 % zu und übertraf die übrigen Mag7 deutlich; auch OpenAI kühlte sich nicht ab, sondern wurde im Oktober 2024 mit 157 Mrd. Dollar bewertet.",
+   "source": "https://m.163.com/dy/article/JKPV89TG05198CJN.html#1"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Alphabet legte 2024 nur rund 36–40 % zu, während der Magnificent-Seven-Durchschnitt bei etwa 63–64 % lag; damit blieb Alphabet klar unter dem Durchschnitt. Auch die AI-Aufholjagd zog sich bis spät ins Jahr, und Gemini 2.0 konnte die Wahrnehmung erst gegen Jahresende verbessern.",
+   "source": "https://uk.finance.yahoo.com/news/how-google-proved-it-still-has-its-mojo-in-2024-110025358.html"
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Zwar starteten Amazon mit Rufus/Q und Apple mit Apple Intelligence 2024 erste KI-Angebote, doch die erhoffte Überraschung blieb aus: Apple verschob die zentrale personalisierte Siri-Funktion, und Amazons Rufus erhielt gemischte Kritiken.",
+   "source": "https://doppelgaenger-orakel.com/p/2024-03-02_332_Einen_Tag_m--2#1"
+  },
+  {
+   "index": 3,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "OpenAI erreichte im Oktober 2024 bei einer Finanzierungsrunde eine Post-Money-Bewertung von 157 Milliarden US-Dollar und lag damit deutlich über der prognostizierten Obergrenze von 100 Milliarden US-Dollar.",
+   "target": 100,
+   "actual": 157,
+   "unit": "Milliarden US-Dollar",
+   "source": ""
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Die KI-Hardware von Altman und Ive kam 2024 nicht auf den Markt; im September 2024 sagte Altman, das Produkt sei noch „a long way away“ und werde nicht so bald erscheinen. Damit enttäuschte das Projekt die für 2024 gehegten Erwartungen.",
+   "source": "https://www.axios.com/2024/09/24/sam-altman-jony-ive-ai-device-phone"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Die Werbepreise stiegen 2024 massiv: CPMs auf Facebook und Instagram verdoppelten bis verdreifachten sich in den letzten Wochen, TV-Kosten in Swing States schossen hoch, und der Wahlkampf erreichte ein Rekord-Werbevolumen von rund 12 Mrd. Dollar. Zugleich machten KI-Deepfakes – etwa die Harris-Stimme mit über 130 Mio. Aufrufen in vier Tagen – und viral gehende Desinformation den Bedarf an stärkerer Regulierung von KI und Social Media sichtbar.",
+   "source": "https://www.emarketer.com/content/election-ad-spending-caused-cpm-surge?jid=145987"
+  },
+  {
+   "index": 6,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Amazon hat Walmart im Q3 2024 nicht überholt: Amazon erzielte 158,9 Mrd. USD Umsatz, Walmart 169,3 Mrd. USD. Der erste Quartals-Umsatzvorsprung gelang Amazon erst in Q4 2024 (187,8 Mrd. USD vs. 180,6 Mrd. USD).",
+   "source": "https://www.techradar.com/pro/amazon-just-overtook-walmart-in-revenue-for-the-first-time"
+  },
+  {
+   "index": 7,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "BYD erreichte 2024 in Deutschland laut KBA nur 2.781 reine Elektroauto-Neuzulassungen (BEV); der zehnte Top-Ten-Platz ging an Volvo mit 13.535 Einheiten. Damit lag BYD deutlich außerhalb der Top Ten.",
+   "source": "https://www.kba.de/SharedDocs/Downloads/DE/Pressemitteilungen/2025/pm_03_2025_alternative_Antriebe_12_2024.pdf?__blob=publicationFile&v=2#4"
+  },
+  {
+   "index": 8,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die EM hat die Verbraucherstimmung im Juli 2024 immerhin gehoben, Deutschland aber nicht aus der Krise geholt: Die Wirtschaft schrumpfte im zweiten Quartal 2024, und die wirtschaftliche Lage blieb angespannt. Die Prognose war damit nur teilweise richtig.",
+   "source": ""
+  },
+  {
+   "index": 9,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Laut IDC verkaufte Apple 2024 rund 390.000 bis 400.000 Vision Pro, während Meta rund 5,6 Millionen Quest-Headsets absetzte. Damit lag das aktuelle Quest-Modell klar vor der Vision Pro; die Prognose ist falsch.",
+   "source": "https://www.sightp.com/news/199.html#1"
+  },
+  {
+   "index": 10,
+   "status": "eingetroffen",
+   "reason": "GLP-1-Medikamente waren 2024 weiterhin von Lieferengpässen betroffen; die EMA berichtete, dass die Knappheit bei Ozempic das gesamte Jahr 2024 anhielt, was einer Massentauglichkeit entgegensteht.",
+   "source": "https://www.ema.europa.eu/en/documents/presentation/presentation-session-1-overview-supply-situation-glp-1-ras-k-kruttwig_en.pdf#1"
+  },
+  {
+   "index": 11,
+   "status": "eingetroffen",
+   "reason": "Musk blieb 2024 Eigentümer und kontrollierender Anteilseigner von X; laut einem Bericht vom 18. Dezember 2024 hielt er rund 79 % an X Corp. Ein Verkauf oder Kontrollverlust ist für 2024 nicht eingetreten, die Übernahme durch xAI folgte erst im März 2025.",
+   "source": "https://me.mashable.com/tech/50233/elon-musks-net-worth-surpasses-500-billion-setting-new-financial-benchmark#content#1"
+  },
+  {
+   "index": 12,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist falsch: 2024 gab es keine KI, die Blinden generell das Sehen oder Tauben das Hören ermöglichte. Der PRIMA-Retinaimplantat-Trial erreichte bei bestimmten AMD-Patienten nur partielle Formwahrnehmung und war nicht KI-basiert; die im September 2024 zugelassene KI-Hörgerätefunktion der AirPods Pro 2 galt nur für leichte bis mittelschwere Schwerhörigkeit, nicht für Taubheit.",
+   "source": "https://med.stanford.edu/ophthalmology/news-media/annual-reports/annualreport2024/bionic-eye.html"
+  },
+  {
+   "index": 13,
+   "status": "eingetroffen",
+   "reason": "Im September 2024 lag die US-Verbraucherpreisinflation bei 2,4 % gegenüber dem Vorjahr und unterschritt damit erstmals seit Februar 2021 die 2,5-%-Marke; die Prognose ist im Jahresverlauf eingetreten.",
+   "source": "https://www.bls.gov/opub/ted/2024/consumer-prices-up-2-4-percent-from-september-2023-to-september-2024.htm"
+  },
+  {
+   "index": 14,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Trump wurde am 30. Mai 2024 im Schweigegeldprozess schuldig gesprochen, gewann aber die Präsidentschaftswahl 2024; Biden wurde nicht erneut Präsident.",
+   "source": "https://www.bssnews.net/news/221457/print#1"
+  },
+  {
+   "index": 15,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Am 30. Juni 2024 andauerte der Krieg: Laut Ukrinform gab es an diesem Tag 47 Kampfhandlungen an der Front, und die Kämpfe gingen weiter. Damit wurde das prognostizierte Kriegsende in der ersten Jahreshälfte 2024 nicht erreicht.",
+   "source": "https://www.ukrinform.net/amp/rubric-ato/3880412-war-update-47-combat-clashes-on-front-lines-today-most-of-them-on-pokrovsk-axis.html"
+  },
+  {
+   "index": 16,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die Prognose bestand aus zwei Teilen: Amazon legte 2024 rund 44 % zu und übertraf den Nasdaq Composite mit 28,64 %, während Microsoft mit rund 13 % deutlich hinter dem Nasdaq zurückblieb. Damit traf nur ein Teil zu.",
+   "source": ""
+  },
+  {
+   "index": 17,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Amazon hat Anthropic 2024 nicht gekauft, sondern lediglich bis zu 8 Mrd. Dollar investiert; eine Übernahme ist nicht belegt (\"no acquisition on record\").",
+   "source": "https://tech.yahoo.com/ai/claude/articles/owns-claude-ai-amazon-211500536.html#1"
+  },
+  {
+   "index": 18,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Der Wearable-Teil traf zu: Humane verkaufte 2024 nur rund 10.000 AI Pins statt der angezielten 100.000, und die Rückgaben übertrafen zeitweise die Verkäufe. Der AirPods-Teil trat dagegen nicht ein: 2024 kamen keine AirPods als KI-Interface auf den Markt; der Podcast selbst bewertete diese Vorhersage rückblickend als „Daneben“ („Viel PR, wenig Produkt“).",
+   "source": "https://www.doppelgaenger.io/predictions-2024/"
+  },
+  {
+   "index": 19,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple kündigte auf der WWDC 2024 zwar eine KI-Überarbeitung von Siri an, lieferte die wesentlichen personalisierten Funktionen aber nicht 2024 aus; sie wurden auf 2025/2026 verschoben, 2024 gab es nur erste inkrementelle Verbesserungen.",
+   "source": "https://www.engadget.com/2165602/apple-will-pay-250-million-for-failing-to-deliver-its-ai-powered-siri-on-time/"
+  },
+  {
+   "index": 20,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Google Cloud erzielte 2024 ein operatives Ergebnis von 6,112 Mrd. USD und damit deutlich mehr als die 1,716 Mrd. USD aus 2023 – ein Anstieg um 4,4 Mrd. USD statt eines Gewinnrückgangs.",
+   "source": ""
+  },
+  {
+   "index": 21,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Alphabet/Google war 2024 nicht die schlechteste GAFAM-Aktie: Alphabet stieg um 35,51 %, während Microsoft mit 12,09 % die schwächste GAFAM-Performance lieferte.",
+   "source": "https://www.direxion.com/uploads/the-magnificent-seven-the-climate-crisis-and-deltas-record-profits-BTN.pdf#1"
+  },
+  {
+   "index": 22,
+   "status": "eingetroffen",
+   "reason": "Laut Gartner stieg Microsofts IaaS-Marktanteil 2024 von 23,0 % auf 23,9 %, bei 27,6 % Umsatzwachstum gegenüber 22,5 % Marktwachstum. Microsoft hat damit 2024 weiter Cloud-Marktanteil gewonnen.",
+   "source": "https://www.gartner.com/en/newsroom/press-releases/2025-08-06-gartner-says-worldwide-iaas-public-cloud-services-market-grew-22-point-5-percent-in-2024"
+  },
+  {
+   "index": 23,
+   "status": "eingetroffen",
+   "reason": "Die offizielle Auswertung der Prognose vom 1. Januar 2025 bewertet sie als eingetroffen: Meta kam 2024 gut durch die US-Wahl, die Meta-Aktie legte um 71 % zu, während X als Problemfall dastand.",
+   "source": "https://www.doppelgaenger.io/predictions-2024"
+  },
+  {
+   "index": 24,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist nicht eingetroffen: 2024 gab es keine Nachrichten, dass GPT-5 oder höher wegen zu großer Mächtigkeit künstlich gebremst wird. Die tatsächlich berichteten Verzögerungen wurden mit technischen Problemen, Datenmangel und Kosten begründet (WSJ, 21.12.2024); GPT-5 wurde am 7.8.2025 öffentlich für alle ChatGPT-Nutzer freigegeben.",
+   "source": ""
+  },
+  {
+   "index": 25,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Nvidia investierte 2024 laut FT/Dealroom nur rund 1 Mrd. US-Dollar in KI-Startups und verfehlte das Ziel von mehr als 12 Mrd. deutlich; die Aktie legte 2024 dagegen rund 171 % zu und blieb damit unter 250 %. Damit ist ein Teil eingetroffen und einer nicht.",
+   "target": 12,
+   "actual": 1,
+   "unit": "Milliarden US-Dollar",
+   "source": ""
+  },
+  {
+   "index": 26,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die Rohermarge lag 2024 bei 17,9 % und damit nicht einstellig; der Nettogewinn halbierte sich jedoch von 15,0 Mrd. USD (2023) auf 7,1 Mrd. USD (2024).",
+   "source": "https://sec.gov/Archives/edgar/data/1318605/000162828025002993/exhibit991.htm#1"
+  },
+  {
+   "index": 27,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Der 10xDNA-Fonds wurde 2024 in TEQ Capital bzw. „TEQ – Disruptive Technologies“ umbenannt und bestand auch Ende 2025 weiter; zu einer Schließung des Fonds kam es nicht.",
+   "source": ""
+  },
+  {
+   "index": 28,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Podcast-Auswertung vom 1. Januar 2025 markiert die Prognose ausdrücklich als „Daneben“: Zwei Angermayer-Investments sind 2024 nicht von der Börse verschwunden. Damit wurde das Ziel von zwei Firmen verfehlt.",
+   "target": 2,
+   "actual": 0,
+   "unit": "Firmen",
+   "source": "https://www.doppelgaenger.io/predictions-2024/"
+  },
+  {
+   "index": 29,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die ersten 27 operationellen Kuiper-Satelliten starteten erst am 28. April 2025; 2024 blieb es bei Verzögerungen und Prototypen, daher trat Kuiper 2024 nicht als starke Starlink-Konkurrenz auf.",
+   "source": "https://reuters.com/business/media-telecom/amazon-launches-first-kuiper-internet-satellites-taking-starlink-2025-04-28"
+  },
+  {
+   "index": 30,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Shein ging 2024 nicht an die Börse: Der geplante London-IPO wurde wegen regulatorischer Verzögerungen auf 2025 verschoben und kam auch dann nicht zustande; Celonis blieb 2024 ebenfalls privat. Damit ist die Kernprognose eines relativ sicheren Shein-Börsengangs 2024 nicht eingetreten.",
+   "source": ""
+  },
+  {
+   "index": 31,
+   "status": "eingetroffen",
+   "reason": "Die Prognose hat sich bestätigt. Laut BofA entfielen 2024 auf Temu und Shein 2–4 % der gesamten Werbeausgaben von Google und Meta; bei Metas Family of Apps stammten 11 % des Werbeumsatzes von chinesischen Werbekunden (2023: 6 %).",
+   "source": ""
+  },
+  {
+   "index": 32,
+   "status": "eingetroffen",
+   "reason": "Die Kernaussage ist eingetroffen: Substack meldete im Dezember 2024 mehr als 4 Mio. bezahlte Abos und über 50.000 Publikationen, die Geld verdienen; die Plattform wuchs 2024 stark. Damit gab es 2024 deutlich mehr bezahlte Newsletter von Kreatoren.",
+   "source": ""
+  },
+  {
+   "index": 33,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Musk investierte 2024 laut Kingdom-Holding-Jahresbericht nur 150 Mio. US-Dollar in zusätzliche X-Aktien; damit wurde das Ziel von mehr als einer Milliarde US-Dollar deutlich verfehlt.",
+   "target": 1000000000,
+   "actual": 150000000,
+   "unit": "US-Dollar",
+   "source": "https://www.tipranks.com/news/elon-musks-x-value-rebounds-to-44b-in-latest-funding-and-musk-boosts-stake"
+  }
+ ],
+ "cost_usd": 0.32442,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:20:48.476893+00:00",
+  "prompt_cache_hit_tokens": 6047488,
+  "prompt_cache_miss_tokens": 732365,
+  "completion_tokens": 129997
+ }
+}

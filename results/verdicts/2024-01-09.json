@@ -1,0 +1,86 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "LLM-Assistenten wurden 2025 deutlich besser (u. a. ChatGPT-Memory mit Bezug auf frühere Chats und GPT-4.1 mit 1 Mio. Token Kontext), aber die speziell genannten Custom GPTs erhielten keine persistente Memory und starten weiterhin ohne vorherige Chats.",
+   "source": "https://help.openai.com/en/articles/8554407-gpts-in-chatgpt"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Die wettbewerbsrechtliche Prüfung blieb 2024 durchgehend relevant: Die britische CMA hatte ihre Untersuchung der Microsoft-OpenAI-Partnerschaft am 8. Dezember 2023 eröffnet und befand sich Ende November 2024 – über elf Monate später – noch immer in der Pre-Notification für eine mögliche formelle Phase-1-Untersuchung.",
+   "source": "https://marketing.hsf.com/20/31244/landing-pages/cma-ai-partnership-s-review---21-november-2024.pdf"
+  },
+  {
+   "index": 2,
+   "status": "offen",
+   "reason": "Bis Dezember 2026 wurden keine rechtskräftigen Auflagen im Microsoft-OpenAI-Kartellverfahren verhängt; die FTC-Studie (Januar 2025) und die UK-CMA-Einstellung (März 2025) ergaben keine Auflagen, während die EU die Exklusivitätsklauseln noch prüft. Die Frist Ende 2029 ist noch nicht erreicht.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "In der Folge #318 vom 12.01.2024 räumte das Team selbst ein, dass Doppelgänger GPT-Beta nicht unter die Top 100 gekommen sei; nur rund 200 Nutzer hätten die App ausprobiert. Damit wurde das Ziel (Top 100, idealerweise Top 10) bis Ende 2024 klar verfehlt.",
+   "source": "https://doppelgaenger.ai/podcast/2024-01-12_318_Red___Blue_#2"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Auf der WWDC am 10. Juni 2024 kündigte Apple eine umfassende KI-Offensive samt Siri-Überarbeitung an; die neuen Funktionen setzen laut Apple auf eine Kombination aus On-Device-Verarbeitung und Cloud-Computing.",
+   "source": ""
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist klar eingetroffen: 2024 erschienen Microsofts Phi-3 mit 3,8 Mrd. Parametern und Apples rund 3 Mrd. großes On-Device-Modell; 2025 folgten u. a. Qwen3-0.6B und Gemma 3 270M. Eine IEEE-Übersicht von März 2026 beschreibt entsprechend eine rapide Entwicklung lokaler Small Language Models.",
+   "source": "https://ieeexplore.ieee.org/document/11434122"
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "reason": "Bis Ende 2025 wurden laut Schätzungen nur rund 435.000 Vision-Pro-Geräte verkauft, während Apple im selben Jahr rund 80 Millionen AirPods absetzte – der Abstand liegt damit fast beim Faktor 200.",
+   "source": "https://fortunly.com/statistics/apple-sales-statistics/#1"
+  },
+  {
+   "index": 7,
+   "status": "offen",
+   "reason": "Die Prognose bezieht sich auf einen 10-Jahres-Horizont bis 2034; dieser ist am 22.12.2026 noch nicht abgelaufen, und die damalige Aussage ist daher noch nicht abschließend überprüfbar.",
+   "source": "https://doppelgaenger-orakel.com/p/2024-01-09_317_OpenAI_Stor--2#1"
+  },
+  {
+   "index": 8,
+   "status": "eingetroffen",
+   "reason": "Bitcoin erreichte 2025 mit 126.198,1 USD am 6. Oktober ein Allzeithoch im niedrigen sechsstelligen Bereich und lag selbst beim Jahrestief von 74.436,7 USD am 7. April noch im hohen fünfstelligen Bereich.",
+   "source": "https://www.coinglass.com/currencies/BTC/historical-data/2025"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "Die PFOF-Regulierung kam: Deutschlands Ausnahmeregelung lief am 30. Juni 2026 aus, seit dem 1. Juli 2026 ist Payment for Order Flow auch in Deutschland verboten.",
+   "source": "https://bafin.de/SharedDocs/Veroeffentlichungen/EN/Meldung/2026/meldung_2026_07_22_aufsichtsmitteilung_pfof_dos_and_donts_neobroker_en.html#1"
+  },
+  {
+   "index": 10,
+   "status": "offen",
+   "reason": "Trade Republic liegt mit rund 14,5 Mrd. USD deutlich unter Robinhoods Marktkapitalisierung von rund 68,1 Mrd. USD (21.12.2026). Die Frist bis Ende 2027 ist aber noch nicht abgelaufen, daher ist die Prognose noch nicht endgültig widerlegt.",
+   "source": "https://robinhood.com/us/en/stocks/HOOD/"
+  },
+  {
+   "index": 11,
+   "status": "eingetroffen",
+   "reason": "Trade Republic erreichte bereits im Dezember 2025 bei einer Secondary-Runde eine Bewertung von 12,5 Milliarden Euro und überschritt damit sowohl die 5-Milliarden- als auch die Dekacorn-Schwelle von 10 Milliarden Euro deutlich vor der Frist Ende 2028.",
+   "source": "https://assets.traderepublic.com/assets/files/251217_Secondary_PressRelease_DE_DE2.pdf#1"
+  }
+ ],
+ "cost_usd": 0.08302,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:24:15.239815+00:00",
+  "prompt_cache_hit_tokens": 1175680,
+  "prompt_cache_miss_tokens": 203858,
+  "completion_tokens": 34891
+ }
+}

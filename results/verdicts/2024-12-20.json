@@ -1,0 +1,56 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "OpenAI startete am 18. Dezember 2024 den WhatsApp-/Telefonzugang 1-800-ChatGPT; bis Oktober 2025 nutzten laut OpenAI mehr als 50 Millionen Menschen ChatGPT über WhatsApp, und die italienische Wettbewerbsbehörde stellte fest, dass ein Großteil dieser Nutzer neu war und ChatGPT zuvor nicht über App oder Web genutzt hatte.",
+   "source": "https://en.agcm.it/dotcmsdoc/pressrelease/A576_adoz%20misure%20cautelari_omi_signed_signed.pdf?__cf_chl_tk=1ypI4KOXmZCwQb_H2EAv8mry_jtgtTCfvXdB6QXkT.k-1767378686-1.0.1.1-Wf_am12G3UqGEsei1cJAl6g04RQ.Lo3DcerCV4rZUR8#4"
+  },
+  {
+   "index": 1,
+   "status": "offen",
+   "reason": "Die Frist bis 2027-12-31 ist noch nicht abgelaufen: 2025 war Alphabet mit +64,7% die beste Mag-7-Aktie und liegt seit Beginn 2025 mit +50,8% vorn, fiel bis November 2026 aber rund 30% unter ihr Mai-Hoch und gehört 2026 zu den Schwächeren.",
+   "source": "https://kessler-prod.reta52d8.eas.morningstar.com/news/marketwatch/20261118115/only-two-magnificent-seven-stocks-have-managed-to-beat-the-sp-500-since-the-start-of-2025#1"
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Der 2025 an zehn bayerischen Hochschulen pilotierte KI-Tutor OneTutor wurde nur in 84 Lehrveranstaltungen eingesetzt und vor allem ergänzend genutzt; rund 90 % der Studierenden lernten weiterhin mit Vorlesungsunterlagen. Von einem Lernen nur noch bei den besten Lehrenden keine Spur.",
+   "source": "https://en.bidt.digital/the-ai-tool-onetutor-in-higher-education-study-shows-high-levels-of-acceptance-as-a-learning-aid/"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "Klarna wurde 2025 zum prominenten Beispiel für einen gescheiterten KI-Kurs: Im Mai 2025 räumte CEO Sebastian Siemiatkowski ein, man sei „zu weit gegangen“, die Qualität habe gelitten, und das Unternehmen stelle wieder Menschen ein. Damit traf die zugespitzte Prognose, Klarna werde der AI-Fail des Jahres 2025, im Kern zu.",
+   "source": ""
+  },
+  {
+   "index": 4,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Die genannten System-of-Record-Firmen entwickelten sich 2025 gemischt: Oracle legte um 17 % zu, während Salesforce (-20,7 %) und ServiceNow (-27,8 %) deutlich verloren. Die pauschale These ist daher nur teilweise eingetroffen.",
+   "source": "https://www.163.com/dy/article/KI9TNII805568W0A.html"
+  },
+  {
+   "index": 5,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: HIMS notierte 2025 mehrfach deutlich über 30 US-Dollar; laut Yahoo-Finance-Monatsdaten lag der Hochkurs im Dezember 2025 bei 40,99 US-Dollar und der Schlusskurs am 31. Dezember 2025 bei 32,47 US-Dollar.",
+   "source": "https://finance.yahoo.com/quote/HIMS/history/?frequency=1mo#1"
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "reason": "Elon Musk hat sich 2025 auf sehr massive und ungewöhnliche Weise in den deutschen Wahlkampf eingemischt und die AfD unterstützt: Er führte ein rund 75-minütiges X-Gespräch mit Alice Weidel, wurde per Video beim AfD-Wahlkampfauftakt in Halle zugeschaltet und griff Scholz sowie Habeck öffentlich an. Die AfD erreichte am 23. Februar 20,8 Prozent, und Musk setzte seine Einmischungen danach fort.",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.06738,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:25:07.888324+00:00",
+  "prompt_cache_hit_tokens": 720640,
+  "prompt_cache_miss_tokens": 131788,
+  "completion_tokens": 33640
+ }
+}

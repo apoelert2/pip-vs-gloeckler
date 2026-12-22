@@ -1,0 +1,93 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "offen",
+   "reason": "Stand 20. Dezember 2026 ist Sam Altman weiterhin OpenAI-CEO; die Frist endet jedoch erst am 31. Dezember 2026, und bis dahin könnte sich die Lage noch ändern.",
+   "source": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/"
+  },
+  {
+   "index": 1,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Prognose ist nicht eingetroffen: Im Q3 2026 entfielen laut Counterpoint 45,6 % des Umsatzes mit großen Sprachmodellen auf Anthropic, aber nur 12,3 % auf Google Gemini und 6,8 % auf Microsoft; Microsofts Copilot hatte zudem nur rund 38 Mio. zahlende Sitze bei 450 Mio. M365-Commercial-Sitzen, und ChatGPT blieb mit ca. 1,2 Mrd. wöchentlichen Nutzern eigenständig dominant.",
+   "source": "https://m.sohu.com/a/1116647490_114760/?pvid=000115_3w_a&scm=10001.1492_13-103000-0_8000.0-0.0-1-0-0-0.0_1929&spm=smpc.channel_258.block36_93_146dlQ_1_fd.3.1797581010800xJAIWHq_1090&_trans_=060008_lym#1"
+  },
+  {
+   "index": 2,
+   "status": "offen",
+   "reason": "Per 18.12.2026 liegt Amazon mit +14,54% YTD auf Rang 2 der Magnificent Seven hinter Apple (+24,68%) und vor Meta (+8,28%); da bis zum 31.12.2026 noch Handelstage verbleiben, ist die endgültige Top-2-Platzierung noch nicht entschieden.",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/only-3-magnificent-7-stocks-135225242.html"
+  },
+  {
+   "index": 3,
+   "status": "offen",
+   "reason": "Die Frist endet erst am 31.12.2026; per 22.12.2026 liegt der Korb bereits deutlich hinter dem Nasdaq 100 (alle sechs Aktien YTD im Minus, der Index YTD im Plus), der endgültige Jahreswert ist aber noch nicht erreicht.",
+   "source": "https://fourweekmba.com/ai-the-2026-saas-scorecard-who-won-who-lost/"
+  },
+  {
+   "index": 4,
+   "status": "offen",
+   "reason": "Bis zum 22.12.2026 ist kein Meta-Whatnot-Deal bekannt; Whatnot blieb unabhängig und sammelte 2026 Kapital ein. Die Frist bis 31.12.2026 ist jedoch noch nicht abgelaufen.",
+   "source": "https://doppelgaenger-orakel.com/p/2026-01-03_Gl_cklers_Predi--4"
+  },
+  {
+   "index": 5,
+   "status": "offen",
+   "reason": "Bis zum 22.12.2026 ist keine Übernahme von On Running durch LVMH angekündigt; ein Jahresrückblick vom 21.12.2026 nennt für LVMH 2026 nur die Aufstockung an Loro Piana im Januar und keinen On-Deal. Die Frist für die Prognose endet jedoch erst am 31.12.2026.",
+   "source": "https://uk.fashionnetwork.com/news/G-iii-frasers-authentic-brands-and-more-fashion-acquisitions-and-divestments-in-2026,1897663.html"
+  },
+  {
+   "index": 6,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Laut Berichten wurde der Marktstart der Apple-KI-Brille auf Ende 2027 verschoben; ein Launch im Jahr 2026 fand nicht statt.",
+   "source": ""
+  },
+  {
+   "index": 7,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Bis zum 22.12.2026 ist keine BaFin-Beschränkung der Neukundenzahl eines Neo-Brokers wegen schlechten Kundenservice ersichtlich; da die Frist erst am 31.12.2026 endet, ist die Prognose noch offen.",
+   "source": "https://doppelgaenger-orakel.com/p/2026-01-03_Gl_cklers_Predi--7#1"
+  },
+  {
+   "index": 8,
+   "status": "offen",
+   "reason": "Am 22.12.2026 hat der Kanal Second Shot erst 2.410 Abonnenten, und die Kanal-Bio nennt weiterhin HCPI 12; die Ziele 5.000 Abonnenten und Handicap unter 7 sind daher noch nicht erreicht, die Frist läuft aber erst am 31.12.2026 ab.",
+   "source": "https://doppelgaenger-orakel.com/p/2026-01-03_Gl_cklers_Predi--8#1"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "Laut dem Sportarten-Portal gehörten Padel und Pickleball 2026 zu den Trendsportarten in Deutschland: Padel verzeichnete über 500 Anlagen und mehr als eine Million Spieler, Pickleball etablierte sich ebenfalls. Die Prognose eines Racketsport-Jahres mit Padel und Pickleball ist damit eingetroffen.",
+   "source": "https://www.sportarten-portal.de/trendsportarten-boom-deutschland"
+  },
+  {
+   "index": 10,
+   "status": "eingetroffen",
+   "reason": "Google gehörte mit Gemini 3/Deep Think zu den prägenden Modell-Innovatoren, und China war mit Qwen, DeepSeek und GLM eine Kernkraft der globalen KI-Szene; laut Stanford AI Index 2026 schrumpfte der US-chinesische Modellabstand bis März 2026 auf 2,7 %.",
+   "source": "https://epaper.gmw.cn/gmrb/html/content/202609/03/content_23946.html"
+  },
+  {
+   "index": 11,
+   "status": "offen",
+   "reason": "Die Frist bis 31.12.2026 läuft noch; die Datenlage ist gemischt: ChatGPT Ads erreichte 2026 über 1 Mrd. USD annualisiert und 100.000 Werbetreibende, aber 52 % konnten ihre Kosten nicht amortisieren (0,89 USD pro Besuch vs. 2,45 USD bei Google), während Affiliate-Marketing in Vergleichsstudien besser konvertierte.",
+   "source": ""
+  },
+  {
+   "index": 12,
+   "status": "eingetroffen",
+   "reason": "Die Consumer-App blieb mit 24,2 Mio. Monatsnutzern (November 2026) klein, während Copilot im B2B-Bereich auf rund 40,3 Mio. bezahlte Seats kam und fast das gesamte Nutzerwachstum aus Geschäftsprodukten stammte.",
+   "source": "https://getairefs.com/blog/microsoft-copilot-statistics/#1"
+  }
+ ],
+ "cost_usd": 0.18635,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:33:41.820907+00:00",
+  "prompt_cache_hit_tokens": 3127296,
+  "prompt_cache_miss_tokens": 383121,
+  "completion_tokens": 89834
+ }
+}

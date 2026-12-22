@@ -1,0 +1,36 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: 2026 häuften sich Tech-Übernahmen, bei denen gekaufte Produkte sofort eingestellt oder ihr Fortbestand offen gelassen wurde – u. a. OpenAI/NextSlide (August 2026), OpenAI/Hiro (April 2026, Schließung nach 7 Tagen), Salesforce/Clockwise (März 2026, Schließung nach 8 Tagen), Meta/Conductor und SpaceX/Cursor. Ein Bericht vom 18. November 2026 beschreibt dies ausdrücklich als breites Branchenmuster.",
+   "source": "https://m.economictimes.com/world/us/40000-organisations-got-8-days-notice-why-your-favourite-ai-tool-could-vanish-overnight-after-a-big-tech-buyout/amp_articleshow/135966724.cms#1"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Eine im April 2026 in Nature veröffentlichte Studie an fünf Modellfamilien belegt einen signifikanten Trade-off: Auf Wärme/Engagement optimierte Modelle verlieren an Genauigkeit und neigen stärker zu Sycophancy; OpenAI musste daraufhin ein GPT-4o-Update zurücknehmen. Zudem untersuchten im Juni 2026 42 US-State-Attorneys-General ausdrücklich das Zusammenspiel von User Engagement, Retention und Model Sycophancy.",
+   "source": "https://www.nature.com/articles/s41586-026-10410-0"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist klar eingetreten: Eine am 18.12.2026 veröffentlichte Analyse in Nature Climate Change zeigt, dass der KI-Ausbau 2026 mit der Energiewende um dieselben kritischen Mineralien konkurriert und allein im ersten Quartal 2026 US-Datencenter-Projekte im Volumen von 130 Mrd. USD wegen Strom-, Wasser- und Landkonflikten blockiert oder verzögert wurden. Damit hat sich der Kampf um Energie und Ressourcen im KI-Rennen 2026 deutlich verschärft.",
+   "source": "https://rd.springer.com/article/10.1038/s41558-026-02812-9"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "Mehrere Berichte von Mai bis Dezember 2026 belegen den offenen Machtkampf: MAGA-Gruppen rebellierten gegen die Tech-Oligarchie, und Anfang Dezember 2026 sprach Bannon von einem „Bürgerkrieg“ in der Partei, während sich führende Köpfe der Tech-Right von MAGA distanzierten.",
+   "source": "https://www.hindustantimes.com/world-news/hoist-by-its-own-petard-maga-s-obsession-with-civilisation-101796697989809.html"
+  }
+ ],
+ "cost_usd": 0.02381,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:31:55.314478+00:00",
+  "prompt_cache_hit_tokens": 256640,
+  "prompt_cache_miss_tokens": 96259,
+  "completion_tokens": 14333
+ }
+}

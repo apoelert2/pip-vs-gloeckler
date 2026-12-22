@@ -1,0 +1,328 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "OpenAI hat am 11. Dezember 2026 bestätigt, dass das erste Consumer-Hardware-Gerät nicht wie geplant 2026 vorgestellt wird; der erste Einblick ist erst 2027 geplant, der Verkauf war ohnehin erst für 2027 erwartet. Damit ist die Prognose, dass das Stylus-Gerät 2026 nicht kommt, klar eingetreten.",
+   "source": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "Meta verlor 2026 tatsächlich viele KI-Wissenschaftler (u.a. Jitendra Malik, Andrew Tulloch und Jason Wei; ein LinkedIn-Datenreport zählte 591 Abgänge zu anderen Frontier-Labs bis Oktober 2026). Zudem holte Meta im Juni 2026 Dawn Song als neue Vizepräsidentin für KI-Forschung.",
+   "source": "https://finance.yahoo.com/technology/ai/articles/meta-losing-ai-talent-crazy-025959848.html"
+  },
+  {
+   "index": 2,
+   "status": "eingetroffen",
+   "reason": "Musk ist 2026 politisch zurückgekehrt: Im Oktober 2026 berichtete die NYT, dass er seit Juli über 276 Mio. Dollar in republikanische Gruppen und seinen Super PAC gesteckt hat, um Trump und die Republikaner bei den Midterms zu unterstützen; zudem trat er wieder an Trumps Seite auf.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die Fed hat den Zielbereich für die Federal Funds Rate am 9. Dezember 2026 auf 4,00–4,25% angehoben; damit liegen die US-Leitzinsen zum Jahresende deutlich über der prognostizierten Obergrenze von 3%.",
+   "target": 3,
+   "actual": 4.25,
+   "unit": "Prozent",
+   "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm#1"
+  },
+  {
+   "index": 4,
+   "status": "eingetroffen",
+   "reason": "Die US-Verbraucherpreise lagen im November 2026 um 3,7 % über dem Vorjahresniveau (BLS, 10./17.12.2026); der Cleveland-Fed-Nowcast für Dezember 2026 liegt bei 3,44 %. Damit liegt die US-Inflation Ende 2026 klar über 3 %.",
+   "source": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm"
+  },
+  {
+   "index": 5,
+   "status": "offen",
+   "reason": "Ein Q3-Burst ist nicht eingetreten; der S&P 500 erreichte am 6.10.2026 ein Rekordhoch und liegt aktuell nur rund 10 % darunter, während KI-Aktien im Median 19 % und Nvidia rund 50 % vom Oktoberhoch verloren haben. Ob es 2026 doch noch zu einem klaren Blasenplatzer kommt, ist wegen der Frist bis 31.12.2026 noch offen.",
+   "source": ""
+  },
+  {
+   "index": 6,
+   "status": "offen",
+   "reason": "Bis zum 22.12.2026 wurde kein staatlicher Backstop für scheiternde KI-Firmen beschlossen; im Kongress wird lediglich eine Resolution gegen einen A.I.-Bailout vorbereitet. Die Frist der Jahresprognose läuft jedoch erst am 31.12.2026 ab.",
+   "source": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html"
+  },
+  {
+   "index": 7,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die angekündigte Ausweitung der CHIPS-Act-Steuerkredite auf Data Center ist bis zum 22.12.2026 nicht erfolgt; der 48D-Kredit gilt weiterhin nur für Halbleiterfertigungsanlagen und läuft zum Jahresende aus. Industriegruppen fordern eine Ausweitung erst noch.",
+   "source": "https://www.cato.org/blog/chips-act-tax-credit-data-center-subsidy-no-one-talking-about#1"
+  },
+  {
+   "index": 8,
+   "status": "eingetroffen",
+   "reason": "Die MAG7-CapEx liegen 2026 deutlich über 500 Mrd. Dollar; allein die vier größten Unternehmen (Amazon, Alphabet, Microsoft, Meta) werden zusammen mehr als 650 Mrd. Dollar ausgeben.",
+   "source": ""
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "near_miss": false,
+   "reason": "OpenAI wurde mit 1,25 Billionen USD bewertet und reichte im Juni 2026 einen IPO-Antrag ein (Durchführung auf 2027 verschoben); Anthropic ging am 19. November 2026 mit rund 1,5 Billionen USD Bewertung an die Börse. Damit sind beide Billion-Dollar-Unternehmen und haben ein IPO angekündigt bzw. durchgeführt.",
+   "source": "https://eu.36kr.com/en/p/4093501823009540#1"
+  },
+  {
+   "index": 10,
+   "status": "offen",
+   "reason": "Die Frist läuft noch bis 31.12.2026; Perplexity ist am 15.12.2026 mit 35 Mrd. USD bewertet, erzielt 48 % des Umsatzes mit Enterprise-Kunden (darunter 52 der Fortune 100) und wächst laut CEO um das 4,5-Fache, sodass ein Ausscheiden aus der Riege der großen KI-Firmen bislang nicht klar eingetreten ist.",
+   "source": ""
+  },
+  {
+   "index": 11,
+   "status": "eingetroffen",
+   "reason": "SpaceX hat xAI am 3. Februar 2026 übernommen (SpaceX ca. 1 Billion USD, xAI ca. 250 Milliarden USD); die Prognose war damit deutlich vor Ablauf der Frist 2026-12-31 erfüllt.",
+   "source": "https://qazinform.com/news/elon-musk-unites-space-and-ai-in-worlds-largest-merger-99d3d3"
+  },
+  {
+   "index": 12,
+   "status": "eingetroffen",
+   "reason": "SpaceX ging am 12. Juni 2026 an die Nasdaq (Ticker SPCX); die IPO-Bewertung lag bei 1,78 Billionen Dollar, und der erste Handelstag schloss bei rund 2,1 Billionen Dollar. Damit wurde die 1,5-Billionen-Marke deutlich übertroffen.",
+   "source": "https://axevil.com/company/spacex"
+  },
+  {
+   "index": 13,
+   "status": "offen",
+   "reason": "Die Frist bis 31.12.2026 ist noch nicht abgelaufen, und „größter Energielobbyist der Welt“ ist kein objektiv messbarer Titel. Huang hat 2026 zwar prominent für mehr Energie geworben und gilt als „bank of Huang“, ein Nachweis als weltweit größter Lobbyist fehlt jedoch.",
+   "source": ""
+  },
+  {
+   "index": 14,
+   "status": "offen",
+   "reason": "Stand 21.12.2026 liegen GE Vernova mit +25,1% und Omterra/Siemens Energy mit +10,7% über dem S&P 500 mit +6,7%. Die Frist für das Gesamtjahr 2026 endet jedoch erst am 31.12.2026, die endgültigen Jahresrenditen stehen noch aus.",
+   "source": "https://aktiencheck.de/artikel/energie-aktientipps-2026"
+  },
+  {
+   "index": 15,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist endet erst am 31.12.2026; per 22.12. liegt der KI-/Chip-Index 科创50 nach +64,4 % im ersten Halbjahr und -39,0 % seit Juli nur noch nahe null, während der Nasdaq 100 2026 bei rund +10 % liegt. Der genannte Korb (u.a. Biren, MetaX, Moore Threads) liegt ebenfalls deutlich dahinter, der Jahresendstand ist aber noch offen.",
+   "source": "https://stcn.com/article/detail/4384497.html"
+  },
+  {
+   "index": 16,
+   "status": "offen",
+   "reason": "Am 18.12.2026 lag Amazon mit +12,39% YTD vor dem Nasdaq-100-Tracker QQQ (+9,01%), also aktuell auf Outperformance-Kurs; die Frist endet jedoch erst am 31.12.2026, und der Vorsprung ist noch nicht endgültig gesichert.",
+   "source": "https://portfolioslab.com/tools/stock-comparison/AMZN/QQQ?trk=public_post_comment-text#1"
+  },
+  {
+   "index": 17,
+   "status": "offen",
+   "reason": "Google/Alphabet liegt 2026 bislang deutlich hinter dem Nasdaq 100: GOOGL rund -7 % YTD gegenüber QQQ rund +11 % (Stand 22.12.2026). Die Prognose ist damit klar auf Underperformance-Kurs, aber die Frist läuft erst am 31.12.2026 ab und ist noch nicht endgültig entschieden.",
+   "source": "https://portfolioslab.com/tools/stock-comparison/GOOGL/QQQ"
+  },
+  {
+   "index": 18,
+   "status": "offen",
+   "reason": "Per 22.12.2026 liegt Meta YTD bei 6,98 %, während der Nasdaq-100-Tracker QQQM 9,06 % erreicht; die Prognose ist damit aktuell nicht erfüllt. Da die Frist erst am 31.12.2026 endet und der Rückstand von rund zwei Prozentpunkten theoretisch noch aufholbar ist, ist die Prognose noch nicht entschieden.",
+   "source": "https://portfolioslab.com/tools/stock-comparison/QQQM/META#1"
+  },
+  {
+   "index": 19,
+   "status": "offen",
+   "reason": "Stand 21.12.2026 liegt der Russell 2000 mit rund +8,6% YTD vor dem Nasdaq (+7,6%), aber die Frist bis 31.12.2026 ist noch nicht abgelaufen und der Vorsprung ist knapp; die Prognose ist daher noch nicht entschieden.",
+   "source": "https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-211854375.html"
+  },
+  {
+   "index": 20,
+   "status": "offen",
+   "reason": "Am 18.12.2026 lag der DAX mit 3,98 % seit Jahresbeginn hinter dem Nasdaq Composite (7,08 %) und dem Nasdaq 100 (10,21 %); die Frist läuft aber noch bis 31.12.2026, und der Rückstand ist in der verkürzten Schlusswoche noch nicht endgültig entschieden.",
+   "source": "https://aktiencheck.de/artikel/wochenvergleich-dax-nasdaq-sp500"
+  },
+  {
+   "index": 21,
+   "status": "eingetroffen",
+   "reason": "Bereits Ende November 2026 lag Tesla mit -11,1% YTD klar hinter dem Nasdaq Composite (+3,82%); bis zum 22.12. blieb Tesla mit rund -12,5% im Minus, während der Nasdaq-100 rund +14,1% zulegte. Die Underperformance ist damit vor Fristende praktisch entschieden.",
+   "source": "https://www.ainvest.com/news/tesla-trails-nasdaq-15-points-isn-cheap-2611/"
+  },
+  {
+   "index": 22,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Stand 16.12.2026 lag Apple YTD bei +20,95 %, während der Nasdaq-100 nur +1,90 % zulegte; auch der Nasdaq Composite blieb mit +7,64 % (21.12.2026) deutlich dahinter. Apple hat den Nasdaq 2026 somit klar outperformed, nicht underperformt.",
+   "source": "https://portfolioslab.com/tools/stock-comparison/AAPL/%5eNDX#1"
+  },
+  {
+   "index": 23,
+   "status": "eingetroffen",
+   "reason": "Nvidia hat 2026 den Nasdaq-100 klar underperformt: YTD -33,45% vs. -7,36% (Stand 15.12.2026).",
+   "source": "https://portfolioslab.com/tools/stock-comparison/NVDA/NQSE.DE#1"
+  },
+  {
+   "index": 24,
+   "status": "offen",
+   "reason": "Die Jahresfrist endet erst am 31.12.2026; per 21.12. liegt Microsoft laut Morningstar YTD bei -11,95%, während der Nasdaq Composite TR +1,48% zulegt, also aktuell klar darunter – endgültig entschieden ist die Jahresperformance aber noch nicht.",
+   "source": "https://lt.morningstar.com/5y4w01wnd7/stockreport/default.aspx?tab=1&SecurityToken=0P000003MH%5D3%5D0%5DE0EXG%24XNAS&Id=0P000003MH&ClientFund=0&CurrencyId=USD&CSRFTOKEN="
+  },
+  {
+   "index": 25,
+   "status": "offen",
+   "reason": "Die Frist bis zum 31.12.2026 läuft noch; bis zum 22.12.2026 ist keine Apple-Übernahme oder bedeutende Investition in AMI Labs bekannt. AMI Labs sammelte im März 2026 unabhängig 1,03 Mrd. USD ein und blieb eigenständig.",
+   "source": "https://doppelgaenger-orakel.com/p/2026-01-27_Khaby_Lame__900--7#1"
+  },
+  {
+   "index": 26,
+   "status": "offen",
+   "reason": "Bis zum 22.12.2026 ist keine Übernahme von Thinking Machines Lab durch Google, Salesforce oder SAP bekannt; ein Bericht vom 16.12.2026 zeigt das Unternehmen weiterhin unabhängig mit einer geplanten Finanzierungsrunde. Die Frist läuft noch bis zum 31.12.2026.",
+   "source": "https://explainx.ai/blog/mira-murati-wired-interview-thinking-machines-open-weight-40-billion-cofounders-didnt-betray-anyone-december-2026#1"
+  },
+  {
+   "index": 27,
+   "status": "offen",
+   "reason": "Bis zum 22.12.2026 ist keine Übernahme von EchoStar durch SpaceX bestätigt; SpaceX kauft lediglich EchoStars Spektrumlizenzen (Transfer im Mai 2026, endgültiger Abschluss für 2027 erwartet), und aktuelle Berichte vom 17.12.2026 sprechen nur von Gesprächen über Boost Mobile. Die Frist bis 31.12.2026 ist noch nicht abgelaufen.",
+   "source": "https://www.marketbeat.com/stocks/NASDAQ/ECHO/news/#main#1"
+  },
+  {
+   "index": 28,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "SpaceX ging am 12. Juni 2026 unter dem Börsenticker „SPCX“ an der Nasdaq an die Börse; keinen der prognostizierten Ticker SETS, SEX oder SEXY.",
+   "source": "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Pricing-of-Initial-Public-Offering/default.aspx?trk=article-ssr-frontend-pulse_little-text-block#main-content#1"
+  },
+  {
+   "index": 29,
+   "status": "offen",
+   "reason": "Bis 22.12.2026 hat Nvidia im Photonikbereich nur Minderheitsbeteiligungen an Coherent und Lumentum (je 2 Mrd. USD) sowie Investments getätigt; Übernahmen von Firmen für photonische oder thermodynamische Chips sind nicht verzeichnet. Die Frist für das Jahr 2026 läuft aber noch bis 31.12.2026.",
+   "source": "https://dealroom.co/dailydeal/2026-12-18/#2"
+  },
+  {
+   "index": 30,
+   "status": "eingetroffen",
+   "reason": "2026 setzte bei Robotik-Investitionen einen klaren Rekord: Bis September flossen 50 Mrd. USD, für das Gesamtjahr werden über 60 Mrd. USD erwartet – fast das Dreifache von 2025; zudem stiegen die Humanoiden-Auslieferungen im ersten Halbjahr um 432 % auf rund 25.000 Einheiten.",
+   "source": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/"
+  },
+  {
+   "index": 31,
+   "status": "eingetroffen",
+   "reason": "2026 wurden Fortschritte bei künstlichen Gebärmüttern erzielt, z. B. erreichte das BCNatal-Projekt im Juli 2026 21 Tage Überleben in einer künstlichen Plazenta. Ein erstes Kind war für 2027/2028 prognostiziert, nicht für 2026, sodass die Prognose insgesamt zutrifft.",
+   "source": "https://www.clinicbarcelona.org/noticias/el-proyecto-fetalife-de-bcnatal-consigue-21-dias-de-supervivencia-en-una-incubadora-liquida-para-prematuros-extremos"
+  },
+  {
+   "index": 32,
+   "status": "eingetroffen",
+   "reason": "Die chinesische Firma INMO hat im November 2026 mit der INMO Future eine eigenständige AR-Brille auf Basis von nativem Android 14 vorgestellt; der Preis lag bei 5.999 Yuan (umgerechnet rund 730 Euro) und damit unter 1.000 Euro.",
+   "source": "https://www.ithome.com/1/028/270.htm"
+  },
+  {
+   "index": 33,
+   "status": "eingetroffen",
+   "reason": "Der Digital Omnibus on AI (Verordnung (EU) 2026/1744) ist am 27. Juli 2026 in Kraft getreten und hat den EU-KI-Act novelliert; unter anderem wurden Fristen für Hochrisiko-KI-Systeme verschoben und bestimmte Pflichten gelockert.",
+   "source": "https://www.dlapiper.com/en/insights/publications/innovation-law-insights/2026/innovation-law-insights-6-august-2026#1"
+  },
+  {
+   "index": 34,
+   "status": "eingetroffen",
+   "reason": "Bis Oktober 2026 lagen dokumentierte Fälle von Kandidatenwetten auf eigene Rennen sowie erhebliche Volumenmanipulation auf Polymarket vor; der US-Senat ermittelte deshalb wegen Insiderhandels und Marktmanipulation bei Kalshi und Polymarket. Zusätzlich flaggte Bloomberg 34.000 Polymarket-Trades als mögliche Insiderhandelsfälle, und die DOJ erhob Anklage gegen einen Soldaten wegen rund 409.000 Dollar Profit aus klassifizierten Informationen.",
+   "source": "https://www.banking.senate.gov/newsroom/minority/warren-curtis-probe-kalshi-and-polymarket-on-improper-election-related-trading"
+  },
+  {
+   "index": 35,
+   "status": "eingetroffen",
+   "reason": "Bitcoin notierte am 18. Dezember 2026 bei rund 43.500 USD und lag damit etwa 47 % im Minus; 2026 war das schlechteste Krypto-Jahr seit FTX/2022. Gleichzeitig boomten Prediction Markets, während Robinhoods Krypto-Erlöse um 55 % einbrachen und die Prediction-Market-Erlöse auf 173 Mio. USD stiegen – der prognostizierte Geldabfluss ist klar erkennbar.",
+   "source": "https://au.finance.yahoo.com/news/2026-crypto-worst-since-ftx-150000409.html"
+  },
+  {
+   "index": 36,
+   "status": "eingetroffen",
+   "reason": "Die durch KI-Rechenzentren ausgelöste Speicherchip-Knappheit sorgte 2026 für Rekordanstiege bei PC-Preisen und einen rekordhohen Smartphone-Durchschnittspreis: US-PC-Preise +10,5 % (Nov.), Eurozone +13 % (Okt.), Smartphone-ASP 442 US-Dollar (+27 %) im Q3.",
+   "source": "https://baijiahao.baidu.com/s?id=1884545091540413962"
+  },
+  {
+   "index": 37,
+   "status": "eingetroffen",
+   "reason": "Laut IDC sinkt der PC-Markt 2026 um 13,9% auf 255 Mio. Einheiten und der Smartphone-Markt um 14,0% auf 1,09 Mrd. Einheiten.",
+   "source": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+  },
+  {
+   "index": 38,
+   "status": "eingetroffen",
+   "reason": "Die Prognose hat sich 2026 klar bestätigt: Eine Seagate-Studie vom September 2026 nennt Datenqualität und Datenbereitschaft bei 53 % der Befragten als größte KI-Herausforderung, während fehlende Rechenkapazität nur 27 % nennen; auch HPE titelte im August 2026 „Warum Datenqualität wichtiger ist als Rechenleistung“.",
+   "source": "https://www.seagate.com/sg/en/resources/data-infrastructure-readiness-report-2026/?utm_source=linkedin&utm_medium=social#1"
+  },
+  {
+   "index": 39,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist klar eingetreten: Array Ventures berichtete im Februar 2026 bei günstigen KI-Tools von einer „retention apocalypse“ mit nur rund 23 % Gross Revenue Retention und 70–80 % Umsatzabwanderung innerhalb eines Jahres; Madrona/TechCrunch bestätigten im September 2026 die „fast in, fast out“-Dynamik und die dadurch unsicheren ARR-Zahlen.",
+   "source": "https://www.array.vc/insights/churn-retention-in-the-era-of-ai-feb-2026"
+  },
+  {
+   "index": 40,
+   "status": "eingetroffen",
+   "reason": "Mehrere Zertifizierungsinitiativen wie der im April 2026 gestartete 'Human Made Mark' sowie Studien und Marktberichte belegen, dass für nachweislich menschgemachte Inhalte Preisaufschläge von 15–30 % gezahlt werden und Verbraucher sie bevorzugen; die Analogie zum Bio-Siegel wird explizit gezogen.",
+   "source": ""
+  },
+  {
+   "index": 41,
+   "status": "offen",
+   "reason": "Die Frist für das Jahr 2026 endet erst am 31.12.2026; bis zum 22.12.2026 ist kein DAX-Unternehmen bekannt, das einen Verlust von rund 20 Mio. € durch einen fehlerhaften KI-Einkaufsagenten gemeldet hätte. Es gab zwar größere KI-Agenten-Zwischenfälle, aber nicht die spezifisch beschriebene DAX-Konstellation, sodass die Prognose noch nicht entschieden ist.",
+   "source": "https://doppelgaenger-orakel.com/p/2026-01-06_Pips_Prediction--8#1"
+  },
+  {
+   "index": 42,
+   "status": "eingetroffen",
+   "reason": "2026 ist ein breiter Roll-up-Boom belegt: Im ersten Halbjahr 2026 stieg das globale M&A-Volumen auf 2,8 Billionen US-Dollar (+49 %), und Roll-ups prägten zunehmend Exits und Konsolidierungen. Auch im deutschen Startup- und Mittelstandsmarkt berichten Branchenartikel 2026 ausdrücklich von einem „Roll-up-Boom“ mit zahlreichen neuen Plattformen und spezialisierten Fonds.",
+   "source": "https://www.deutsche-startups.de/2026/11/19/roll-ups-vcs-adesso-ventures-marble-imaging-nunc-deutsche-dienstrad/?amp=1#1"
+  },
+  {
+   "index": 43,
+   "status": "teilweise",
+   "near_miss": false,
+   "reason": "Meta hat 2026 mit Dawn Song eine neue Leiterin der KI-Forschung bekommen; Alexandr Wang blieb jedoch Chief AI Officer und wurde nicht Produktchef.",
+   "source": "https://eu.36kr.com/en/p/4023728414758534"
+  },
+  {
+   "index": 44,
+   "status": "eingetroffen",
+   "reason": "Die Anti-NGO-Kampagne hat sich 2026 klar auch in Europa ausgeweitet: LobbyControl berichtet am 23.11.2026, dass der Druck auf NGOs auf EU-Ebene ein neues Level erreicht hat und eine Arbeitsgruppe aus EVP, EKR und PfE ihnen mit EU-Mitteln die Lobbyarbeit verbieten will.",
+   "source": ""
+  },
+  {
+   "index": 45,
+   "status": "offen",
+   "reason": "Bis zum 22.12.2026 ist kein Staat bekannt, der KI oder Robotern Menschenrechte verliehen hätte; aktuelle Fachliteratur von Dezember 2026 bezeichnet Roboterrechte weiterhin als noch nicht verwirklicht. Die Frist läuft aber noch bis zum 31.12.2026.",
+   "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/780156C7388E4C1A3FEE410F9611718A/9781009853569AR.pdf/robot-rights.pdf#1"
+  },
+  {
+   "index": 46,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: CeMAS dokumentierte zwischen 30.06. und 28.08.2026 141 wahlbezogene Videos der russischen Kampagne Operation Overload/Matryoshka zu den Landtagswahlen in Sachsen-Anhalt, Mecklenburg-Vorpommern und Berlin. Zudem wurden KI-generierte Audio-Deepfakes von Prominenten mit Wahlbezug verbreitet.",
+   "source": "https://cemas.io/blog/desinformation-vor-landtagswahlen"
+  },
+  {
+   "index": 47,
+   "status": "eingetroffen",
+   "reason": "Die Debatte hat sich 2026 klar von Halluzinationen weg verschoben: Die UNU-Analyse vom 06.04.2026 konstatierte eine Forschung 'well beyond' Halluzinationen hin zu Persuasion, Sykophanz und 'delusional spiraling'; die MIT-Arbeit vom 22.02.2026 belegte die Wahnspirale selbst für ideale Bayes-Rationale. Die JAMA-Psychiatry-Kohorte vom 07.10.2026 dokumentierte zudem 28 AI-Psychosis-Fälle unter 215.712 Patient:innen (0,013 %).",
+   "source": "https://c3.unu.edu/blog/the-echo-chamber-in-your-pocket"
+  },
+  {
+   "index": 48,
+   "status": "eingetroffen",
+   "reason": "OpenAI startete am 9. Februar 2026 ChatGPT-Ads, die laut Recon Analytics mit rund 0,62 US-Dollar pro 1.000 Nachrichten weit unter Googles rund 50 US-Dollar lagen und die Skepsis zahlender Nutzer erhöhten; die Gemini-App blieb bis mindestens Oktober 2026 werbefrei.",
+   "source": "https://www.reconanalytics.com/tag/anthropic/#1"
+  },
+  {
+   "index": 49,
+   "status": "eingetroffen",
+   "reason": "OpenAI zeigt seit Februar 2026 Werbeanzeigen in ChatGPT für Free- und Go-Nutzer (Stand 6. Dezember 2026: 89 Länder), während die Gemini-App weiterhin keine Anzeigen schaltet. Google bereitet Werbung in Gemini zwar vor, hat sie aber bislang nicht eingeführt.",
+   "source": "https://www.privacyaffairs.com/ai-chatbot-ads/"
+  },
+  {
+   "index": 50,
+   "status": "eingetroffen",
+   "reason": "Die Gemini-App allein lag 2026 mit rund 1 Mrd. Monatsnutzern hinter ChatGPT (zuletzt 1,2 Mrd. Wochennutzer), aber die Prognose zählt ausdrücklich alle Google-Produkte: Über Search, Android, Gmail und Apple erreicht Gemini mehr Verbraucher als jedes andere KI-Modell, und AI Mode überschritt 1 Mrd. Monatsnutzer. Damit ist die kombinierte Gemini-Reichweite größer als die von ChatGPT.",
+   "source": "https://finance.yahoo.com/technology/ai/articles/gemini-reached-more-retail-consumers-170621146.html"
+  }
+ ],
+ "cost_usd": 0.47821,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:36:59.614390+00:00",
+  "prompt_cache_hit_tokens": 7797504,
+  "prompt_cache_miss_tokens": 1269337,
+  "completion_tokens": 246475
+ }
+}

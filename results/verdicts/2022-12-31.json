@@ -1,0 +1,69 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple hat die Vision Pro zwar am 5. Juni 2023 vorgestellt, sie war aber erst ab 19. Januar 2024 vorbestellbar und wurde ab 2. Februar 2024 ausgeliefert. 2023 konnte Glöckler daher noch kein Geld für eine Brille an Apple überweisen.",
+   "source": "https://doppelgaenger-orakel.com/p/2022-12-31_210___Jahresr_c--0#1"
+  },
+  {
+   "index": 1,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Bezos kehrte 2023 nicht als Amazon-CEO zurück; Andy Jassy blieb durchgehend CEO, während Bezos Executive Chairman blieb.",
+   "source": "https://doppelgaenger-orakel.com/p/2022-12-31_210___Jahresr_c--1"
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Apple hat Snap 2023 nicht gekauft; Snap blieb ein unabhängiges börsennotiertes Unternehmen und eine Übernahme kam nie zustande.",
+   "source": "https://doppelgaenger-orakel.com/p/2025-12-31_Jahresr_ckblick--11#1"
+  },
+  {
+   "index": 3,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Die erwartete Fortsetzung der großen Exklusiv- und Megadeals blieb 2023 aus: Spotify verabschiedete sich vom Exklusivmodell, beendete nicht verlängerte Deals (u. a. Archewell nach einem 20-Mio.-US-Dollar-Deal) und der neue Trevor-Noah-Podcast startete plattformübergreifend; Branchenvertreter bezeichneten das exklusive Megadeal-Modell bereits im Februar 2023 als nicht mehr zeitgemäß.",
+   "source": "https://www.hollywoodreporter.com/business/digital/spotify-meghan-markle-harry-podcast-1235519656/"
+  },
+  {
+   "index": 4,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist ist abgelaufen, aber die tatsächlichen monatlichen Downloadzahlen für 2023 sind nicht öffentlich belegt. Die verfügbaren Angaben nennen nur über 50.000 Hörer pro Folge, was keine belastbare Aussage über die Monatsdownloads ermöglicht.",
+   "source": ""
+  },
+  {
+   "index": 5,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Im Juli 2023 lag der Podcast bei rund 330.000 Downloads pro Monat; das Ziel von über 650.000 monatlichen Downloads im Jahr 2023 wurde damit deutlich verfehlt.",
+   "target": 650000,
+   "actual": 330000,
+   "unit": "Downloads pro Monat",
+   "source": "https://doppelgaenger.ai/podcast/2023-07-26_269___Insolvenz#6"
+  },
+  {
+   "index": 6,
+   "status": "eingetroffen",
+   "reason": "Tesla hatte 2023 kein Robotaxi-Angebot: FSD war ein überwachtes Fahrassistenzsystem, und der erwartete Start kam nicht; der Cybercab wurde erst im Oktober 2024 vorgestellt, ein bezahlter Robotaxi-Service startete erst am 22. Juni 2025 in Austin.",
+   "source": ""
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "2023 wurde die EU-DMA anwendbar und im September 2023 wurden sechs Gatekeeper wie Apple, Alphabet, Meta, Amazon, Microsoft und ByteDance benannt; zudem verabschiedete die EU mit MiCA erstmals einen umfassenden Krypto-Regulierungsrahmen, und die SEC verklagte Binance und Coinbase im Juni 2023, während Binance im November 2023 einen 4,3-Mrd.-Dollar-Vergleich mit US-Behörden schloss.",
+   "source": ""
+  }
+ ],
+ "cost_usd": 0.10639,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:11:15.380892+00:00",
+  "prompt_cache_hit_tokens": 1990912,
+  "prompt_cache_miss_tokens": 187849,
+  "completion_tokens": 28507
+ }
+}

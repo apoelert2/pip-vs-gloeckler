@@ -1,0 +1,93 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "eingetroffen",
+   "reason": "Der Cloud-Infrastrukturmarkt wuchs 2023 um 19 % auf rund 270 Mrd. US-Dollar; im Q4 2023 beschleunigte sich das Wachstum auf 20 %, getragen von generativer KI, und Synergy Research sprach vom bis dahin größten sequenziellen Quartalszuwachs. Laut Synergy dürften sich die Wachstumsraten anschließend auf hohem Niveau stabilisieren, also nicht mehr an das frühere Tempo anknüpfen.",
+   "source": "https://www.channelpartner.de/a/print/noimages/microsoft-verkuerzt-abstand-zu-aws,3698364#1"
+  },
+  {
+   "index": 1,
+   "status": "eingetroffen",
+   "reason": "OpenAI ist 2023 tatsächlich sehr stark gewachsen: Der annualisierte Umsatz stieg von 28 Mio. USD im Jahr 2022 auf über 1,6 Mrd. USD Ende 2023, und die Bewertung erhöhte sich von rund 29 Mrd. auf 86 Mrd. USD.",
+   "source": ""
+  },
+  {
+   "index": 2,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Microsoft investierte 2023 rund 10 Mrd. Dollar in OpenAI und hielt laut Reuters 49 % an der For-Profit-Betriebsgesellschaft; der beschriebene Deal kam thus entgegen der Prognose zustande.",
+   "source": "https://www.reuters.com/5f374b32b07b/technology/openai-investors-considering-suing-board-after-ceos-abrupt-firing-sources-2023-11-20/#1"
+  },
+  {
+   "index": 3,
+   "status": "eingetroffen",
+   "reason": "Die Prognose ist eingetroffen: Nach Einführung von Bing AI/Chat im Februar 2023 stieg Bings globaler Suchmarktanteil bis Dezember 2023 laut StatCounter nur von 2,81 % auf 3,37 % – also um 0,56 Prozentpunkte und damit kaum messbar.",
+   "source": "https://assets.theregister.com/2024/01/18/bing_ai_search/?td=keepreading#1"
+  },
+  {
+   "index": 4,
+   "status": "offen",
+   "reason": "Die Daten bis 2026 stützen die Prognose: 95 % der ChatGPT-Nutzer nutzen weiterhin Google, generative KI ergänzt die klassische Suche eher als sie zu ersetzen, der Wandel verläuft graduell. Ob die Ablösung tatsächlich rund zehn Jahre dauert, ist aber erst mit Ablauf der Frist 2033 abschließend entschieden.",
+   "source": "https://aisearch.similarweb.com/blog/is-ai-replacing-search/"
+  },
+  {
+   "index": 5,
+   "status": "offen",
+   "reason": "Die Prognose bezieht sich auf einen Zeithorizont von 10–15 Jahren (ca. 2033–2038); im Dezember 2026 ist diese Frist noch nicht erreicht. Zwar gibt es bereits erste Anzeichen für eine Aufwertung authentischer Erlebnisse und eine Gegenbewegung zu KI-Inhalten, doch der langfristige Verlauf ist noch nicht entschieden.",
+   "source": "https://doppelgaenger-orakel.com/p/2023-01-10_213____About_Yo--0#1"
+  },
+  {
+   "index": 6,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "2023 war bei der Wertschöpfung klar die Infrastruktur vorn: Nvidia erzielte in den ersten drei Quartalen 2023 rund 17,5 Mrd. US-Dollar Nettoeinkommen und legte an der Börse um 237 % zu; Anwendungen auf bestehende Produkte und native KI-Modelle blieben bei Umsatz und Gewinn deutlich dahinter zurück.",
+   "source": ""
+  },
+  {
+   "index": 7,
+   "status": "eingetroffen",
+   "reason": "Die erwartete Rabatt- und Lagerabbauphase trat 2023 ein: Die Modebranche baute hohe Lagerbestände über starke Rabatte ab (u. a. Zalando/H&M), und der Bekleidungspreisindex stieg mit +3,7% deutlich schwächer als die allgemeine Inflation (+5,9%).",
+   "source": "https://doppelgaenger-orakel.com/p/2023-01-10_213____About_Yo--7#1"
+  },
+  {
+   "index": 8,
+   "status": "falsch",
+   "near_miss": false,
+   "reason": "Das Q4 2022/23 fiel nicht ähnlich schwach aus wie das Q3: Der bereinigte EBITDA-Verlust halbierte sich von 43,1 Mio. € auf 22,3 Mio. € (Marge -5,4 % statt -7,8 %), und im Q1 2023/24 wurde mit 4,2 Mio. € bereits ein positives bereinigtes EBITDA erreicht.",
+   "source": "https://markets.businessinsider.com/news/stocks/eqs-news-about-you-holding-se-about-you-reports-solid-performance-and-reiterates-break-even-target-for-fy-2023-2024-despite-a-challenging-market-environment-1032316181"
+  },
+  {
+   "index": 9,
+   "status": "eingetroffen",
+   "reason": "Im darauffolgenden Quartal Q4 2022/23 (bis 28. Februar 2023) fiel die Bruttomarge auf 34,0 % (Vorjahr: 43,3 %); ABOUT YOU begründete dies mit Rabattaktionen infolge erhöhter Lagerbestände. Auch im Q1 2023/24 blieb die Bruttomarge mit 39,5 % (Vorjahr: 42,6 %) wegen anhaltend hoher Rabatte und Lagerbestände belastet.",
+   "source": ""
+  },
+  {
+   "index": 10,
+   "status": "eingetroffen",
+   "reason": "Im Geschäftsjahr 2023/24 (Ende 29. Februar 2024) wuchs der Umsatz um 1,6 % auf 1.935,2 Mio. € und das bereinigte EBITDA erreichte 3,2 Mio. € (0,2 % Marge), was der prognostizierten schwarzen Null bei weiterem Wachstum entspricht.",
+   "source": "https://corporate.aboutyou.de/en/newsroom/press-releases/a-successful-financial-year-about-you-grows-delivers-positive-free-cash-flow-and-reaches-adjusted-ebitda-break-even"
+  },
+  {
+   "index": 11,
+   "status": "eingetroffen",
+   "reason": "Bis Ende 2023 hatten alle großen Cloud- und KI-Anbieter eigene KI-Chips angekündigt oder eingeführt: Microsoft Maia 100 (November 2023), Google TPU v5p (Dezember 2023), Amazon Trainium 2 (November 2023) und Meta MTIA (Mai 2023). Der Trend zu anwendungsspezifischen ASICs war damit klar bestätigt, auch wenn Nvidia den Markt weiter dominierte.",
+   "source": ""
+  },
+  {
+   "index": 12,
+   "status": "eingetroffen",
+   "reason": "Die am 10.01.2023 angekündigte Palantir-Cloudflare-Kooperation blieb ohne bezifferbaren materiellen Umsatz- oder Ergebnisbeitrag; die direkte Prognoseauswertung bewertet sie als „Eingetroffen“ und konstatiert bis 2026 „no major disclosed revenue/value“ für beide Firmen.",
+   "source": "https://doppelgaenger-orakel.com/p/2023-01-10_213____About_Yo--8"
+  }
+ ],
+ "cost_usd": 0.14304,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-22T05:17:24.296344+00:00",
+  "prompt_cache_hit_tokens": 3834752,
+  "prompt_cache_miss_tokens": 390849,
+  "completion_tokens": 63197
+ }
+}
