@@ -171,13 +171,18 @@ def diarize():
     each("diar", ("audio",), fn)
 
 
+def speaker_of(s, turns):
+    """The diarization speaker with the most overlap with whisper segment s, or '?'."""
+    best = max(turns, key=lambda t: min(s["end"], t["end"]) - max(s["start"], t["start"]), default=None)
+    ov = best and min(s["end"], best["end"]) - max(s["start"], best["start"])
+    return best["speaker"] if ov and ov > 0 else "?"
+
+
 def label(segments, turns):
-    """Give each whisper segment the diarization speaker with the most overlap."""
+    """Give each whisper segment its diarization speaker; merge consecutive segments of one speaker."""
     out = []
     for s in segments:
-        best = max(turns, key=lambda t: min(s["end"], t["end"]) - max(s["start"], t["start"]), default=None)
-        ov = best and min(s["end"], best["end"]) - max(s["start"], best["start"])
-        spk = best["speaker"] if ov and ov > 0 else "?"
+        spk = speaker_of(s, turns)
         m, sec = divmod(int(s["start"]), 60)
         if out and out[-1][1] == spk:
             out[-1][2] += " " + s["text"]

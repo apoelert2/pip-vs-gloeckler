@@ -1,11 +1,15 @@
 """Merge extracted predictions and verdicts into site/data.json for the static dashboard."""
 import json
 import re
+import sys
 from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
+sys.path.insert(0, str(ROOT))
+from pipeline import speaker_of  # noqa: E402  same overlap rule as the transcript the LLM saw
+SOURCE = RESULTS / "predictions_thinking"  # chosen over predictions/: more found, leaves doubtful speakers open
 
 
 def seconds(mmss):
@@ -24,7 +28,7 @@ def words(text):
 
 
 def locate(quote, segments):
-    """Find the quote in the whisper segments -> seconds, or None if not found.
+    """Find the quote in the whisper segments -> (seconds, segment), or None if not found.
 
     The LLM's own 'time' is the start of the speaker's turn (label() merges segments), which can be minutes early.
     Within a segment the time is interpolated by word position; 2 s lead so the jump lands just before the quote.
@@ -35,7 +39,7 @@ def locate(quote, segments):
     if not q or m.size < min(len(q), 5):
         return None  # shortcut: needs 5 consecutive matching words; paraphrased quotes stay unverified
     _, seg, i, n = flat[max(0, m.a - m.b)]  # step back to where the quote itself starts
-    return max(0, int(seg["start"] + (seg["end"] - seg["start"]) * i / n) - 2)
+    return max(0, int(seg["start"] + (seg["end"] - seg["start"]) * i / n) - 2), seg
 
 
 def mmss(t):
@@ -44,23 +48,34 @@ def mmss(t):
 
 def build():
     episodes = {e["id"]: e for e in json.loads((RESULTS / "episodes.json").read_text())}
-    rows, stats = [], {"verified": 0, "moved": 0, "unverified": 0}
-    for f in sorted((RESULTS / "predictions").glob("*.json")):
+    # reviewed speaker maps for episodes where the two extraction runs disagreed (docs/adr/0002)
+    reviewed = json.loads((RESULTS / "speakers.json").read_text())
+    rows, stats = [], {"verified": 0, "moved": 0, "unverified": 0, "reassigned": 0}
+    for f in sorted(SOURCE.glob("*.json")):
         ep = episodes[f.stem]
         verdicts_file = RESULTS / "verdicts" / f.name
         verdicts = {v["index"]: v for v in json.loads(verdicts_file.read_text())} if verdicts_file.exists() else {}
         transcript = ROOT / "data" / "transcript" / f.name
         segments = json.loads(transcript.read_text()) if transcript.exists() else []
+        diar = ROOT / "data" / "diar" / f.name
+        turns = json.loads(diar.read_text()) if diar.exists() else []
+        smap = reviewed.get(ep["id"], {}).get("map")
         for i, p in enumerate(json.loads(f.read_text()).get("predictions", [])):
-            if p.get("speaker") not in ("Pip", "Glöckler") or p.get("hedging") == "Scherz":
-                continue  # jokes and unattributed claims are not scored
             v = verdicts.get(i, {})
-            found = locate(p.get("quote", ""), segments)
+            hit = locate(p.get("quote", ""), segments)
+            found = hit and hit[0]
+            speaker = p.get("speaker")
+            if smap:  # reviewed episode: the voice at the quote decides; unfound quotes can't be attributed
+                new = smap.get(speaker_of(hit[1], turns), "unklar") if hit else "unklar"
+                stats["reassigned"] += new != speaker
+                speaker = new
+            if speaker not in ("Pip", "Glöckler") or p.get("hedging") == "Scherz":
+                continue  # jokes and unattributed claims are not scored
             at = seconds(p.get("time")) if found is None else found
             stats["unverified" if found is None else "verified"] += 1
             stats["moved"] += found is not None and abs(found - seconds(p.get("time"))) > 30
             rows.append({
-                "episode": ep["id"], "number": ep.get("number"), "title": ep["title"], "time": mmss(at), "time_checked": found is not None, "speaker": p["speaker"], "year": p.get("about_year"),
+                "episode": ep["id"], "number": ep.get("number"), "title": ep["title"], "time": mmss(at), "time_checked": found is not None, "speaker": speaker, "year": p.get("about_year"),
                 "claim": p.get("claim", ""), "quote": p.get("quote", ""), "topic": p.get("topic", "Sonstiges"),
                 "hedging": p.get("hedging", ""), "deadline": p.get("deadline"),
                 "audio": f"{ep['url']}#t={at}",  # media fragment: jumps to the moment
@@ -68,14 +83,14 @@ def build():
             })
     (ROOT / "site" / "data.json").write_text(json.dumps(rows, ensure_ascii=False))
     print(len(rows), "predictions ->", ROOT / "site" / "data.json")
-    print(f"time markers: {stats['verified']} found in transcript ({stats['moved']} moved > 30 s), {stats['unverified']} not found")
+    print(f"time markers: {stats['verified']} found in transcript ({stats['moved']} moved > 30 s), {stats['unverified']} not found; {stats['reassigned']} speakers changed by review")
 
 
 if __name__ == "__main__":
     segs = [{"start": 100.0, "end": 110.0, "text": "Hallo zusammen, heute geht es um Prognosen."},
             {"start": 110.0, "end": 120.0, "text": "Ich glaube, Microsoft wird kein gutes Jahr haben, sagt Pip."}]
-    assert locate("Ich glaube, Microsoft wird kein gutes Jahr haben", segs) == 108
-    assert locate("glaube Microsoft wird kein gutes", segs) == 109  # quote starting mid-segment: interpolated
+    assert locate("Ich glaube, Microsoft wird kein gutes Jahr haben", segs) == (108, segs[1])
+    assert locate("glaube Microsoft wird kein gutes", segs)[0] == 109  # quote starting mid-segment: interpolated
     assert locate("Amazon kauft Netflix im Sommer", segs) is None and mmss(3910) == "65:10"
     assert seconds("1:02:03") == 3723 and seconds("65:10") == 3910 and seconds(None) == seconds("x") == 0
     build()

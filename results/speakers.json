@@ -1,0 +1,103 @@
+{
+ "2021-12-24": {
+  "map": {
+   "SPEAKER_00": "Gast",
+   "SPEAKER_01": "Glöckler",
+   "SPEAKER_02": "Pip"
+  },
+  "confidence": "mittel",
+  "evidence": [
+   "[17:22] SPEAKER_02: 'Shopee ... wo ich investiert bin', long HubSpot/SEA/Semrush analysis -> analyst Pip",
+   "[36:41] SPEAKER_02 moderates/asks 'Möchtest du die nochmal analysieren' but also does deep dives; same ID is the SEA analyst in 2022-01-07 (Pip)",
+   "[00:30] SPEAKER_01: 'kannst du mir erklären, warum es hochgeht' -> questioner/host role Glöckler",
+   "[46:20] SPEAKER_00: 'mein Name ist Theo Pham ... Trends mit Theo' -> external disclaimer voice = Gast"
+  ]
+ },
+ "2021-12-31": {
+  "map": {
+   "SPEAKER_00": "Pip",
+   "SPEAKER_01": "Pip",
+   "SPEAKER_02": "Glöckler",
+   "SPEAKER_03": "Pip"
+  },
+  "confidence": "mittel",
+  "evidence": [
+   "[09:40] SPEAKER_00: 'Philipp Glöckler hat sich letztes Jahr wie folgt eingelassen ... Glöckler liest am Telefon mit' -> 00 is not Glöckler",
+   "[10:06] SPEAKER_01 asks 'Grundaussage von dir ... Apple Car'; [10:36] SPEAKER_02: 'meine Prediction ... Apple-Wette' -> 02 Glöckler, 01/00 Pip",
+   "[00:25] SPEAKER_00 continues SPEAKER_01's opening exchange (00 and 01 are one person)",
+   "[65:21] SPEAKER_02 to 03: 'kleine Kandidaten ... an denen du dich immer abarbeitest' ; [65:48] SPEAKER_03 explains C3 AI etc. -> 03 Pip",
+   "[49:49] SPEAKER_02: 'ich habe ja deine Aktien nachgekauft' -> 02 follows Pip's picks = Glöckler"
+  ]
+ },
+ "2022-01-07": {
+  "map": {
+   "SPEAKER_00": "Glöckler",
+   "SPEAKER_01": "Gast",
+   "SPEAKER_02": "Pip"
+  },
+  "confidence": "mittel",
+  "evidence": [
+   "[64:25] SPEAKER_00: 'Pip, herzlichen Dank' and [65:52] 00 does the sign-off -> 00 Glöckler",
+   "[00:29] SPEAKER_00: 'Gestern ... in Hamburg ... Alster' (Glöckler = Hamburg, cf. 2023-01-03 'wohne ... in Hamburg' by Glöckler-side ID); 'für die Details bist du ja zuständig' -> 00 talks to analyst",
+   "[18:56],[21:19],[33:30] SPEAKER_02: long SEA/HubSpot/insider-trading analysis, 'wenn eine Aktie mehr als 10% verliert ... bei mir höchstens eine halbe Stunde' -> Pip",
+   "[28:01] SPEAKER_01: 'Ich bin Jens Tönnesmann ... ZEIT' -> Gast (disclaimer clip); first line of 02 'Pip, wie sieht dein Depot aus?' is turn-edge noise (Glöckler greeting merged into Pip's answer)"
+  ]
+ },
+ "2022-12-31": {
+  "map": {
+   "SPEAKER_01": "Pip",
+   "SPEAKER_02": "Glöckler",
+   "SPEAKER_03": "Pip"
+  },
+  "confidence": "mittel",
+  "evidence": [
+   "[08:06] SPEAKER_02: 'werde ich schon Geld an Apple überwiesen haben, um eine Brille ... 3000 Euro' -> Glöckler (Apple-glasses is his bet in 2023-01-03/06)",
+   "[31:09] SPEAKER_01: 'weil ich irgendwie Sektoren nicht rotiere ... unprofitable Wachstumsaktien' -> Pip",
+   "[00:00] SPEAKER_02 opens 'Folge 210' (Glöckler opens in 2023-12-29 too)",
+   "[41:20] SPEAKER_03: single turn, disclaimer read + continuation of the 01 speech ('und versuchen natürlich' in 01 at 42:09) -> split of Pip (low confidence)"
+  ]
+ },
+ "2023-01-03": {
+  "map": {
+   "SPEAKER_00": "Pip",
+   "SPEAKER_01": "Pip",
+   "SPEAKER_02": "Glöckler",
+   "SPEAKER_03": "Glöckler"
+  },
+  "confidence": "mittel",
+  "evidence": [
+   "[18:46] SPEAKER_03: 'Porno mit Pip in der Hauptrolle ... deine Stimme' and [19:47] SPEAKER_02: 'AI-Podcast mit Pip vs. Thelen' -> 02/03 not Pip",
+   "[20:15] SPEAKER_03 restates 02's sentence ('Ich wollte eigentlich sagen ... Signaling') -> 02 and 03 same person",
+   "[37:14] SPEAKER_02: 'Apple bringt eine Brille raus und ich werde sie kaufen'; [54:17] SPEAKER_03: 'dann wohne ich hinter dem Mond in Hamburg' + Indoor golf -> Glöckler",
+   "[72:38] SPEAKER_01: 'Meine Prognose 2024: in jedem zweiten Podcast Indoor-Golf auf dem Apple-Headset' (teasing Glöckler); [26:21] 01 reads disclaimer; [94:11] 01 portfolio login 'Long Portfolio Tech und Wachstum' -> Pip",
+   "[31:28] SPEAKER_00: 'Mercado Libre ... Oscar Health ... Shopify, UiPath' picks -> Pip"
+  ]
+ },
+ "2023-01-06": {
+  "map": {
+   "SPEAKER_00": "Glöckler",
+   "SPEAKER_01": "Pip",
+   "SPEAKER_02": "Pip"
+  },
+  "confidence": "mittel",
+  "evidence": [
+   "[83:47] SPEAKER_01: 'Glückler schuld, wenn ich Unrecht hatte' -> 01 is not Glöckler; [92:56] 01 'meine Position mit einem Trading Stop Loss' -> Pip",
+   "[01:30] SPEAKER_00: 'ich habe E-Mail bekommen, dass die Brille wohl dieses Jahr kommt' (Glöckler's Apple-glasses theme); [83:13] 00 asks Pip about About You",
+   "[71:08] SPEAKER_02 (1 line) starts 'Alles könnt ihr auch nochmal unter doppelgänger.io', [71:38] SPEAKER_01 finishes 'slash Disclaimer nachlesen' -> 02 is a split of 01 (Pip)"
+  ]
+ },
+ "2023-12-29": {
+  "map": {
+   "SPEAKER_00": "Pip",
+   "SPEAKER_01": "Pip",
+   "SPEAKER_02": "Glöckler"
+  },
+  "confidence": "hoch",
+  "evidence": [
+   "[00:00] SPEAKER_02: 'Ich bin Philipp Glöckler und telefoniere zweimal die Woche mit Ph...' -> 02 Glöckler",
+   "[92:43] SPEAKER_02: 'Newsletter von Pip. Der schreibt uns einmal die Woche' -> 02 not Pip",
+   "[94:37] SPEAKER_01: 'Größte Position fast 30%', year performance of own portfolio, 'dein Zock-Portfolio' -> Pip",
+   "[14:54] SPEAKER_00 reads disclaimer, [15:23] SPEAKER_01 finishes 'Slash Disclaimer nachlesen' -> 00 is a split of 01, not a guest"
+  ]
+ }
+}

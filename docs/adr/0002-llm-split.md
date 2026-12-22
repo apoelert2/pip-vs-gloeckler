@@ -46,3 +46,12 @@ not assumed. After the main extraction, `extract_thinking` re-extracts every epi
 `results/predictions_thinking/`. It stops once its estimated cost reaches USD 5 (`THINKING_BUDGET_USD`, priced
 per call by peak/off-peak time). No Claude fallback for this optional stage. Phase 4 compares both on a sample
 and keeps the better one.
+
+## Addendum 2026-12-22: which extraction is used, reviewed speakers
+- The site is built from `results/predictions_thinking/`: 431 attributed predictions vs 399, and it marks doubtful
+  speakers "unklar" instead of guessing. `results/predictions/` stays as the comparison run.
+- In 7 of 30 episodes the two runs mapped the diarization voices differently (in #104 Pip and Glöckler were swapped).
+  A Sonnet agent decided those maps from the transcripts (name addressing, self-references, who opens the show), with
+  evidence per episode, in `results/speakers.json`; evidence spot-checked by hand.
+- For those episodes `tools/build_site.py` finds each quote in the transcript and takes the speaker from the voice
+  at that spot; a quote it cannot find there becomes "unklar" and is not scored. First build: 46 speakers changed.
