@@ -4,6 +4,7 @@ Each stage skips episodes whose output file already exists, so any run can be
 restarted. Run stages via run.sh (it sets the CUDA library paths per stage).
 """
 import email.utils
+import http.client
 import json
 import re
 import shutil
@@ -358,7 +359,7 @@ def verify():
             try:
                 v, u = deepseek_verify(prompt, key)
                 return v, u, deepseek_cost(u, datetime.now(timezone.utc))
-            except (ValueError, KeyError, urllib.error.URLError, TimeoutError):
+            except (ValueError, KeyError, urllib.error.URLError, TimeoutError, http.client.HTTPException):  # e.g. IncompleteRead
                 if attempt == 2:
                     raise
 

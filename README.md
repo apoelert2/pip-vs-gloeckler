@@ -26,7 +26,7 @@ Static site in `site/` (German UI, variant B "Ergebnistafel", see `docs/design/C
 ```bash
 python3 tools/build_site.py                          # results/ -> site/data.json (needs data/transcript/ for time checks)
 python3 tools/effort.py --site                       # time, tokens, cost -> site/effort.json (footer)
-python3 -m http.server 8765 --directory site         # open http://127.0.0.1:8765
+python3 -m http.server 8765 --bind 127.0.0.1 --directory site  # local only; open http://127.0.0.1:8765
 ```
 Time markers: the LLM's `time` is the start of the speaker's turn, often too early. The build looks each quote up in
 the whisper transcript and uses that moment; quotes it cannot find keep the LLM time and show „ab ca.“ on the site.
