@@ -81,7 +81,7 @@ def build():
                 "claim": p.get("claim", ""), "quote": p.get("quote", ""), "topic": p.get("topic", "Sonstiges"),
                 "hedging": p.get("hedging", ""), "deadline": p.get("deadline"),
                 "audio": f"{ep['url']}#t={at}",  # media fragment: jumps to the moment
-                "status": v.get("status", "offen"), "reason": v.get("reason", ""), "source": v.get("source", ""),
+                "status": v.get("status", "offen"), "near_miss": v.get("near_miss", False), "reason": v.get("reason", ""), "source": v.get("source", ""),
             })
     (ROOT / "site" / "data.json").write_text(json.dumps(rows, ensure_ascii=False))
     print(len(rows), "predictions ->", ROOT / "site" / "data.json")

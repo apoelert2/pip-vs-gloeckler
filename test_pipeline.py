@@ -98,7 +98,11 @@ real_urlopen = pipeline.urllib.request.urlopen
 try:
     pipeline.urllib.request.urlopen = fake_answer('```json\n{"status": "falsch", "reason": "r", "source": "https://a.de/x#2"}\n```', ["https://a.de/x#1"])
     v, _ = pipeline.deepseek_verify("p", "k")
-    assert v == {"status": "falsch", "reason": "r", "source": "https://a.de/x#2"}, v
+    assert v == {"status": "falsch", "near_miss": False, "reason": "r", "source": "https://a.de/x#2"}, v
+    pipeline.urllib.request.urlopen = fake_answer('{"status": "falsch", "near_miss": true, "reason": "22.000 von 25.000"}', [])
+    assert pipeline.deepseek_verify("p", "k")[0]["near_miss"] is True
+    pipeline.urllib.request.urlopen = fake_answer('{"status": "eingetroffen", "near_miss": true, "reason": "r"}', [])
+    assert pipeline.deepseek_verify("p", "k")[0]["near_miss"] is False  # near miss only qualifies a miss
     pipeline.urllib.request.urlopen = fake_answer('{"status": "vielleicht", "reason": "r", "source": "https://erfunden.de"}', ["https://a.de/x"])
     v, _ = pipeline.deepseek_verify("p", "k")
     assert v["status"] == "offen" and v["source"] == "", v

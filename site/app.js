@@ -23,6 +23,7 @@ const points = (rows) => judged(rows).reduce((s, r) => s + POINTS[r.status], 0);
 // main score is the hit rate: Pip makes ~3x as many predictions, so summed points would mostly measure talkativeness
 const rate = (rows) => (judged(rows).length ? points(rows) / judged(rows).length : null);
 const pct = (rows) => (rate(rows) === null ? "–" : Math.round(100 * rate(rows)) + " %");
+const near = (rows) => rows.filter((r) => r.near_miss).length;
 const fmt = (n) => n.toLocaleString("de-DE", { maximumFractionDigits: 1 });
 
 function renderScore(data) {
@@ -32,7 +33,7 @@ function renderScore(data) {
   document.querySelector(".board").classList.toggle("tie", pct(p) === pct(g));
   const open = data.filter((r) => r.status === "offen").length;
   document.getElementById("score-context").textContent =
-    `Trefferquote: Anteil der eingetroffenen Prognosen (teilweise = halb). Bewertet: Pip ${judged(p).length}, Glöckler ${judged(g).length}; ${open} noch offen, davon ${data.filter((r) => r.year > NOW).length} für die Jahre nach ${NOW}. Punkte: Pip ${fmt(points(p))}, Glöckler ${fmt(points(g))}.`;
+    `Trefferquote: Anteil der eingetroffenen Prognosen (teilweise = halber Punkt). Bewertet: Pip ${judged(p).length}, Glöckler ${judged(g).length}; ${open} noch offen, davon ${data.filter((r) => r.year > NOW).length} für die Jahre nach ${NOW}. Knapp daneben (mind. 80 % des Zahlenziels, zählt als falsch): Pip ${near(p)}, Glöckler ${near(g)}. Punkte: Pip ${fmt(points(p))}, Glöckler ${fmt(points(g))}.`;
 }
 
 function renderLanes(data, years) {
@@ -158,7 +159,7 @@ function renderList(data) {
       audio ? el("a", { href: audio }, `${r.number ? "Folge #" + r.number : "Bonusfolge"}${r.time ? (r.time_checked === false ? " ab ca. " : " ab ") + r.time : ""} anhören`) : null,
       source ? " · " : null, source ? el("a", { href: source, rel: "nofollow noopener" }, "Quelle") : null);
     return el("li", { class: "pred" },
-      el("div", {}, el("div", { class: "status" }, `${SYMBOL[r.status] || "○"} ${r.status}`),
+      el("div", {}, el("div", { class: "status" }, `${SYMBOL[r.status] || "○"} ${r.status}${r.near_miss ? ", knapp" : ""}`),
         el("div", { class: "who" }, el("span", { class: `dot ${cls}`, "aria-hidden": "true" }), r.speaker)),
       el("div", {}, el("p", { class: "claim" }, r.claim), r.quote ? el("blockquote", {}, `„${r.quote}“`) : null,
         r.reason ? el("p", { class: "meta" }, r.reason) : null, meta));
