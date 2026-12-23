@@ -1,0 +1,103 @@
+{
+ "verdicts": [
+  {
+   "index": 0,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Prognose bezieht sich auf Preise im Jahr 2027, aber die Frist endet erst am 31.12.2027; am 23.12.2026 liegt daher noch kein Ist-Wert vor. Die angekündigte Preisspanne von 3 bis 4 US-Dollar ist somit noch nicht entschieden.",
+   "source": "https://www.doppelgaenger.io/folgen/#1"
+  },
+  {
+   "index": 1,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist für die auf 2027 bezogene Prognose läuft erst am 31.12.2027 ab; Stand 23.12.2026 ist die DeClaude-/Declawed-Bewegung weiterhin aktiv, daher ist noch nicht entschieden, ob sie 2027 schnell endet.",
+   "source": "https://m.163.com/dy/article/LER5VJIG05198CJN.html"
+  },
+  {
+   "index": 2,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Prognose bezieht sich auf das Jahr 2027; am 23.12.2026 ist dieses Jahr noch nicht begonnen und die Frist endet erst am 31.12.2027. Damit ist noch nicht entschieden, ob Anthropic den B2B-Markt und Google den Consumer-Markt gewinnt.",
+   "source": ""
+  },
+  {
+   "index": 3,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Prognose bezieht sich auf das Jahr 2027; am 23.12.2026 ist die Frist 31.12.2027 noch nicht abgelaufen, und es gibt noch keine belastbaren Daten für das Zieljahr.",
+   "source": "https://podcasts.happyscribe.com/de/doppelganger/welcher-job-lohnt-sich-noch-wenn-ki-alles-kann-625"
+  },
+  {
+   "index": 4,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist endet erst am 31.12.2026; ein endgültiger Jahresend-ARR liegt noch nicht vor. Zuletzt gemeldet waren 81 Mrd. USD (31.10.2026), für Ende November geschätzt 89–91 Mrd. USD, während Anthropics internes Jahresendziel bei 110 Mrd. USD liegt.",
+   "source": "https://finance.yahoo.com/technology/ai/articles/anthropic-end-run-rate-takes-050041706.html"
+  },
+  {
+   "index": 5,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist endet erst am 26.12.2026; aktuell wird über eine erhöhte Gefahr und zunehmende KI-gestützte Angriffe über die Feiertage berichtet, das massenhafte Ausmaß über Weihnachten ist aber noch nicht abschließend bestätigt.",
+   "source": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hackerangriffe-mit-ki-warum-unternehmen-an-weihnachten-gefaehrdet-sind-100.html"
+  },
+  {
+   "index": 6,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist bis 31.12.2026 ist noch nicht abgelaufen; die verfügbaren Dezemberzahlen sind vorläufig (622 gemeldete Vorfälle bis 19.12., ausdrücklich keine vollständige Erfassung). Daher ist noch nicht entschieden, ob sich die Dezemberzahlen deutlich verschlechtern.",
+   "source": "https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/"
+  },
+  {
+   "index": 7,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Prognose bezieht sich auf das Jahr 2027, dessen Frist erst am 31.12.2027 endet. Am 23.12.2026 ist damit noch nicht entschieden, ob Cybersecurity-KI 2027 „das Thema“ wird.",
+   "source": "https://www.ivoox.com/welcher-job-lohnt-sich-noch-wenn-ki-alles-audios-mp3_rf_185775624_1.html"
+  },
+  {
+   "index": 8,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Prognose bezieht sich auf das Jahr 2027, aber die Frist endet erst am 31.12.2027. Daher ist noch nicht entschieden, ob die Arbeit von Cybersecurity-Beschäftigten im Jahr 2027 tatsächlich nicht einfacher wird.",
+   "source": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/"
+  },
+  {
+   "index": 9,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Prognose bezieht sich auf das Jahr 2036; die Frist (31.12.2036) ist am 23.12.2026 noch nicht abgelaufen. Ob es dann noch Software-Engineering-Jobs gibt, ist daher noch nicht entschieden.",
+   "source": ""
+  },
+  {
+   "index": 10,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist für die qualitative Prognose läuft erst am 31.12.2029 ab; heute ist der 23.12.2026, weshalb noch nicht entschieden ist, ob KI-Labore bis dahin mehr Forschungsansätze produzieren, als sie abarbeiten können.",
+   "source": ""
+  },
+  {
+   "index": 11,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Prognose bezieht sich auf das Jahr 2046; die Frist bis zum 31.12.2046 ist am 23.12.2026 noch nicht abgelaufen. Ob ein Großteil der Wirtschaftsleistung dann nicht mehr steuerbar ist, lässt sich derzeit nicht abschließend beurteilen.",
+   "source": ""
+  },
+  {
+   "index": 12,
+   "status": "offen",
+   "near_miss": false,
+   "reason": "Die Frist (30.06.2027) ist noch nicht abgelaufen. Mehrere Berichte vom 22.12.2026 bestätigen, dass Anthropic intern erwartet, dass KI bis Sommer 2027 rekursive Selbstverbesserung (RSI) erreichen könnte.",
+   "source": "https://www.rti.org.tw/news?uid=3&pid=1058998"
+  }
+ ],
+ "cost_usd": 0.07416,
+ "usage": {
+  "model": "deepseek-flash",
+  "at": "2026-12-23T10:51:04.151395+00:00",
+  "prompt_cache_hit_tokens": 1709696,
+  "prompt_cache_miss_tokens": 296720,
+  "completion_tokens": 40874
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "speaker_map": {
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "Pip",
+  "SPEAKER_03": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "KI-Produkte, die heute 12 Dollar kosten, werden im nächsten Jahr nur noch 3 bis 4 Dollar kosten.",
+   "quote": "das, was heute 12 Dollar hier kostet, wird in Zukunft nächstes Jahr nur noch 3, 4 Dollar kosten.",
+   "time": "05:02",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Die Declawed-Bewegung gegen Anthropic wird nicht lange anhalten.",
+   "quote": "ich glaube, dass diese Bewegung nicht lange anhalten wird, ehrlich gesagt.",
+   "time": "21:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Anthropic könnte den B2B-Markt gewinnen, Google den Consumer-Markt.",
+   "quote": "vielleicht Antropic zum Beispiel einen B2B-Markt gewinnen könnte, Google aber zum Beispiel einen Consumer-Markt gewinnen wird.",
+   "time": "27:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Open Source wird im KI-Bereich potenziell größer als in der Software-Welt.",
+   "quote": "Ich glaube aber auch, Open Source wird größer werden als in der Software-Welt potenziell.",
+   "time": "28:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropic erreicht Ende 2026 einen Run-Rate/ARR knapp unter 100 Milliarden Dollar.",
+   "quote": "ich wäre nicht überrascht, wenn Entropic bei Runway knapp unter 100 Milliarden landet. Ende dieses Jahres.",
+   "time": "37:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Über Weihnachten 2026 kommt es zu massiven KI-gestützten Cyberangriffen.",
+   "quote": "man geht gerade davon aus, dass insbesondere über Weihnachten es zu massiven Angriffen kommen wird.",
+   "time": "61:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-26"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die Dezember-Zahlen zu Cyberangriffen könnten sich noch deutlich verschlechtern.",
+   "quote": "die Dezemberzahlen, die im Moment nur aussehen wie etwas über dem Vorjahr, könnten sich noch deutlich verschlechtern.",
+   "time": "62:30",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2027,
+   "claim": "Cybersecurity-KI, die rund um die Uhr abwehrt, wird nächstes Jahr das Thema.",
+   "quote": "das muss doch das Thema fürs nächste Jahr werden, dass du irgendwie eine Cybersecurity-KI hast",
+   "time": "67:16",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Die Arbeit von Cybersecurity-Beschäftigten wird nächstes Jahr nicht einfacher.",
+   "quote": "das prophezei ich schon mal. Eure Arbeit wird nicht einfach nächstes Jahr.",
+   "time": "71:30",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "sicher",
+   "deadline": "2027-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2036,
+   "claim": "Software-Engineering-Jobs gibt es in zehn Jahren noch.",
+   "quote": "ob in zehn Jahren dein Job noch da ist. In Klammern ich glaube schon.",
+   "time": "82:30",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "wahrscheinlich",
+   "deadline": "2036-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2029,
+   "claim": "In den nächsten zwei bis drei Jahren produzieren KI-Labore so viele Forschungsansätze, dass Labore sie nicht mehr abarbeiten können.",
+   "quote": "die KI-Labore werden in den nächsten zwei, drei Jahren mit so vielen Forschungsansätzen um die Ecke kommen",
+   "time": "84:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "sicher",
+   "deadline": "2029-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2046,
+   "claim": "In 10 bis 20 Jahren ist ein Großteil der Wirtschaftsleistung nicht mehr steuerbar.",
+   "quote": "der Teil, der einen Großteil der Wirtschaftsleistung in 10, 20 Jahren vielleicht erbringt, wäre dann nicht mehr steuerbar.",
+   "time": "90:30",
+   "confidence_speaker": "hoch",
+   "topic": "Politik/Regulierung",
+   "hedging": "vielleicht",
+   "deadline": "2046-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Anthropic erwartet, dass KI sich im Sommer 2027 weitgehend selbst optimiert.",
+   "quote": "Entropic tatsächlich im Sommer 2027 eigentlich erwartet, dass KI sich komplett, mehr oder weniger komplett selbst optimiert.",
+   "time": "100:30",
+   "confidence_speaker": "hoch",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-06-30"
+  },
+  {
+   "speaker": "Glöckler",
+   "about_year": 2027,
+   "claim": "Pip hat nächstes Jahr eine Webseite.",
+   "quote": "Ich freue mich schon auf deine Webseite. Im nächsten Jahr vielleicht.",
+   "time": "101:15",
+   "confidence_speaker": "hoch",
+   "topic": "Sonstiges",
+   "hedging": "Scherz",
+   "deadline": "2027-12-31"
+  }
+ ],
+ "self_reviews": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropic bei 73 Dollar als günstig bezeichnet; Kurs stieg später auf 155 Dollar.",
+   "their_verdict": "richtig",
+   "time": "43:50"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropic bei 1,5 Billionen günstig, bei 2 Billionen IPO-Gewinne mitnehmen; inzwischen fast 3 Billionen.",
+   "their_verdict": "richtig",
+   "time": "45:43"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2024,
+   "claim": "Prompt Engineer galt als wichtigster Job der Welt; das ist schlecht gealtert.",
+   "their_verdict": "falsch",
+   "time": "80:30"
+  }
+ ],
+ "episode": {
+  "id": "2026-12-22",
+  "date": "2026-12-22T23:05:00+00:00",
+  "title": "Welcher Job lohnt sich noch, wenn KI alles kann? #625"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-23T10:50:08.441706+00:00",
+  "prompt_tokens": 27152,
+  "completion_tokens": 12674,
+  "total_tokens": 39826,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11053,
+   "safety_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 27152
+ }
+}

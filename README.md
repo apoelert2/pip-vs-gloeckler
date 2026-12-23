@@ -1,7 +1,7 @@
 # pip-vs-gloeckler
 
 Who makes better predictions in the Doppelgänger Tech Talk: Pip or Glöckler?
-The analysis covers the episodes around the turn of the year 2021/22 to 2025/26 (keyword matches plus 3 episodes before and after New Year's Eve each).
+The analysis covers the episodes around the turn of the year 2021/22 to 2025/26 (keyword matches plus 3 episodes before and after New Year's Eve each), plus #625 (2026-12-22), added by hand.
 
 ## Pipeline
 `select → download → transcribe (faster-whisper) → diarize (pyannote) → extract (DeepSeek) → extract_thinking (DeepSeek with thinking, max USD 5)`, followed by evaluation with Claude.

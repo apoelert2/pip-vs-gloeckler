@@ -1,0 +1,143 @@
+{
+ "speaker_map": {
+  "SPEAKER_00": "unklar",
+  "SPEAKER_01": "Glöckler",
+  "SPEAKER_02": "unklar",
+  "SPEAKER_03": "Pip"
+ },
+ "predictions": [
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropics interne KI hat inzwischen etwa 40 bis 50 Prozent der Arbeit selbstständig erledigt.",
+   "quote": "Ich gehe davon aus, dass diese Zahl inzwischen Richtung 40, 50 Prozent angestiegen ist.",
+   "time": "07:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Die D-Claught-Bewegung gegen Anthropics Nutzungsbeschränkungen wird nicht lange anhalten.",
+   "quote": "ich glaube, dass diese Bewegung nicht lange anhalten wird",
+   "time": "20:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Google wird den Consumer-KI-Markt gewinnen oder ist auf einem guten Weg dorthin.",
+   "quote": "Ich glaube, Google gewinnt den Consumer-Markt oder ist auf einem guten Weg.",
+   "time": "33:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropic ist auf einem guten Weg, den B2B-KI-Markt zu gewinnen.",
+   "quote": "Ich glaube, Entropic ist auf einem guten Weg, B2B zu gewinnen.",
+   "time": "33:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Open Source wird im KI-Bereich größer werden als in der klassischen Softwarewelt.",
+   "quote": "Open Source wird größer werden als in der Software-Welt potenziell.",
+   "time": "33:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropics Umsatz im vierten Quartal 2026 liegt bei etwa 20 bis 22 Milliarden Dollar.",
+   "quote": "der Q4-Umsatz wäre dann 20, 22 Milliarden vielleicht, vielleicht knapp drunter.",
+   "time": "37:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Anthropics Bewertung liegt Ende 2026 knapp unter 100 Milliarden Dollar.",
+   "quote": "ich wäre nicht überrascht, wenn Entropic bei Runway knapp unter 100 Milliarden landet. Ende dieses Jahres.",
+   "time": "37:00",
+   "confidence_speaker": "mittel",
+   "topic": "Börse/Makro",
+   "hedging": "vielleicht",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2026,
+   "claim": "Über Weihnachten 2026 wird es zu massiven Cyberangriffen kommen.",
+   "quote": "man geht gerade davon aus, dass insbesondere über Weihnachten es zu massiven Angriffen kommen wird.",
+   "time": "62:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2026-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Die KI-Labore werden in den nächsten zwei bis drei Jahren so viele Forschungsansätze liefern, dass Labore sie nicht mehr abarbeiten können.",
+   "quote": "die KI-Labore werden in den nächsten zwei, drei Jahren mit so vielen Forschungsansätzen um die Ecke kommen",
+   "time": "86:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2029-12-31"
+  },
+  {
+   "speaker": "Pip",
+   "about_year": 2027,
+   "claim": "Anthropic erwartet im Sommer 2027, dass KI sich mehr oder weniger komplett selbst optimiert.",
+   "quote": "Entropic tatsächlich im Sommer 2027 eigentlich erwartet, dass KI sich komplett, mehr oder weniger komplett selbst optimiert.",
+   "time": "99:00",
+   "confidence_speaker": "mittel",
+   "topic": "KI",
+   "hedging": "wahrscheinlich",
+   "deadline": "2027-09-30"
+  }
+ ],
+ "self_reviews": [],
+ "episode": {
+  "id": "2026-12-22",
+  "date": "2026-12-22T23:05:00+00:00",
+  "title": "Welcher Job lohnt sich noch, wenn KI alles kann? #625"
+ },
+ "usage": {
+  "model": "deepseek-flash",
+  "served_model": "deepseek-flash",
+  "at": "2026-12-23T10:48:51.617274+00:00",
+  "prompt_tokens": 27128,
+  "completion_tokens": 1359,
+  "total_tokens": 28487,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "safety_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 27128
+ }
+}
